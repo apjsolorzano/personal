@@ -1,0 +1,380 @@
+<!doctype html>
+<html lang="es-SV">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Opciones de comidas de fin de año 2026.">
+  <title>Comidas de fin de año 2026</title>
+  <style>
+    :root { --pine:#103d33; --pine-2:#0a2a24; --berry:#8b1e2d; --berry-2:#671420; --gold:#d7a94b; --cream:#fff8ea; --paper:#fffdf8; --ink:#1f2925; --muted:#607069; --line:#ded7c7; --shadow:0 18px 50px rgba(32,34,25,.13); --safe-inline:clamp(16px,4vw,72px); --safe-block:clamp(24px,3vw,52px); --section-gap:clamp(2rem,3vw,4rem); --column-gap:clamp(1rem,2vw,1.8rem); --card-padding:clamp(1.1rem,2vw,1.8rem); --safe:var(--safe-inline); --max:1240px; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; background:var(--cream); }
+    body { margin:0; color:var(--ink); background:radial-gradient(circle at 3% 0%,rgba(215,169,75,.17),transparent 26rem),linear-gradient(180deg,#fffaf0 0%,#fffdf8 42%,#f8eee0 100%); font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif; line-height:1.5; }
+    button { font:inherit; }
+    .skip { position:absolute; left:-999px; top:10px; z-index:100; background:#fff; color:#000; padding:.7rem 1rem; border-radius:.4rem; }
+    .skip:focus { left:10px; }
+    .masthead { color:#fff; overflow:hidden; background:radial-gradient(circle at 78% 25%,rgba(215,169,75,.36),transparent 18rem),linear-gradient(118deg,var(--pine-2),var(--pine) 58%,#1f5949); background-color:var(--pine); }
+    .masthead-inner { max-width:var(--max); min-height:254px; margin:auto; padding:clamp(2rem,5vw,4rem) var(--safe) 2.25rem; position:relative; display:grid; grid-template-columns:minmax(0,1.25fr) minmax(260px,.75fr); align-items:end; gap:2rem; }
+    .masthead-inner::after { content:"✦  ✦  ✦"; position:absolute; right:5%; top:1rem; font-size:clamp(1.2rem,3vw,2.2rem); letter-spacing:.7rem; color:#f5d88c; opacity:.75; transform:rotate(10deg); }
+    .eyebrow { color:#f5d88c; margin:0 0 .55rem; font-size:.76rem; font-weight:800; letter-spacing:.16em; text-transform:uppercase; }
+    h1,h2,h3,p { margin-top:0; }
+    h1,h2,h3 { font-family:Georgia,"Times New Roman",serif; line-height:1.06; }
+    h1 { max-width:760px; margin-bottom:.75rem; font-size:clamp(2.7rem,6vw,5.6rem); font-weight:400; letter-spacing:-.045em; }
+    .lede { max-width:62ch; margin:0; color:#e7efe7; font-size:clamp(1rem,1.6vw,1.18rem); }
+    .hero-note { max-width:280px; padding:1.2rem 1.35rem; border:1px solid rgba(255,255,255,.22); border-radius:1rem; background:rgba(255,255,255,.1); backdrop-filter:blur(8px); }
+    .hero-note strong { display:block; color:#f9dd93; font-family:Georgia,serif; font-size:1.45rem; font-weight:400; }
+    .hero-note p { margin:.25rem 0 0; color:#f2f5ef; font-size:.91rem; }
+    .tabbar { position:sticky; top:0; z-index:30; border-bottom:1px solid #d9d2c5; background:rgba(255,253,248,.94); backdrop-filter:blur(12px); }
+    .tabbar-inner { max-width:var(--max); margin:auto; padding:0 var(--safe); }
+    .tabs { display:flex; gap:.35rem; overflow-x:auto; padding:.65rem 0; scrollbar-width:thin; }
+    .tab { border:0; border-radius:999px; background:transparent; color:#45534c; padding:.72rem 1rem; white-space:nowrap; min-height:44px; cursor:pointer; font-size:.9rem; font-weight:700; transition:background .18s,color .18s,transform .18s; }
+    .tab:hover,.tab:focus-visible { background:#efe5d3; color:var(--pine); outline:2px solid transparent; }
+    .tab[aria-selected="true"] { color:#fff; background:var(--berry); box-shadow:0 5px 12px rgba(139,30,45,.22); }
+    main { max-width:var(--max); margin:auto; padding:clamp(1.55rem,3.5vw,3.4rem) var(--safe) 5rem; }
+    [role="tabpanel"] { animation:reveal .26s ease both; scroll-margin-top:5.25rem; }
+    [role="tabpanel"][hidden] { display:none; }
+    @keyframes reveal { from { opacity:0; transform:translateY(8px) } to { opacity:1; transform:none } }
+    .section-top { display:flex; align-items:end; justify-content:space-between; gap:1.5rem; margin-bottom:1.5rem; }
+    .section-top h2 { margin:0; font-size:clamp(2.05rem,4vw,3.7rem); letter-spacing:-.045em; color:var(--pine); }
+    .section-top p { max-width:54ch; margin:0; color:var(--muted); }
+    .section-kicker { display:inline-flex; width:max-content; margin-bottom:.62rem; padding:.35rem .65rem; border-radius:999px; color:#7a4a0d; background:#fff0c9; font-size:.73rem; font-weight:800; letter-spacing:.07em; text-transform:uppercase; }
+    .notice { display:flex; gap:.85rem; padding:1rem 1.1rem; border:1px solid #ebcc89; border-radius:.85rem; background:#fff6dc; color:#5e461f; font-size:.94rem; }
+    .notice b { color:#8a5a05; }
+    .notice + * { margin-top:1.3rem; }
+    .overview-grid { display:grid; grid-template-columns:1.15fr .85fr; gap:1.2rem; align-items:stretch; }
+    .opening { min-height:360px; padding:clamp(1.35rem,3.5vw,2.6rem); border-radius:1.25rem; color:#f8f1e4; overflow:hidden; position:relative; background:linear-gradient(145deg,rgba(7,35,29,.91),rgba(14,61,51,.81)),url("assets/margoth-cover.jpg") center/cover; box-shadow:var(--shadow); }
+    .opening::after { content:"❋"; position:absolute; right:-.5rem; bottom:-3rem; font-size:15rem; color:rgba(215,169,75,.18); transform:rotate(-20deg); }
+    .opening > * { position:relative; z-index:1; }
+    .opening h1 { max-width:14ch; margin:.55rem 0 1rem; color:#fff8ea; font-size:clamp(2rem,4vw,3.7rem); font-weight:400; letter-spacing:-.04em; }
+    .opening p { max-width:55ch; margin:0; color:#e0ebe4; }
+    .summary-list { display:grid; gap:.9rem; }
+    .summary-item { padding:1.15rem 1.2rem; border:1px solid var(--line); border-radius:1rem; background:rgba(255,255,255,.78); box-shadow:0 6px 20px rgba(55,45,24,.05); }
+    .summary-item strong { display:block; color:var(--pine); font-family:Georgia,serif; font-size:1.22rem; font-weight:400; }
+    .summary-item span { color:var(--muted); font-size:.91rem; }
+    .overview-foot { display:grid; grid-template-columns:repeat(3,1fr); gap:1rem; margin-top:1.2rem; }
+    .metric { padding:1.05rem; border-top:3px solid var(--gold); background:#f6efe1; }
+    .metric b { display:block; color:var(--pine); font-family:Georgia,serif; font-size:1.55rem; font-weight:400; }
+    .metric span { color:var(--muted); font-size:.84rem; }
+    .catalog-intro { display:grid; grid-template-columns:240px 1fr; gap:1.2rem; margin-bottom:1.2rem; padding:1rem; border:1px solid var(--line); border-radius:1.2rem; background:#fff; }
+    .catalog-intro img { width:100%; height:190px; object-fit:cover; border-radius:.8rem; }
+    .catalog-intro h3 { margin:.2rem 0 .55rem; color:var(--pine); font-size:1.85rem; }
+    .catalog-intro p { max-width:65ch; margin:0; color:var(--muted); }
+    .cards { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1rem; }
+    .cards.two { grid-template-columns:repeat(2,minmax(0,1fr)); }
+    .menu-card { position:relative; display:flex; flex-direction:column; min-width:0; padding:1.2rem; border:1px solid var(--line); border-radius:1rem; background:var(--paper); box-shadow:0 9px 22px rgba(48,39,23,.055); }
+    .menu-card.featured { border-color:#d8ad5b; background:linear-gradient(135deg,#fffdf8,#fff4d7); }
+    .menu-card h3 { margin:.4rem 0 .55rem; color:var(--pine); font-size:1.42rem; }
+    .menu-card p { margin:0 0 .85rem; color:#52615a; font-size:.91rem; }
+    .menu-card ul { margin:.2rem 0 1rem; padding-left:1.12rem; color:#52615a; font-size:.88rem; }
+    .menu-card li + li { margin-top:.2rem; }
+    .tag { display:inline-flex; align-self:flex-start; padding:.25rem .55rem; border-radius:999px; color:#65480b; background:#fff0c7; font-size:.7rem; font-weight:800; letter-spacing:.04em; text-transform:uppercase; }
+    .tag.berry { color:#fff; background:var(--berry); }
+    .tag.pine { color:#e5f2eb; background:var(--pine); }
+    .price { margin-top:auto; padding-top:.6rem; color:var(--berry); font-family:Georgia,serif; font-size:1.88rem; letter-spacing:-.04em; }
+    .price small { color:#6a7770; font-family:ui-sans-serif,system-ui,sans-serif; font-size:.76rem; letter-spacing:0; }
+    .card-strip { display:grid; grid-template-columns:repeat(3,1fr); gap:.75rem; margin-bottom:1.1rem; }
+    .card-strip img { display:block; width:100%; height:215px; border-radius:1rem; object-fit:cover; box-shadow:var(--shadow); }
+    .picture-wrap { position:relative; overflow:hidden; border-radius:1rem; }
+    .picture-wrap button { width:100%; padding:0; border:0; background:transparent; cursor:zoom-in; }
+    .picture-wrap button:focus-visible { outline:3px solid var(--gold); outline-offset:3px; }
+    .picture-wrap span { position:absolute; bottom:.55rem; left:.55rem; padding:.3rem .55rem; border-radius:.35rem; color:#fff; background:rgba(8,38,32,.84); font-size:.73rem; font-weight:700; pointer-events:none; }
+    .maqui-grid { display:grid; grid-template-columns:1.05fr .95fr; gap:1rem; align-items:start; }
+    .maqui-image { position:sticky; top:78px; overflow:hidden; border-radius:1.25rem; box-shadow:var(--shadow); }
+    .maqui-image img { display:block; width:100%; max-height:680px; object-fit:cover; object-position:top; }
+    .maqui-image button { position:absolute; right:.8rem; bottom:.8rem; min-height:44px; border:0; border-radius:999px; padding:.55rem .85rem; color:#fff; background:rgba(8,38,32,.88); cursor:zoom-in; font-weight:700; }
+    .maqui-list { display:grid; gap:1rem; }
+    .maqui-card { display:grid; grid-template-columns:1fr auto; gap:1rem; padding:1.2rem; border-left:5px solid var(--berry); background:#fff; box-shadow:0 8px 22px rgba(48,39,23,.06); }
+    .maqui-card h3 { margin:0 0 .45rem; color:var(--pine); font-size:1.32rem; }
+    .maqui-card p { margin:0; color:#56635d; font-size:.9rem; }
+    .maqui-card .price { padding:0; white-space:nowrap; }
+    .kreef-feature { display:grid; grid-template-columns:1.05fr .95fr; gap:1.1rem; padding:1.1rem; border-radius:1.2rem; color:#fff; background:linear-gradient(135deg,#15130f,#2b2118); overflow:hidden; }
+    .kreef-feature img { width:100%; height:255px; object-fit:cover; border-radius:.85rem; }
+    .kreef-feature h3 { margin:.25rem 0 .55rem; color:#f6dda3; font-size:2rem; }
+    .kreef-feature p { color:#e4ddd1; }
+    .quote-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem; }
+    .quote-card { overflow:hidden; border:1px solid #d6cdbb; border-radius:1.25rem; background:#fff; box-shadow:var(--shadow); }
+    .quote-head { padding:1.35rem 1.35rem 1.1rem; color:#fff; background:linear-gradient(120deg,var(--pine),#286050); }
+    .quote-head.alt { background:linear-gradient(120deg,var(--berry-2),var(--berry)); }
+    .quote-head h3 { margin:.35rem 0 0; font-size:1.85rem; }
+    .quote-body { padding:1.25rem 1.35rem 1.35rem; }
+    .quote-meta { display:grid; grid-template-columns:repeat(3,1fr); gap:.65rem; margin:1rem 0; }
+    .quote-meta div { padding:.65rem .55rem; border-radius:.6rem; background:#f7f3ea; text-align:center; }
+    .quote-meta b { display:block; color:var(--pine); font-size:1.1rem; }
+    .quote-meta span { display:block; color:var(--muted); font-size:.69rem; line-height:1.2; }
+    .quote-body ul { margin:.75rem 0 0; padding-left:1.1rem; color:#52615a; }
+    .quote-total { display:flex; justify-content:space-between; align-items:end; gap:1rem; margin-top:1.2rem; padding-top:1rem; border-top:1px solid var(--line); }
+    .quote-total span { color:var(--muted); font-size:.85rem; }
+    .quote-total strong { color:var(--berry); font-family:Georgia,serif; font-size:2rem; font-weight:400; }
+    .conditions { margin-top:1rem; padding:1.1rem; border-radius:.9rem; background:#edf3ef; color:#375046; }
+    .conditions ul { margin:.45rem 0 0; padding-left:1.2rem; }
+    .comparison { overflow-x:auto; border:1px solid var(--line); border-radius:1rem; background:#fff; box-shadow:0 8px 22px rgba(48,39,23,.055); }
+    table { width:100%; min-width:780px; border-collapse:collapse; font-size:.91rem; }
+    th,td { padding:1rem; border-bottom:1px solid #eee7d9; text-align:left; vertical-align:top; }
+    thead th { color:#fff; background:var(--pine); font-family:Georgia,serif; font-size:1.06rem; font-weight:400; }
+    tbody tr:last-child td { border-bottom:0; }
+    tbody tr:hover { background:#fffaf0; }
+    .state { display:inline-flex; align-items:center; gap:.35rem; padding:.28rem .48rem; border-radius:999px; font-size:.73rem; font-weight:800; white-space:nowrap; }
+    .state::before { content:""; width:.48rem; height:.48rem; border-radius:50%; background:currentColor; }
+    .state.quote { color:#0d694c; background:#e3f5e9; }
+    .state.verify { color:#7d5506; background:#fff0cb; }
+    .state.time { color:#862433; background:#f8e1e4; }
+    .source-box { display:grid; grid-template-columns:1fr auto; gap:1rem; align-items:center; margin-top:1.2rem; padding:1rem 1.15rem; border-radius:.85rem; color:#536159; background:#f0eee8; font-size:.85rem; }
+    .source-box strong { color:var(--pine); }
+    dialog { width:min(900px,calc(100vw - 2rem)); max-height:calc(100vh - 2rem); padding:0; border:0; border-radius:1rem; background:#111; box-shadow:0 24px 70px rgba(0,0,0,.45); }
+    dialog::backdrop { background:rgba(11,25,19,.76); backdrop-filter:blur(4px); }
+    dialog img { display:block; max-width:100%; max-height:calc(100vh - 2rem); margin:auto; }
+    dialog button { position:fixed; top:1rem; right:1rem; z-index:1; width:46px; height:46px; border:0; border-radius:50%; color:#fff; background:rgba(0,0,0,.72); font-size:1.5rem; cursor:pointer; }
+    footer { max-width:var(--max); margin:auto; padding:0 var(--safe) 2.5rem; color:#617068; font-size:.81rem; }
+    footer::before { content:""; display:block; height:1px; margin-bottom:1rem; background:#d8d0c0; }
+    @media (max-width:800px) { .masthead-inner,.overview-grid,.maqui-grid,.kreef-feature { grid-template-columns:1fr; } .masthead-inner { min-height:0; } .hero-note { max-width:none; } .cards { grid-template-columns:repeat(2,minmax(0,1fr)); } .catalog-intro { grid-template-columns:1fr; } .catalog-intro img { height:220px; } .maqui-image { position:relative; top:auto; max-height:440px; } .maqui-image img { height:440px; } .section-top { display:block; } .section-top p { margin-top:.8rem; } }
+    @media (max-width:560px) { .cards,.cards.two,.quote-grid,.overview-foot { grid-template-columns:1fr; } .card-strip { grid-template-columns:1fr; } .card-strip img { height:185px; } .maqui-card { grid-template-columns:1fr; } .maqui-card .price { margin-top:.5rem; } .quote-meta { grid-template-columns:repeat(3,1fr); } .source-box { grid-template-columns:1fr; } }
+    @media (prefers-reduced-motion:reduce) { *,*::before,*::after { scroll-behavior:auto!important; animation-duration:.01ms!important; transition-duration:.01ms!important; } }
+    @media print { .masthead { color:#111; background:none; } .masthead-inner { display:block; min-height:0; padding:1rem 0; } .hero-note,.tabbar,.skip,dialog { display:none!important; } main { max-width:none; padding:1rem 0; } [role="tabpanel"],[role="tabpanel"][hidden] { display:block!important; animation:none; break-inside:avoid; margin-bottom:2rem; } .maqui-image { position:static; } }
+  </style>
+</head>
+<body>
+  <a class="skip skip-link" href="#main-content">Ir al contenido</a>
+  <nav class="tabbar" aria-label="Restaurantes y comparación">
+    <div class="tabbar-inner">
+      <div class="tabs" role="tablist" aria-label="Secciones">
+        <button class="tab" role="tab" id="tab-resumen" aria-controls="resumen" aria-selected="true" data-tab="resumen">Resumen</button>
+        <button class="tab" role="tab" id="tab-margoth" aria-controls="margoth" aria-selected="false" data-tab="margoth">Tipicos Margoth</button>
+        <button class="tab" role="tab" id="tab-maquilishuat" aria-controls="maquilishuat" aria-selected="false" data-tab="maquilishuat">Maquilishuat</button>
+        <button class="tab" role="tab" id="tab-kreef" aria-controls="kreef" aria-selected="false" data-tab="kreef">Kreef</button>
+        <button class="tab" role="tab" id="tab-sopon" aria-controls="sopon" aria-selected="false" data-tab="sopon">El Sopón Típico</button>
+        <button class="tab" role="tab" id="tab-comparar" aria-controls="comparar" aria-selected="false" data-tab="comparar">Comparar</button>
+      </div>
+    </div>
+  </nav>
+
+  <main id="main-content">
+    <section id="resumen" data-view="resumen" data-layout-profile="overview" role="tabpanel" aria-labelledby="tab-resumen" tabindex="-1">
+      <div class="overview-grid">
+        <article class="opening">
+          <p class="eyebrow">Selección interna · temporada 2026</p>
+          <h1>Comidas de fin de año</h1>
+          <p>Una decisión de mesa, no solo de menú. Esta página reúne la referencia visual, las opciones disponibles y las cotizaciones concretas. No asume cantidades finales ni confirma disponibilidad que no aparezca en los documentos.</p>
+        </article>
+        <div class="summary-list">
+          <article class="summary-item"><strong>Tipicos Margoth</strong><span>Banquetes y adiciones para grupos. Según la información recibida, trabajan hasta el día 30.</span></article>
+          <article class="summary-item"><strong>Maquilishuat</strong><span>Solo se consideran los seis menús navideños visibles en el material suministrado.</span></article>
+          <article class="summary-item"><strong>Kreef</strong><span>Bandejas, platos fuertes y adiciones como referencia; se necesita validar disponibilidad.</span></article>
+          <article class="summary-item"><strong>El Sopón Típico</strong><span>Dos cotizaciones emitidas para 15 servicios con entrega el 31 de diciembre.</span></article>
+        </div>
+      </div>
+      <div class="overview-foot" aria-label="Puntos clave">
+        <div class="metric"><b>15</b><span>servicios incluidos en cada cotización de El Sopón Típico</span></div>
+        <div class="metric"><b>$234.25</b><span>total cotizado más bajo, con entrega, entre las dos opciones del Sopón</span></div>
+        <div class="metric"><b>Validar</b><span>disponibilidad, número de personas y vigencia antes de realizar anticipo</span></div>
+      </div>
+    </section>
+
+        <section id="margoth" data-view="margoth" data-layout-profile="comparison" role="tabpanel" aria-labelledby="tab-margoth" tabindex="-1" hidden inert>
+      <div class="section-top">
+        <div><span class="section-kicker">Referencia de banquetes</span><h2>Tipicos Margoth</h2></div>
+        <p>El catálogo se usa como referencia de opciones. Según la información proporcionada, este proveedor trabaja hasta el día 30.</p>
+      </div>
+      <div class="notice"><b>Disponibilidad:</b><span>Confirma fecha de entrega, existencias y si las porciones cubren el grupo final. El catálogo indica que las imágenes son ilustrativas y que los pesos de pavo y lomo son en crudo.</span></div>
+
+      <div class="maqui-grid" style="margin-top:1.2rem">
+        <div class="maqui-image"><img src="assets/margoth-pavo.jpg" alt="Menú Tipicos Margoth de banquetes de pavo"><button type="button" data-zoom="assets/margoth-pavo.jpg" data-alt="Menú Tipicos Margoth de banquetes de pavo">Ampliar menú</button></div>
+        <div class="maqui-list">
+          <article class="maqui-card"><div><span class="tag">20 personas aprox.</span><h3>Combo 1 · Pavo de 19 lb</h3><p>Salsa de pavo, arroz a la valenciana o capeado, ensalada a elegir, trenza de pan y soda Pepsi de 3 litros.</p></div><div class="price">$185</div></article>
+          <article class="maqui-card"><div><span class="tag">15 personas aprox.</span><h3>Combo 3 · Pavo de 15 lb</h3><p>Salsa de pavo, arroz a la valenciana o capeado, ensalada a elegir, trenza de pan y soda Pepsi de 3 litros.</p></div><div class="price">$159</div></article>
+          <article class="maqui-card"><div><span class="tag">15 personas aprox.</span><h3>Combo 4 · Pavo de 15 lb</h3><p>½ galón de salsa de pavo y 3 lb de escabeche.</p></div><div class="price">$125</div></article>
+        </div>
+      </div>
+
+      <div class="maqui-grid" style="margin-top:1rem">
+        <div class="maqui-image"><img src="assets/margoth-fuertes.jpg" alt="Menú Tipicos Margoth de lomo, chompipollo y costilla"><button type="button" data-zoom="assets/margoth-fuertes.jpg" data-alt="Menú Tipicos Margoth de lomo, chompipollo y costilla">Ampliar menú</button></div>
+        <div class="maqui-list">
+          <article class="maqui-card"><div><span class="tag">15 personas aprox.</span><h3>Combo 5 · Lomo de res relleno</h3><p>Lomo de res relleno de vegetales y aceitunas, arroz, ensalada o escabeche, salsa criolla, pan y soda de 3 litros.</p></div><div class="price">$149</div></article>
+          <article class="maqui-card"><div><span class="tag">15 personas aprox.</span><h3>Combo 6 · Lomo de cerdo relleno</h3><p>Lomo relleno de piña, ciruela y almendras, arroz, ensalada o escabeche, salsa criolla, pan y soda de 3 litros.</p></div><div class="price">$129</div></article>
+          <article class="maqui-card"><div><span class="tag">10 personas aprox.</span><h3>Combo 7 · Chompipollo</h3><p>Arroz a la valenciana o capeado, ensalada o escabeche, salsa criolla, trenza de pan y soda Pepsi de 3 litros.</p></div><div class="price">$99</div></article>
+          <article class="maqui-card"><div><span class="tag">10 personas aprox.</span><h3>Combo 8 · Costilla BBQ</h3><p>Costilla de cerdo a la barbacoa, arroz, ensalada o escabeche, tarro de salsa, pan y soda Pepsi de 3 litros.</p></div><div class="price">$119</div></article>
+        </div>
+      </div>
+
+      <div class="maqui-grid" style="margin-top:1rem">
+        <div class="maqui-image"><img src="assets/margoth-adiciones.jpg" alt="Menú Tipicos Margoth de adiciones y acompañamientos"><button type="button" data-zoom="assets/margoth-adiciones.jpg" data-alt="Menú Tipicos Margoth de adiciones y acompañamientos">Ampliar menú</button></div>
+        <div class="maqui-list">
+          <article class="maqui-card"><div><span class="tag">Adiciones</span><h3>Proteínas y acompañamientos</h3><p>Lomo de res relleno $20/lb; lomo de cerdo relleno $17.50/lb; costilla de cerdo BBQ $39 por rack.</p></div></article>
+          <article class="maqui-card"><div><span class="tag">Para compartir</span><h3>Arroz, ensalada y escabeche</h3><p>Arroz a la valenciana o capeado $25 (15 porciones); ensalada de papa o rusa $25 (15 porciones); escabeche $4.25/lb.</p></div></article>
+          <article class="maqui-card"><div><span class="tag">Complementos</span><h3>Pan y postres</h3><p>Trenza de pan $5.95; torta Magdalena tradicional $5.95; torta Magdalena caramelo $6.95.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+
+    <section id="maquilishuat" data-view="maquilishuat" data-layout-profile="comparison" role="tabpanel" aria-labelledby="tab-maquilishuat" tabindex="-1" hidden inert>
+      <div class="section-top">
+        <div><span class="section-kicker">Menús suministrados</span><h2>Maquilishuat</h2></div>
+        <p>Se presentan únicamente los menús navideños compartidos. El material indica vigencia hasta el 31 de diciembre de 2026 y restricciones aplicables.</p>
+      </div>
+      <div class="maqui-grid">
+        <div class="maqui-image"><img src="assets/maquilishuat-pavo.jpg" alt="Menú navideño de Maquilishuat con banquetes de pavo y lasaña"><button type="button" data-zoom="assets/maquilishuat-pavo.jpg" data-alt="Menú navideño de Maquilishuat con banquetes de pavo y lasaña">Ampliar menú</button></div>
+        <div class="maqui-list">
+          <article class="maqui-card"><div><span class="tag">18 personas</span><h3>Banquete de pavo · 18 lb</h3><p>Arroz con vegetales o puré de papa, ensalada fresca o escabeche, 2 litros de salsa criolla, 18 panes y rosca navideña.</p></div><div class="price">$183.95</div></article>
+          <article class="maqui-card"><div><span class="tag">12 personas</span><h3>Banquete de pavo · 12 lb</h3><p>Arroz con vegetales o puré de papa, ensalada fresca o escabeche, 1½ litros de salsa criolla, 12 panes y rosca navideña.</p></div><div class="price">$124.95</div></article>
+          <article class="maqui-card"><div><span class="tag">12 porciones</span><h3>Lasaña</h3><p>Pollo, carne o mixta. El anuncio indica 10% de descuento con Credisiman.</p></div><div class="price">$44.95</div></article>
+        </div>
+      </div>
+      <div class="maqui-grid" style="margin-top:1rem">
+        <div class="maqui-image"><img src="assets/maquilishuat-pernil.jpg" alt="Menú navideño de Maquilishuat con pernil, lomo relleno y panes con pavo"><button type="button" data-zoom="assets/maquilishuat-pernil.jpg" data-alt="Menú navideño de Maquilishuat con pernil, lomo relleno y panes con pavo">Ampliar menú</button></div>
+        <div class="maqui-list">
+          <article class="maqui-card"><div><span class="tag">15 personas</span><h3>Banquete pernil ahumado · 8 lb</h3><p>Arroz con vegetales o puré, ensalada fresca o escabeche, salsa de piña o barbacoa, 15 panes y rosca navideña.</p></div><div class="price">$98.95</div></article>
+          <article class="maqui-card"><div><span class="tag">12 porciones</span><h3>Banquete lomo relleno</h3><p>Banquete de lomo, arroz con vegetales o puré, ensalada fresca o escabeche, salsa criolla, 12 panes y rosca navideña.</p></div><div class="price">$86.95</div></article>
+          <article class="maqui-card"><div><span class="tag">15 panes</span><h3>Banquete panes con pavo</h3><p>Panes con pavo, escabeche, ensalada de lechuga, tomate y pepino, 1 litro de salsa y rosca navideña. 10% de descuento con Credisiman indicado en el anuncio.</p></div><div class="price">$94.15</div></article>
+        </div>
+      </div>
+    </section>
+
+        <section id="kreef" data-view="kreef" data-layout-profile="comparison" role="tabpanel" aria-labelledby="tab-kreef" tabindex="-1" hidden inert>
+      <div class="section-top">
+        <div><span class="section-kicker">Catálogo por validar</span><h2>Kreef</h2></div>
+        <p>Se eliminaron las opciones anteriores a <strong>bandejas</strong>. Esta selección reúne bandejas para compartir, platos fuertes para la cena y ensaladas o adiciones.</p>
+      </div>
+      <div class="notice"><b>Disponibilidad:</b><span>Los productos pueden variar según existencias. Los precios son los del catálogo 2026 y requieren confirmación antes de reservar.</span></div>
+
+      <div class="section-top" style="margin-top:1.7rem"><div><span class="section-kicker">1 · Para compartir</span><h2 style="font-size:clamp(1.7rem,3vw,2.5rem)">Bandejas</h2></div><p>Opciones frías para recibir, compartir o complementar una cena. Haz clic en cada imagen para ver el menú original ampliado.</p></div>
+      <div class="card-strip">
+        <div class="picture-wrap"><button type="button" data-zoom="assets/kreef-bandejas-1.jpg" data-alt="Bandejas Kreef: Deluxe, Bon Appetit, Antipasto, Ibérica y Twinkling Star"><img src="assets/kreef-bandejas-1.jpg" alt="Bandejas Kreef Deluxe, Bon Appetit, Antipasto, Ibérica y Twinkling Star"><span>Ver menú de bandejas</span></button></div>
+        <div class="picture-wrap"><button type="button" data-zoom="assets/kreef-bandejas-2.jpg" data-alt="Bandejas Kreef: Holly Jolly, Festive Crown, Merry Bomb y Merry Dip Bites"><img src="assets/kreef-bandejas-2.jpg" alt="Bandejas Kreef Holly Jolly, Festive Crown, Merry Bomb y Merry Dip Bites"><span>Ver más bandejas</span></button></div>
+        <div class="picture-wrap"><button type="button" data-zoom="assets/kreef-bandejas-familiares.jpg" data-alt="Bandejas Kreef Familiar 1, Familiar 2, Pavo Light y Gourmet"><img src="assets/kreef-bandejas-familiares.jpg" alt="Bandejas Kreef Familiar 1, Familiar 2, Pavo Light y Gourmet"><span>Ver bandejas familiares</span></button></div>
+      </div>
+      <div class="cards">
+        <article class="menu-card"><span class="tag">12 personas</span><h3>Familiar 1 / Familiar 2</h3><p>Carnes frías, quesos, fruta, galletas y acompañamientos.</p><div class="price">$36 <small>cada una</small></div></article>
+        <article class="menu-card"><span class="tag">12 / 18 personas</span><h3>Pavo Light / Gourmet</h3><p>Tablas de quesos, carnes frías, fruta y acompañamientos.</p><div class="price">$42 / $49 <small>cada una</small></div></article>
+        <article class="menu-card"><span class="tag">25 / 22 personas</span><h3>Bon Appetit / Deluxe</h3><p>Bandejas grandes de carnes frías, quesos, frutas y complementos.</p><div class="price">$79 / $64 <small>cada una</small></div></article>
+        <article class="menu-card"><span class="tag">6–15 personas</span><h3>Antipasto / Ibérica</h3><p>Opciones de embutidos, quesos y vegetales para compartir.</p><div class="price">$38 / $49 <small>cada una</small></div></article>
+        <article class="menu-card"><span class="tag">10–14 personas</span><h3>Festive Crown / Holly Jolly</h3><p>Presentaciones temáticas con carnes frías, quesos, fruta y acompañamientos.</p><div class="price">$26 / $37 <small>cada una</small></div></article>
+        <article class="menu-card"><span class="tag">12 personas</span><h3>Merry Bomb</h3><p>Bandeja con aceituna rellena, gouda ahumado, jamón serrano, lomito, fruta y embutidos.</p><div class="price">$44 <small>cada una</small></div></article>
+      </div>
+
+      <div class="section-top" style="margin-top:2.2rem"><div><span class="section-kicker">2 · Cena del día</span><h2 style="font-size:clamp(1.7rem,3vw,2.5rem)">Platos fuertes</h2></div><p>Proteínas para servir como plato principal. Haz clic en las imágenes para abrir las páginas del catálogo.</p></div>
+      <div class="card-strip">
+        <div class="picture-wrap"><button type="button" data-zoom="assets/kreef-lomo-chuletas.jpg" data-alt="Lomo de cerdo relleno y corona de chuletas Kreef"><img src="assets/kreef-lomo-chuletas.jpg" alt="Lomo de cerdo relleno y corona de chuletas Kreef"><span>Ver lomo y chuletas</span></button></div>
+        <div class="picture-wrap"><button type="button" data-zoom="assets/kreef-proteinas.jpg" data-alt="Pavo a la naranja, jamón lechón y roast beef Kreef"><img src="assets/kreef-proteinas.jpg" alt="Pavo a la naranja, jamón lechón y roast beef Kreef"><span>Ver proteínas</span></button></div>
+        <div class="picture-wrap"><button type="button" data-zoom="assets/kreef-especialidades.jpg" data-alt="Pierna de cerdo glaseada y lomo de res relleno Kreef"><img src="assets/kreef-especialidades.jpg" alt="Pierna de cerdo glaseada y lomo de res relleno Kreef"><span>Ver pierna y lomo</span></button></div>
+      </div>
+      <div class="cards">
+        <article class="menu-card"><span class="tag">10 / 20 personas</span><h3>Pierna de cerdo glaseada</h3><p>Presentaciones de 5 lb y 10 lb.</p><div class="price">$9.65 <small>por lb</small></div></article>
+        <article class="menu-card"><span class="tag">10 / 30 personas</span><h3>Lomo de res relleno</h3><p>Presentaciones de 5 lb y 10 lb.</p><div class="price">$15.95 <small>por lb</small></div></article>
+        <article class="menu-card"><span class="tag">10 / 30 personas</span><h3>Lomo de cerdo relleno</h3><p>Presentaciones de 5 lb y 10 lb.</p><div class="price">$10.95 <small>por lb</small></div></article>
+        <article class="menu-card"><span class="tag">12–15 personas</span><h3>Corona de chuletas</h3><p>Peso mínimo de 9 lb (4,082 g).</p><div class="price">$10.15 <small>por lb</small></div></article>
+        <article class="menu-card"><span class="tag">15–18 personas</span><h3>Pavo a la naranja / Jamón lechón</h3><p>Peso aproximado de 7 lb para cada presentación.</p><div class="price">$10.55 / $12.35 <small>por lb</small></div></article>
+        <article class="menu-card"><span class="tag">15–18 personas</span><h3>Roast beef / Jamón Virginia</h3><p>Roast beef con peso aproximado de 7 lb; jamón Virginia de 6 lb rinde para 15 personas.</p><div class="price">$16.25 / $9.95 <small>por lb</small></div></article>
+      </div>
+
+      <div class="section-top" style="margin-top:2.2rem"><div><span class="section-kicker">3 · Complementos</span><h2 style="font-size:clamp(1.7rem,3vw,2.5rem)">Ensaladas y adiciones</h2></div><p>Guarniciones para acompañar la cena o completar un pedido. Las imágenes se abren en tamaño completo al hacer clic.</p></div>
+      <div class="card-strip">
+        <div class="picture-wrap"><button type="button" data-zoom="assets/kreef-adiciones.jpg" data-alt="Jamón Virginia, arroz capeado y tamales Kreef"><img src="assets/kreef-adiciones.jpg" alt="Jamón Virginia, arroz capeado y tamales Kreef"><span>Ver adiciones</span></button></div>
+        <div class="picture-wrap"><button type="button" data-zoom="assets/kreef-ensaladas.jpg" data-alt="Ensaladas y postres Kreef"><img src="assets/kreef-ensaladas.jpg" alt="Ensaladas y postres Kreef"><span>Ver ensaladas</span></button></div>
+        <div class="picture-wrap"><button type="button" data-zoom="assets/kreef-proteinas.jpg" data-alt="Cena Kreef con pavo, jamón lechón y roast beef"><img src="assets/kreef-proteinas.jpg" alt="Cena Kreef con pavo, jamón lechón y roast beef"><span>Ver cena completa</span></button></div>
+      </div>
+      <div class="cards">
+        <article class="menu-card"><span class="tag">10–12 personas</span><h3>Arroz capeado</h3><p>Guarnición del catálogo de special sides.</p><div class="price">$20.00 <small>por bandeja</small></div></article>
+        <article class="menu-card"><span class="tag">12 unidades</span><h3>Tamales</h3><p>12 de gallina, 12 de azúcar o mix de 6 de cada uno.</p><div class="price">$18.95 / $17.75 <small>gallina / azúcar</small></div></article>
+        <article class="menu-card"><span class="tag">10–12 personas</span><h3>Ensalada rusa / papa</h3><p>2.5 lb (1,133 g) por presentación.</p><div class="price">$18.40 <small>cada una</small></div></article>
+        <article class="menu-card"><span class="tag">10–12 personas</span><h3>Ensalada Waldorf</h3><p>2.5 lb (1,133 g) por presentación.</p><div class="price">$23.75 <small>cada una</small></div></article>
+        <article class="menu-card"><span class="tag">Referencia</span><h3>Merry Dip Bites</h3><p>Crostinis con dips de blue cheese, frutos rojos y pepino, entre otros ingredientes.</p><div class="price">$20.00 <small>por bandeja</small></div></article>
+        <article class="menu-card"><span class="tag">Referencia</span><h3>Postres</h3><p>Cheesecake de higo o cheesecake de fresa.</p><div class="price">$22.00 <small>cada uno</small></div></article>
+      </div>
+    </section>
+
+
+    <section id="sopon" data-view="sopon" data-layout-profile="decision" role="tabpanel" aria-labelledby="tab-sopon" tabindex="-1" hidden inert>
+      <div class="section-top">
+        <div><span class="section-kicker">Cotizaciones emitidas</span><h2>El Sopón Típico</h2></div>
+        <p>Dos opciones sugeridas para consideración general. Ambas cotizaciones son para 15 servicios, con entrega programada el 31 de diciembre de 2026 a las 5:00 p.m.</p>
+      </div>
+      <div class="notice"><b>Importante:</b><span>Estas son cotizaciones específicas, no precios estimados. Fueron emitidas el 11 de diciembre de 2026 y tienen vigencia de 15 días calendario desde la emisión.</span></div>
+            <div class="maqui-grid" style="margin-top:1.2rem">
+        <div class="maqui-image"><img src="assets/sopon-menu.jpg" alt="Menú 2026 de eventos navideños de El Sopón Típico"><button type="button" data-zoom="assets/sopon-menu.jpg" data-alt="Menú 2026 de eventos navideños de El Sopón Típico">Ampliar menú</button></div>
+        <div class="maqui-list">
+          <article class="maqui-card"><div><span class="tag">Menú visual de referencia</span><h3>Eventos navideños 2026</h3><p>El afiche muestra las opciones generales de El Sopón Típico. Al hacer clic se abre a tamaño completo para revisar sus platos e inclusiones.</p></div></article>
+          <article class="maqui-card"><div><span class="tag pine">Opciones cotizadas</span><h3>Las dos propuestas de abajo</h3><p>La cotización 1 corresponde a pechuga de pollo en salsa de champiñones. La cotización 4 corresponde a pierna de cerdo en salsa de ciruela.</p></div></article>
+          <article class="maqui-card"><div><span class="tag">Alcance</span><h3>15 servicios por cotización</h3><p>Cada propuesta cotizada incluye plato fuerte, acompañamiento, ensalada, postre y una bebida a elegir, más servicio de entrega.</p></div></article>
+        </div>
+      </div>
+
+      <div class="quote-grid" style="margin-top:1.2rem">
+        <article class="quote-card">
+          <div class="quote-head"><span class="tag">Opción 1 · cotizada</span><h3>Pechuga de pollo en salsa de champiñones</h3></div>
+          <div class="quote-body">
+            <p>Menú de temporada listo para disfrutar con arroz primavera, ensalada, postre y una bebida a elegir.</p>
+            <div class="quote-meta"><div><b>15</b><span>servicios</span></div><div><b>$14.95</b><span>por servicio</span></div><div><b>$10.00</b><span>entrega</span></div></div>
+            <ul><li>Subtotal con IVA incluido: $224.25</li><li>Anticipo requerido: 50% ($117.13)</li><li>Entrega: 31/12/2026 · 5:00 p.m.</li></ul>
+            <div class="quote-total"><span>Total a pagar<br>incluye entrega</span><strong>$234.25</strong></div>
+          </div>
+        </article>
+        <article class="quote-card">
+          <div class="quote-head alt"><span class="tag">Opción 4 · cotizada</span><h3>Pierna de cerdo en salsa de ciruela</h3></div>
+          <div class="quote-body">
+            <p>Menú de temporada listo para disfrutar con arroz con vegetales, ensalada, postre y una bebida a elegir.</p>
+            <div class="quote-meta"><div><b>15</b><span>servicios</span></div><div><b>$16.95</b><span>por servicio</span></div><div><b>$10.00</b><span>entrega</span></div></div>
+            <ul><li>Subtotal con IVA incluido: $254.25</li><li>Anticipo requerido: 50% ($132.13)</li><li>Entrega: 31/12/2026 · 5:00 p.m.</li></ul>
+            <div class="quote-total"><span>Total a pagar<br>incluye entrega</span><strong>$264.25</strong></div>
+          </div>
+        </article>
+      </div>
+      <div class="conditions"><strong>Condiciones de pago indicadas en ambas cotizaciones</strong><ul><li>Anticipo del 50% para confirmar la reserva.</li><li>50% restante contra entrega y recepción satisfactoria.</li><li>La cotización se hace efectiva con aceptación y pago de anticipo.</li></ul></div>
+    </section>
+
+    <section id="comparar" data-view="comparar" data-layout-profile="comparison" role="tabpanel" aria-labelledby="tab-comparar" tabindex="-1" hidden inert>
+      <div class="section-top">
+        <div><span class="section-kicker">Vista de decisión</span><h2>Comparar opciones</h2></div>
+        <p>La tabla resume lo que está confirmado en cada material. No ordena proveedores ni sustituye la confirmación de condiciones finales.</p>
+      </div>
+      <div class="comparison">
+        <table>
+          <thead><tr><th>Proveedor</th><th>Opción destacada</th><th>Precio visible</th><th>Alcance</th><th>Estado</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Tipicos Margoth</strong></td><td>Pavo 19 lb / Lomo relleno</td><td>$185 / $149</td><td>20 / 15 personas aprox., según combo</td><td><span class="state time">Trabaja hasta el 30</span></td></tr>
+            <tr><td><strong>Maquilishuat</strong></td><td>Pernil ahumado / Lomo relleno</td><td>$98.95 / $86.95</td><td>15 / 12 personas o porciones</td><td><span class="state verify">Vigencia indicada al 31 dic.</span></td></tr>
+            <tr><td><strong>Kreef</strong></td><td>Bandejas / Especialidades</td><td>$36–$49 / desde $9.65 por lb</td><td>Desde 12 personas o por libra</td><td><span class="state verify">Requiere validar</span></td></tr>
+            <tr><td><strong>El Sopón Típico</strong></td><td>Pollo en champiñones</td><td>$234.25 total</td><td>15 servicios + entrega</td><td><span class="state quote">Cotización emitida</span></td></tr>
+            <tr><td><strong>El Sopón Típico</strong></td><td>Pierna en salsa de ciruela</td><td>$264.25 total</td><td>15 servicios + entrega</td><td><span class="state quote">Cotización emitida</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="cards two" style="margin-top:1.2rem">
+        <article class="menu-card"><span class="tag pine">Confirmar antes de reservar</span><h3>Checklist de decisión</h3><ul><li>Número definitivo de personas.</li><li>Fecha y ventana de entrega.</li><li>Disponibilidad del producto específico.</li><li>Impuestos, envío y anticipo aplicable.</li></ul></article>
+        <article class="menu-card"><span class="tag berry">Sin recomendación automática</span><h3>Cómo leer los montos</h3><p>Los precios de Margoth, Maquilishuat y Kreef son precios de catálogo. Los montos de El Sopón Típico son totales de cotizaciones para 15 servicios e incluyen un cargo de entrega de $10.00.</p></article>
+      </div>
+      <div class="source-box"><div><strong>Fuentes usadas:</strong> Banquetes 2026 de Tipicos Margoth; Catálogo navideño Kreef 2026; imágenes de banquetes navideños Maquilishuat; cotizaciones de El Sopón Típico opciones 1 y 4, emitidas el 11/12/2026.</div><span>Versión inicial</span></div>
+    </section>
+  </main>
+  <dialog id="image-dialog" aria-label="Imagen ampliada"><button type="button" aria-label="Cerrar imagen" id="close-dialog">×</button><img id="dialog-image" alt=""></dialog>
+  <footer>Material interno de referencia. Precios, productos, restricciones y disponibilidad deben validarse directamente con cada proveedor antes de confirmar una reserva.</footer>
+  <script>
+    (() => {
+      const tabs = [...document.querySelectorAll('[role="tab"]')];
+      const panels = tabs.map(tab => document.getElementById(tab.getAttribute('aria-controls')));
+      const activate = (id, focus = false) => {
+        const found = tabs.findIndex(t => t.dataset.tab === id);
+        const index = found < 0 ? 0 : found;
+        tabs.forEach((tab, i) => { const active = i === index; tab.setAttribute('aria-selected', active); tab.tabIndex = active ? 0 : -1; panels[i].hidden = !active; panels[i].inert = !active; });
+        if (location.hash.slice(1) !== tabs[index].dataset.tab) history.replaceState(null, '', '#' + tabs[index].dataset.tab);
+        if (focus) panels[index].focus({preventScroll:true});
+      };
+      tabs.forEach((tab, index) => {
+        tab.addEventListener('click', () => activate(tab.dataset.tab, true));
+        tab.addEventListener('keydown', e => { if (!['ArrowRight','ArrowLeft','Home','End'].includes(e.key)) return; e.preventDefault(); const next = e.key === 'Home' ? 0 : e.key === 'End' ? tabs.length - 1 : (index + (e.key === 'ArrowRight' ? 1 : -1) + tabs.length) % tabs.length; tabs[next].focus(); activate(tabs[next].dataset.tab); });
+      });
+      const syncHash = () => activate(location.hash.slice(1) || 'resumen');
+      addEventListener('hashchange', syncHash); syncHash();
+      const dialog = document.getElementById('image-dialog'), dialogImage = document.getElementById('dialog-image');
+      const openZoom = (src, alt) => { dialogImage.src = src; dialogImage.alt = alt || ''; dialog.showModal(); };
+      document.querySelectorAll('[data-zoom]').forEach(btn => btn.addEventListener('click', () => openZoom(btn.dataset.zoom, btn.dataset.alt)));
+      document.querySelectorAll('.catalog-intro img').forEach(img => {
+        img.tabIndex = 0; img.setAttribute('role', 'button'); img.setAttribute('aria-label', 'Ampliar imagen del menú'); img.style.cursor = 'zoom-in';
+        img.addEventListener('click', () => openZoom(img.currentSrc || img.src, img.alt));
+        img.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openZoom(img.currentSrc || img.src, img.alt); } });
+      });
+      document.getElementById('close-dialog').addEventListener('click', () => dialog.close());
+      dialog.addEventListener('click', e => { if (e.target === dialog) dialog.close(); });
+    })();
+  </script>
+</body>
+</html>
