@@ -1,0 +1,130 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="375mm" height="300mm" viewBox="0 0 375 300">
+  <title>CJ79 / Etapa 2 / Soportes triangulares</title>
+  <rect x="0" y="0" width="375" height="300" fill="white" stroke="none" />
+  <text x="10" y="12" fill="#147a69" font-family="Arial, sans-serif" font-size="5.1" font-weight="700" text-anchor="start">ETAPA 2 · SOPORTES TRIANGULARES</text>
+  <text x="10" y="21" fill="#23343b" font-family="Arial, sans-serif" font-size="2.9" font-weight="400" text-anchor="start">S1–S3 equidistantes · ubicación en planta y sección conceptual</text>
+  <text x="10" y="29" fill="#5b6b73" font-family="Arial, sans-serif" font-size="2.2" font-weight="400" text-anchor="start">CJ79 · Detalle geométrico aprobado en CJ78, asignado a Etapa 2. Dimensionamiento estructural pendiente.</text>
+  <line x1="10" y1="35" x2="366" y2="35" stroke="#5b6b73" stroke-width=".25" />
+  <g id="planta-soportes-triangulares">
+    <polygon points="30.214968465,170.000000000 175.000000000,170.000000000 175.000000000,130.000000000 210.743122263,130.000000000 194.772363559,56.293861391 42.572363559,56.293861391" fill="#fbf0d9" stroke="#a4672f" stroke-width=".42" />
+    <polygon points="137.184118585,200.000000000 175.000000000,200.000000000 175.000000000,170.000000000 137.184118585,170.000000000" fill="#e6f2ef" stroke="#2378a5" stroke-width=".30" />
+    <polygon points="175.000000000,200.000000000 225.910829192,200.000000000 210.743122263,130.000000000 175.000000000,130.000000000" fill="#f0f1df" stroke="#23343b" stroke-width=".30" />
+    <line x1="55" y1="170" x2="55" y2="56.293861391" stroke="#cad6d1" stroke-width=".12" stroke-dasharray=".5 .5" />
+    <line x1="75" y1="170" x2="75" y2="56.293861391" stroke="#cad6d1" stroke-width=".12" stroke-dasharray=".5 .5" />
+    <line x1="95" y1="170" x2="95" y2="56.293861391" stroke="#cad6d1" stroke-width=".12" stroke-dasharray=".5 .5" />
+    <line x1="115" y1="170" x2="115" y2="56.293861391" stroke="#cad6d1" stroke-width=".12" stroke-dasharray=".5 .5" />
+    <line x1="135" y1="170" x2="135" y2="56.293861391" stroke="#cad6d1" stroke-width=".12" stroke-dasharray=".5 .5" />
+    <line x1="155" y1="170" x2="155" y2="56.293861391" stroke="#cad6d1" stroke-width=".12" stroke-dasharray=".5 .5" />
+    <line x1="175" y1="170" x2="175" y2="56.293861391" stroke="#cad6d1" stroke-width=".12" stroke-dasharray=".5 .5" />
+    <line x1="195" y1="170" x2="195" y2="56.293861391" stroke="#cad6d1" stroke-width=".12" stroke-dasharray=".5 .5" />
+    <line x1="30.214968465" y1="170" x2="219.410383365" y2="170" stroke="#cad6d1" stroke-width=".12" stroke-dasharray=".5 .5" />
+    <line x1="32.388535388" y1="150" x2="215.076752814" y2="150" stroke="#cad6d1" stroke-width=".12" stroke-dasharray=".5 .5" />
+    <line x1="34.562102312" y1="130" x2="210.743122263" y2="130" stroke="#cad6d1" stroke-width=".12" stroke-dasharray=".5 .5" />
+    <line x1="36.735669235" y1="110" x2="206.409491712" y2="110" stroke="#cad6d1" stroke-width=".12" stroke-dasharray=".5 .5" />
+    <line x1="38.909236159" y1="90" x2="202.075861161" y2="90" stroke="#cad6d1" stroke-width=".12" stroke-dasharray=".5 .5" />
+    <line x1="41.082803082" y1="70" x2="197.742230609" y2="70" stroke="#cad6d1" stroke-width=".12" stroke-dasharray=".5 .5" />
+    <line x1="94.669798247" y1="130" x2="94.669798247" y2="56.293861391" stroke="#23343b" stroke-width=".35" />
+    <line x1="150.772363559" y1="130" x2="150.772363559" y2="56.293861391" stroke="#23343b" stroke-width=".35" />
+    <line x1="34.562102312" y1="130" x2="210.743122263" y2="130" stroke="#147a69" stroke-width=".40" />
+    <polygon points="154.220748145,173.893861391 167.920480649,173.893861391 167.920480649,153.893861391 154.220748145,153.893861391" fill="none" stroke="#aebbb5" stroke-width=".20" stroke-dasharray=".8 .7" />
+    <polygon points="154.220748145,198.893861391 225.671149389,198.893861391 220.254111200,173.893861391 154.220748145,173.893861391" fill="none" stroke="#aebbb5" stroke-width=".20" stroke-dasharray=".8 .7" />
+    <polygon points="167.920480649,173.893861391 191.920480649,173.893861391 191.920480649,153.893861391 167.920480649,153.893861391" fill="none" stroke="#aebbb5" stroke-width=".20" stroke-dasharray=".8 .7" />
+    <polygon points="191.920480649,173.893861391 220.254111200,173.893861391 215.920480649,153.893861391 191.920480649,153.893861391" fill="none" stroke="#aebbb5" stroke-width=".20" stroke-dasharray=".8 .7" />
+    <text x="67" y="84" fill="#147a69" font-family="Arial, sans-serif" font-size="2.4" font-weight="700" text-anchor="middle">L4 sobre L1</text>
+    <text x="123" y="84" fill="#147a69" font-family="Arial, sans-serif" font-size="2.4" font-weight="700" text-anchor="middle">L5 sobre L2</text>
+    <text x="175" y="84" fill="#a4672f" font-family="Arial, sans-serif" font-size="2.4" font-weight="700" text-anchor="middle">E2</text>
+    <text x="93" y="156" fill="#a4672f" font-family="Arial, sans-serif" font-size="2.4" font-weight="700" text-anchor="middle">Terraza / franja de 2,00 m</text>
+    <text x="195" y="180" fill="#147a69" font-family="Arial, sans-serif" font-size="2.0" font-weight="400" text-anchor="middle">Local 6</text>
+    <text x="156" y="188" fill="#2378a5" font-family="Arial, sans-serif" font-size="1.8" font-weight="400" text-anchor="middle">Pasillo</text>
+    <g id="soporte-S1" data-model-x="1.55" data-model-y="9" data-status="geometrico-no-calculado">
+      <polygon points="44.000000000,129.600000000 48.000000000,129.600000000 48.000000000,126.600000000 44.000000000,126.600000000" fill="#e9cd99" stroke="#a4672f" stroke-width=".25" />
+      <polygon points="43.400000000,130.400000000 48.600000000,130.400000000 46.000000000,169.200000000" fill="none" stroke="#a4672f" stroke-width=".30" stroke-dasharray="1 .6" />
+      <line x1="46" y1="170" x2="46" y2="122" stroke="#a4672f" stroke-width=".14" stroke-dasharray=".5 .5" />
+      <text x="46" y="120.4" fill="#a4672f" font-family="Arial, sans-serif" font-size="2.3" font-weight="700" text-anchor="middle">S1</text>
+      <text x="46" y="138" fill="#a4672f" font-family="Arial, sans-serif" font-size="2.5" font-weight="400" text-anchor="middle">↓</text>
+    </g>
+    <g id="soporte-S2" data-model-x="4.155" data-model-y="9" data-status="geometrico-no-calculado">
+      <polygon points="96.100000000,129.600000000 100.100000000,129.600000000 100.100000000,126.600000000 96.100000000,126.600000000" fill="#e9cd99" stroke="#a4672f" stroke-width=".25" />
+      <polygon points="95.500000000,130.400000000 100.700000000,130.400000000 98.100000000,169.200000000" fill="none" stroke="#a4672f" stroke-width=".30" stroke-dasharray="1 .6" />
+      <line x1="98.1" y1="170" x2="98.1" y2="122" stroke="#a4672f" stroke-width=".14" stroke-dasharray=".5 .5" />
+      <text x="98.1" y="120.4" fill="#a4672f" font-family="Arial, sans-serif" font-size="2.3" font-weight="700" text-anchor="middle">S2</text>
+      <text x="98.1" y="138" fill="#a4672f" font-family="Arial, sans-serif" font-size="2.5" font-weight="400" text-anchor="middle">↓</text>
+    </g>
+    <g id="soporte-S3" data-model-x="6.76" data-model-y="9" data-status="geometrico-no-calculado">
+      <polygon points="148.200000000,129.600000000 152.200000000,129.600000000 152.200000000,126.600000000 148.200000000,126.600000000" fill="#e9cd99" stroke="#a4672f" stroke-width=".25" />
+      <polygon points="147.600000000,130.400000000 152.800000000,130.400000000 150.200000000,169.200000000" fill="none" stroke="#a4672f" stroke-width=".30" stroke-dasharray="1 .6" />
+      <line x1="150.2" y1="170" x2="150.2" y2="122" stroke="#a4672f" stroke-width=".14" stroke-dasharray=".5 .5" />
+      <text x="150.2" y="120.4" fill="#a4672f" font-family="Arial, sans-serif" font-size="2.3" font-weight="700" text-anchor="middle">S3</text>
+      <text x="150.2" y="138" fill="#a4672f" font-family="Arial, sans-serif" font-size="2.5" font-weight="400" text-anchor="middle">↓</text>
+    </g>
+    <line x1="46" y1="113" x2="46" y2="114.3" stroke="#2378a5" stroke-width=".13" />
+    <line x1="98.1" y1="113" x2="98.1" y2="114.3" stroke="#2378a5" stroke-width=".13" />
+    <line x1="46" y1="113" x2="98.1" y2="113" stroke="#2378a5" stroke-width=".18" />
+    <line x1="45.35" y1="112.35" x2="46.65" y2="113.65" stroke="#2378a5" stroke-width=".18" />
+    <line x1="97.45" y1="112.35" x2="98.75" y2="113.65" stroke="#2378a5" stroke-width=".18" />
+    <g transform="translate(72.050000,113.000000) rotate(0.0000)">
+      <rect x="-4.081" y="-1.606" width="8.162" height="2.464" fill="white" stroke="none" />
+      <text x="0" y="0.22" fill="#2378a5" font-family="Arial, sans-serif" font-size="2.2" font-weight="700" text-anchor="middle">2,605 m</text>
+    </g>
+    <line x1="98.1" y1="113" x2="98.1" y2="114.3" stroke="#2378a5" stroke-width=".13" />
+    <line x1="150.2" y1="113" x2="150.2" y2="114.3" stroke="#2378a5" stroke-width=".13" />
+    <line x1="98.1" y1="113" x2="150.2" y2="113" stroke="#2378a5" stroke-width=".18" />
+    <line x1="97.45" y1="112.35" x2="98.75" y2="113.65" stroke="#2378a5" stroke-width=".18" />
+    <line x1="149.55" y1="112.35" x2="150.85" y2="113.65" stroke="#2378a5" stroke-width=".18" />
+    <g transform="translate(124.150000,113.000000) rotate(0.0000)">
+      <rect x="-4.081" y="-1.606" width="8.162" height="2.464" fill="white" stroke="none" />
+      <text x="0" y="0.22" fill="#2378a5" font-family="Arial, sans-serif" font-size="2.2" font-weight="700" text-anchor="middle">2,605 m</text>
+    </g>
+    <line x1="35.4" y1="170" x2="36.7" y2="170" stroke="#2378a5" stroke-width=".13" />
+    <line x1="35.4" y1="130" x2="36.7" y2="130" stroke="#2378a5" stroke-width=".13" />
+    <line x1="35.4" y1="170" x2="35.4" y2="130" stroke="#2378a5" stroke-width=".18" />
+    <line x1="34.75" y1="170.65" x2="36.05" y2="169.35" stroke="#2378a5" stroke-width=".18" />
+    <line x1="34.75" y1="130.65" x2="36.05" y2="129.35" stroke="#2378a5" stroke-width=".18" />
+    <g transform="translate(35.400000,150.000000) rotate(-90.0000)">
+      <rect x="-3.498" y="-1.606" width="6.996" height="2.464" fill="white" stroke="none" />
+      <text x="0" y="0.22" fill="#2378a5" font-family="Arial, sans-serif" font-size="2.2" font-weight="700" text-anchor="middle">2,00 m</text>
+    </g>
+    <line x1="98.1" y1="174" x2="98.1" y2="124" stroke="#2378a5" stroke-width=".18" stroke-dasharray="1.5 .7 .3 .7" />
+    <text x="94" y="125" fill="#2378a5" font-family="Arial, sans-serif" font-size="2.1" font-weight="700" text-anchor="middle">A</text>
+    <text x="94" y="174" fill="#2378a5" font-family="Arial, sans-serif" font-size="2.1" font-weight="700" text-anchor="middle">A</text>
+    <text x="94" y="195" fill="#5b6b73" font-family="Arial, sans-serif" font-size="1.75" font-weight="400" text-anchor="middle">Muros PB en gris: referencia inferior, no apoyos calculados.</text>
+  </g>
+  <g>
+    <rect x="233" y="45" width="133" height="42" fill="#f3f7f5" stroke="#d4dfdc" stroke-width=".18" />
+    <text x="238" y="52" fill="#a4672f" font-family="Arial, sans-serif" font-size="2.65" font-weight="700" text-anchor="start">UBICACIÓN UNIFORME</text>
+    <text x="238" y="59" fill="#23343b" font-family="Arial, sans-serif" font-size="2.05" font-weight="400" text-anchor="start">S1: X = 1,550 m; Y = 9,000 m.</text>
+    <text x="238" y="64" fill="#23343b" font-family="Arial, sans-serif" font-size="2.05" font-weight="400" text-anchor="start">S2: X = 4,155 m; Y = 9,000 m.</text>
+    <text x="238" y="69" fill="#23343b" font-family="Arial, sans-serif" font-size="2.05" font-weight="400" text-anchor="start">S3: X = 6,760 m; Y = 9,000 m.</text>
+    <text x="238" y="74" fill="#23343b" font-family="Arial, sans-serif" font-size="2.05" font-weight="400" text-anchor="start">S1–S2 = S2–S3 = 2,605 m.</text>
+    <text x="238" y="79" fill="#23343b" font-family="Arial, sans-serif" font-size="2.05" font-weight="400" text-anchor="start">Ejes independientes de la retícula de columnas.</text>
+    <text x="238" y="84" fill="#23343b" font-family="Arial, sans-serif" font-size="2.05" font-weight="400" text-anchor="start">Triángulos en planta: símbolos, no ancho real.</text>
+  </g>
+  <text x="238" y="108" fill="#a4672f" font-family="Arial, sans-serif" font-size="2.7" font-weight="700" text-anchor="start">SECCIÓN A–A · ESQUEMA SIN ESCALA</text>
+  <rect x="247" y="137" width="106" height="5" fill="#e6d3b4" stroke="#a4672f" stroke-width=".35" />
+  <line x1="252" y1="144" x2="350" y2="144" stroke="#a4672f" stroke-width=".55" />
+  <line x1="252" y1="144" x2="350" y2="202" stroke="#a4672f" stroke-width=".55" />
+  <line x1="350" y1="144" x2="350" y2="202" stroke="#a4672f" stroke-width=".55" />
+  <rect x="350" y="142" width="5" height="84" fill="#d8e0df" stroke="#23343b" stroke-width=".25" stroke-dasharray="1 .7" />
+  <line x1="252" y1="129" x2="252" y2="130.3" stroke="#2378a5" stroke-width=".13" />
+  <line x1="350" y1="129" x2="350" y2="130.3" stroke="#2378a5" stroke-width=".13" />
+  <line x1="252" y1="129" x2="350" y2="129" stroke="#2378a5" stroke-width=".18" />
+  <line x1="251.35" y1="128.35" x2="252.65" y2="129.65" stroke="#2378a5" stroke-width=".18" />
+  <line x1="349.35" y1="128.35" x2="350.65" y2="129.65" stroke="#2378a5" stroke-width=".18" />
+  <g transform="translate(301.000000,129.000000) rotate(0.0000)">
+    <rect x="-12.19" y="-1.679" width="24.38" height="2.576" fill="white" stroke="none" />
+    <text x="0" y="0.23" fill="#2378a5" font-family="Arial, sans-serif" font-size="2.3" font-weight="700" text-anchor="middle">Franja Y7–Y9: 2,00 m</text>
+  </g>
+  <text x="250" y="154" fill="#23343b" font-family="Arial, sans-serif" font-size="2.0" font-weight="400" text-anchor="start">Borde hacia patio</text>
+  <text x="278" y="193" fill="#a4672f" font-family="Arial, sans-serif" font-size="2.15" font-weight="700" text-anchor="start">Ménsula triangular</text>
+  <text x="238" y="216" fill="#23343b" font-family="Arial, sans-serif" font-size="2.15" font-weight="400" text-anchor="start">Base resistente y conexión por diseñar.</text>
+  <text x="238" y="223" fill="#23343b" font-family="Arial, sans-serif" font-size="2.15" font-weight="400" text-anchor="start">Altura, perfiles y anclajes: sin definir.</text>
+  <text x="238" y="230" fill="#23343b" font-family="Arial, sans-serif" font-size="2.15" font-weight="400" text-anchor="start">Sin poste nuevo ni cimentación acreditada.</text>
+  <rect x="10" y="227" width="214" height="48" fill="#f3f7f5" stroke="#d4dfdc" stroke-width=".18" />
+  <text x="15" y="235" fill="#147a69" font-family="Arial, sans-serif" font-size="2.7" font-weight="700" text-anchor="start">ALCANCE DEL DETALLE</text>
+  <text x="15" y="243" fill="#23343b" font-family="Arial, sans-serif" font-size="2.15" font-weight="400" text-anchor="start">Conserva tres posiciones equidistantes de CJ74 y representa los triángulos solicitados.</text>
+  <text x="15" y="250" fill="#23343b" font-family="Arial, sans-serif" font-size="2.15" font-weight="400" text-anchor="start">No copia la ménsula antigua: la terraza pasó de 0,70 m a una franja de 2,00 m.</text>
+  <text x="15" y="257" fill="#23343b" font-family="Arial, sans-serif" font-size="2.15" font-weight="400" text-anchor="start">Cantidad, cargas, flecha, anclajes, losa y camino de cargas requieren cálculo.</text>
+  <text x="15" y="264" fill="#23343b" font-family="Arial, sans-serif" font-size="2.15" font-weight="400" text-anchor="start">Revisar gálibo de PB y E2; no invadir puertas, vitrinas ni el paso con bases.</text>
+  <text x="10" y="287" fill="#5b6b73" font-family="Arial, sans-serif" font-size="2.35" font-weight="400" text-anchor="start">Anteproyecto geométrico · el símbolo no certifica capacidad ni constituye detalle para fabricación.</text>
+</svg>
