@@ -1,0 +1,1585 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="375mm" height="300mm" viewBox="0 0 375 300">
+  <title>CJ79 / ETAPA 2 · ARQUITECTURA · SEGUNDA PLANTA</title>
+  <rect x="0" y="0" width="375" height="300" fill="white" stroke="none" />
+  <defs>
+    <clipPath id="lote-clip">
+      <polygon points="51.209510430,56.841431839 168.286433507,56.841431839 200.996324041,207.799803337 58.461538462,252.000000000 30.000000000,252.000000000" />
+    </clipPath>
+    <clipPath id="fase-previa">
+      <polygon points="100.823961068,238.863365299 200.996324041,207.799803337 192.239099379,167.384615385 100.823961068,167.384615385" fill="white" stroke="none" stroke-width=".3" />
+      <polygon points="86.977807222,243.157073116 100.823961068,238.863365299 100.823961068,167.764508762 86.977807222,167.764508762" fill="white" stroke="none" stroke-width=".3" />
+    </clipPath>
+    <clipPath id="fase-actual">
+      <polygon points="45.047771009,113.538461538 91.284460190,113.538461538 91.284460190,56.841431839 51.209510430,56.841431839" fill="white" stroke="none" stroke-width=".3" />
+      <polygon points="91.284460190,113.538461538 134.440279660,113.538461538 134.440279660,56.841431839 91.284460190,56.841431839" fill="white" stroke="none" stroke-width=".3" />
+      <polygon points="41.703821896,144.307692308 153.076923077,144.307692308 153.076923077,113.538461538 45.047771009,113.538461538" fill="white" stroke="none" stroke-width=".3" />
+      <polygon points="134.440279660,113.538461538 180.571632510,113.538461538 168.286433507,56.841431839 134.440279660,56.841431839" fill="white" stroke="none" stroke-width=".3" />
+    </clipPath>
+  </defs>
+  <text x="8" y="10" fill="#147a69" font-family="Arial, sans-serif" font-size="4.7" font-weight="700" text-anchor="start">ETAPA 2 · ARQUITECTURA · SEGUNDA PLANTA</text>
+  <text x="8" y="18" fill="#23343b" font-family="Arial, sans-serif" font-size="2.55" font-weight="400" text-anchor="start">Distribución CJ78 aprobada · color: trabajo de esta etapa · gris: trabajo previo</text>
+  <text x="8" y="25" fill="#5b6b73" font-family="Arial, sans-serif" font-size="2.1" font-weight="400" text-anchor="start">CJ79 · Geometría conservada. Contornos discontinuos: etapas posteriores o protecciones provisionales.</text>
+  <line x1="8" y1="30" x2="366" y2="30" stroke="#5b6b73" stroke-width=".22" />
+  <g>
+    <polygon points="51.209510430,56.841431839 168.286433507,56.841431839 200.996324041,207.799803337 58.461538462,252.000000000 30.000000000,252.000000000" fill="#fafcfb" stroke="#65777b" stroke-width=".35" />
+    <polygon points="153.076923077,167.384615385 192.239099379,167.384615385 180.571632510,113.538461538 153.076923077,113.538461538" fill="#f8faf9" stroke="#acb9bd" stroke-width=".22" stroke-dasharray="1 .8" />
+    <polygon points="123.987783527,167.384615385 153.076923077,167.384615385 153.076923077,144.307692308 123.987783527,144.307692308" fill="#f8faf9" stroke="#acb9bd" stroke-width=".22" stroke-dasharray="1 .8" />
+  </g>
+  <g id="cuadricula" clip-path="url(#lote-clip)">
+    <line x1="30" y1="253.538461538" x2="30" y2="55.302970301" stroke="#c4d1cf" stroke-width=".18" />
+    <line x1="37.692307692" y1="253.538461538" x2="37.692307692" y2="55.302970301" stroke="#e0e8e5" stroke-width=".12" stroke-dasharray=".5 .6" />
+    <line x1="45.384615385" y1="253.538461538" x2="45.384615385" y2="55.302970301" stroke="#c4d1cf" stroke-width=".18" />
+    <line x1="53.076923077" y1="253.538461538" x2="53.076923077" y2="55.302970301" stroke="#e0e8e5" stroke-width=".12" stroke-dasharray=".5 .6" />
+    <line x1="60.769230769" y1="253.538461538" x2="60.769230769" y2="55.302970301" stroke="#c4d1cf" stroke-width=".18" />
+    <line x1="68.461538462" y1="253.538461538" x2="68.461538462" y2="55.302970301" stroke="#e0e8e5" stroke-width=".12" stroke-dasharray=".5 .6" />
+    <line x1="76.153846154" y1="253.538461538" x2="76.153846154" y2="55.302970301" stroke="#c4d1cf" stroke-width=".18" />
+    <line x1="83.846153846" y1="253.538461538" x2="83.846153846" y2="55.302970301" stroke="#e0e8e5" stroke-width=".12" stroke-dasharray=".5 .6" />
+    <line x1="91.538461538" y1="253.538461538" x2="91.538461538" y2="55.302970301" stroke="#c4d1cf" stroke-width=".18" />
+    <line x1="99.230769231" y1="253.538461538" x2="99.230769231" y2="55.302970301" stroke="#e0e8e5" stroke-width=".12" stroke-dasharray=".5 .6" />
+    <line x1="106.923076923" y1="253.538461538" x2="106.923076923" y2="55.302970301" stroke="#c4d1cf" stroke-width=".18" />
+    <line x1="114.615384615" y1="253.538461538" x2="114.615384615" y2="55.302970301" stroke="#e0e8e5" stroke-width=".12" stroke-dasharray=".5 .6" />
+    <line x1="122.307692308" y1="253.538461538" x2="122.307692308" y2="55.302970301" stroke="#c4d1cf" stroke-width=".18" />
+    <line x1="130" y1="253.538461538" x2="130" y2="55.302970301" stroke="#e0e8e5" stroke-width=".12" stroke-dasharray=".5 .6" />
+    <line x1="137.692307692" y1="253.538461538" x2="137.692307692" y2="55.302970301" stroke="#c4d1cf" stroke-width=".18" />
+    <line x1="145.384615385" y1="253.538461538" x2="145.384615385" y2="55.302970301" stroke="#e0e8e5" stroke-width=".12" stroke-dasharray=".5 .6" />
+    <line x1="153.076923077" y1="253.538461538" x2="153.076923077" y2="55.302970301" stroke="#c4d1cf" stroke-width=".18" />
+    <line x1="160.769230769" y1="253.538461538" x2="160.769230769" y2="55.302970301" stroke="#e0e8e5" stroke-width=".12" stroke-dasharray=".5 .6" />
+    <line x1="168.461538462" y1="253.538461538" x2="168.461538462" y2="55.302970301" stroke="#c4d1cf" stroke-width=".18" />
+    <line x1="176.153846154" y1="253.538461538" x2="176.153846154" y2="55.302970301" stroke="#e0e8e5" stroke-width=".12" stroke-dasharray=".5 .6" />
+    <line x1="183.846153846" y1="253.538461538" x2="183.846153846" y2="55.302970301" stroke="#c4d1cf" stroke-width=".18" />
+    <line x1="191.538461538" y1="253.538461538" x2="191.538461538" y2="55.302970301" stroke="#e0e8e5" stroke-width=".12" stroke-dasharray=".5 .6" />
+    <line x1="199.230769231" y1="253.538461538" x2="199.230769231" y2="55.302970301" stroke="#c4d1cf" stroke-width=".18" />
+    <line x1="206.923076923" y1="253.538461538" x2="206.923076923" y2="55.302970301" stroke="#e0e8e5" stroke-width=".12" stroke-dasharray=".5 .6" />
+    <line x1="214.615384615" y1="253.538461538" x2="214.615384615" y2="55.302970301" stroke="#c4d1cf" stroke-width=".18" />
+    <line x1="28.461538462" y1="252" x2="203.846153846" y2="252" stroke="#c4d1cf" stroke-width=".18" />
+    <line x1="28.461538462" y1="244.307692308" x2="203.846153846" y2="244.307692308" stroke="#e0e8e5" stroke-width=".12" stroke-dasharray=".5 .6" />
+    <line x1="28.461538462" y1="236.615384615" x2="203.846153846" y2="236.615384615" stroke="#c4d1cf" stroke-width=".18" />
+    <line x1="28.461538462" y1="228.923076923" x2="203.846153846" y2="228.923076923" stroke="#e0e8e5" stroke-width=".12" stroke-dasharray=".5 .6" />
+    <line x1="28.461538462" y1="221.230769231" x2="203.846153846" y2="221.230769231" stroke="#c4d1cf" stroke-width=".18" />
+    <line x1="28.461538462" y1="213.538461538" x2="203.846153846" y2="213.538461538" stroke="#e0e8e5" stroke-width=".12" stroke-dasharray=".5 .6" />
+    <line x1="28.461538462" y1="205.846153846" x2="203.846153846" y2="205.846153846" stroke="#c4d1cf" stroke-width=".18" />
+    <line x1="28.461538462" y1="198.153846154" x2="203.846153846" y2="198.153846154" stroke="#e0e8e5" stroke-width=".12" stroke-dasharray=".5 .6" />
+    <line x1="28.461538462" y1="190.461538462" x2="203.846153846" y2="190.461538462" stroke="#c4d1cf" stroke-width=".18" />
+    <line x1="28.461538462" y1="182.769230769" x2="203.846153846" y2="182.769230769" stroke="#e0e8e5" stroke-width=".12" stroke-dasharray=".5 .6" />
+    <line x1="28.461538462" y1="175.076923077" x2="203.846153846" y2="175.076923077" stroke="#c4d1cf" stroke-width=".18" />
+    <line x1="28.461538462" y1="167.384615385" x2="203.846153846" y2="167.384615385" stroke="#e0e8e5" stroke-width=".12" stroke-dasharray=".5 .6" />
+    <line x1="28.461538462" y1="159.692307692" x2="203.846153846" y2="159.692307692" stroke="#c4d1cf" stroke-width=".18" />
+    <line x1="28.461538462" y1="152" x2="203.846153846" y2="152" stroke="#e0e8e5" stroke-width=".12" stroke-dasharray=".5 .6" />
+    <line x1="28.461538462" y1="144.307692308" x2="203.846153846" y2="144.307692308" stroke="#c4d1cf" stroke-width=".18" />
+    <line x1="28.461538462" y1="136.615384615" x2="203.846153846" y2="136.615384615" stroke="#e0e8e5" stroke-width=".12" stroke-dasharray=".5 .6" />
+    <line x1="28.461538462" y1="128.923076923" x2="203.846153846" y2="128.923076923" stroke="#c4d1cf" stroke-width=".18" />
+    <line x1="28.461538462" y1="121.230769231" x2="203.846153846" y2="121.230769231" stroke="#e0e8e5" stroke-width=".12" stroke-dasharray=".5 .6" />
+    <line x1="28.461538462" y1="113.538461538" x2="203.846153846" y2="113.538461538" stroke="#c4d1cf" stroke-width=".18" />
+    <line x1="28.461538462" y1="105.846153846" x2="203.846153846" y2="105.846153846" stroke="#e0e8e5" stroke-width=".12" stroke-dasharray=".5 .6" />
+    <line x1="28.461538462" y1="98.153846154" x2="203.846153846" y2="98.153846154" stroke="#c4d1cf" stroke-width=".18" />
+    <line x1="28.461538462" y1="90.461538462" x2="203.846153846" y2="90.461538462" stroke="#e0e8e5" stroke-width=".12" stroke-dasharray=".5 .6" />
+    <line x1="28.461538462" y1="82.769230769" x2="203.846153846" y2="82.769230769" stroke="#c4d1cf" stroke-width=".18" />
+    <line x1="28.461538462" y1="75.076923077" x2="203.846153846" y2="75.076923077" stroke="#e0e8e5" stroke-width=".12" stroke-dasharray=".5 .6" />
+    <line x1="28.461538462" y1="67.384615385" x2="203.846153846" y2="67.384615385" stroke="#c4d1cf" stroke-width=".18" />
+    <line x1="28.461538462" y1="59.692307692" x2="203.846153846" y2="59.692307692" stroke="#e0e8e5" stroke-width=".12" stroke-dasharray=".5 .6" />
+    <line x1="28.461538462" y1="52" x2="203.846153846" y2="52" stroke="#c4d1cf" stroke-width=".18" />
+  </g>
+  <g clip-path="url(#fase-previa)">
+    <g>
+      <g data-source-id="arquitectura">
+        <polygon points="51.209510430,56.841431839 168.286433507,56.841431839 200.996324041,207.799803337 58.461538462,252.000000000 30.000000000,252.000000000" fill="#edf1f2" stroke="#9aa9af" stroke-width=".4" />
+        <polygon points="45.047771009,113.538461538 91.284460190,113.538461538 91.284460190,56.841431839 51.209510430,56.841431839" fill="#edf1f2" stroke="#9aa9af" stroke-width=".6" />
+        <polygon points="91.284460190,113.538461538 134.440279660,113.538461538 134.440279660,56.841431839 91.284460190,56.841431839" fill="#edf1f2" stroke="#9aa9af" stroke-width=".6" />
+        <polygon points="134.440279660,113.538461538 180.571632510,113.538461538 168.286433507,56.841431839 134.440279660,56.841431839" fill="#edf1f2" stroke="#9aa9af" stroke-width=".6" />
+        <polygon points="41.703821896,144.307692308 153.076923077,144.307692308 153.076923077,113.538461538 45.047771009,113.538461538" fill="#edf1f2" stroke="none" stroke-width=".4" data-source-id="terraza-borde-y700" />
+        <polygon points="123.987783527,167.384615385 153.076923077,167.384615385 153.076923077,144.307692308 123.987783527,144.307692308" fill="#edf1f2" stroke="none" stroke-width=".45" data-source-id="pasillo-sin-invadir-local3" />
+        <polygon points="153.076923077,167.384615385 192.239099379,167.384615385 180.571632510,113.538461538 153.076923077,113.538461538" fill="#edf1f2" stroke="#9aa9af" stroke-width=".6" data-source-id="local6-pared-oeste-x800" />
+        <polygon points="100.823961068,238.863365299 200.996324041,207.799803337 192.239099379,167.384615385 100.823961068,167.384615385" fill="#edf1f2" stroke="#9aa9af" stroke-width=".6" data-source-id="local3-hasta-y550" />
+        <polygon points="86.977807222,243.157073116 100.823961068,238.863365299 100.823961068,167.764508762 86.977807222,167.764508762" fill="#edf1f2" stroke="#9aa9af" stroke-width=".45" />
+        <line x1="91.28446019" y1="113.538461538" x2="91.28446019" y2="56.841431839" stroke="#9aa9af" stroke-width=".7" />
+        <line x1="45.047771009" y1="113.538461538" x2="180.57163251" y2="113.538461538" stroke="#9aa9af" stroke-width=".65" />
+        <line x1="45.047771009" y1="113.538461538" x2="51.20951043" y2="56.841431839" stroke="#9aa9af" stroke-width=".75" />
+        <line x1="51.20951043" y1="56.841431839" x2="168.286433507" y2="56.841431839" stroke="#9aa9af" stroke-width=".75" />
+        <line x1="168.286433507" y1="56.841431839" x2="200.996324041" y2="207.799803337" stroke="#9aa9af" stroke-width=".75" />
+        <line x1="200.996324041" y1="207.799803337" x2="100.823961068" y2="238.863365299" stroke="#9aa9af" stroke-width=".75" />
+        <line x1="41.703821896" y1="144.307692308" x2="123.987783527" y2="144.307692308" stroke="#9aa9af" stroke-width=".4" data-source-id="borde-terraza-sin-cerrar-pasillo" />
+        <line x1="123.987783527" y1="167.384615385" x2="123.987783527" y2="144.307692308" stroke="#9aa9af" stroke-width=".45" data-source-id="borde-pasillo-solo-y550-y700" />
+        <line x1="153.0769230769231" y1="113.538461538" x2="180.57163251" y2="113.538461538" stroke="#9aa9af" stroke-width=".7" data-source-id="pared-norte-local6-y900" />
+      </g>
+      <g clip-path="url(#lote-clip)" data-source-id="cuadricula">
+        <line x1="30" y1="253.538461538" x2="30" y2="55.302970301" stroke="#9aa9af" stroke-width=".18" />
+        <line x1="37.692307692" y1="253.538461538" x2="37.692307692" y2="55.302970301" stroke="#9aa9af" stroke-width=".12" stroke-dasharray=".5 .6" />
+        <line x1="45.384615385" y1="253.538461538" x2="45.384615385" y2="55.302970301" stroke="#9aa9af" stroke-width=".18" />
+        <line x1="53.076923077" y1="253.538461538" x2="53.076923077" y2="55.302970301" stroke="#9aa9af" stroke-width=".12" stroke-dasharray=".5 .6" />
+        <line x1="60.769230769" y1="253.538461538" x2="60.769230769" y2="55.302970301" stroke="#9aa9af" stroke-width=".18" />
+        <line x1="68.461538462" y1="253.538461538" x2="68.461538462" y2="55.302970301" stroke="#9aa9af" stroke-width=".12" stroke-dasharray=".5 .6" />
+        <line x1="76.153846154" y1="253.538461538" x2="76.153846154" y2="55.302970301" stroke="#9aa9af" stroke-width=".18" />
+        <line x1="83.846153846" y1="253.538461538" x2="83.846153846" y2="55.302970301" stroke="#9aa9af" stroke-width=".12" stroke-dasharray=".5 .6" />
+        <line x1="91.538461538" y1="253.538461538" x2="91.538461538" y2="55.302970301" stroke="#9aa9af" stroke-width=".18" />
+        <line x1="99.230769231" y1="253.538461538" x2="99.230769231" y2="55.302970301" stroke="#9aa9af" stroke-width=".12" stroke-dasharray=".5 .6" />
+        <line x1="106.923076923" y1="253.538461538" x2="106.923076923" y2="55.302970301" stroke="#9aa9af" stroke-width=".18" />
+        <line x1="114.615384615" y1="253.538461538" x2="114.615384615" y2="55.302970301" stroke="#9aa9af" stroke-width=".12" stroke-dasharray=".5 .6" />
+        <line x1="122.307692308" y1="253.538461538" x2="122.307692308" y2="55.302970301" stroke="#9aa9af" stroke-width=".18" />
+        <line x1="130" y1="253.538461538" x2="130" y2="55.302970301" stroke="#9aa9af" stroke-width=".12" stroke-dasharray=".5 .6" />
+        <line x1="137.692307692" y1="253.538461538" x2="137.692307692" y2="55.302970301" stroke="#9aa9af" stroke-width=".18" />
+        <line x1="145.384615385" y1="253.538461538" x2="145.384615385" y2="55.302970301" stroke="#9aa9af" stroke-width=".12" stroke-dasharray=".5 .6" />
+        <line x1="153.076923077" y1="253.538461538" x2="153.076923077" y2="55.302970301" stroke="#9aa9af" stroke-width=".18" />
+        <line x1="160.769230769" y1="253.538461538" x2="160.769230769" y2="55.302970301" stroke="#9aa9af" stroke-width=".12" stroke-dasharray=".5 .6" />
+        <line x1="168.461538462" y1="253.538461538" x2="168.461538462" y2="55.302970301" stroke="#9aa9af" stroke-width=".18" />
+        <line x1="176.153846154" y1="253.538461538" x2="176.153846154" y2="55.302970301" stroke="#9aa9af" stroke-width=".12" stroke-dasharray=".5 .6" />
+        <line x1="183.846153846" y1="253.538461538" x2="183.846153846" y2="55.302970301" stroke="#9aa9af" stroke-width=".18" />
+        <line x1="191.538461538" y1="253.538461538" x2="191.538461538" y2="55.302970301" stroke="#9aa9af" stroke-width=".12" stroke-dasharray=".5 .6" />
+        <line x1="199.230769231" y1="253.538461538" x2="199.230769231" y2="55.302970301" stroke="#9aa9af" stroke-width=".18" />
+        <line x1="206.923076923" y1="253.538461538" x2="206.923076923" y2="55.302970301" stroke="#9aa9af" stroke-width=".12" stroke-dasharray=".5 .6" />
+        <line x1="214.615384615" y1="253.538461538" x2="214.615384615" y2="55.302970301" stroke="#9aa9af" stroke-width=".18" />
+        <line x1="28.461538462" y1="252" x2="203.846153846" y2="252" stroke="#9aa9af" stroke-width=".18" />
+        <line x1="28.461538462" y1="244.307692308" x2="203.846153846" y2="244.307692308" stroke="#9aa9af" stroke-width=".12" stroke-dasharray=".5 .6" />
+        <line x1="28.461538462" y1="236.615384615" x2="203.846153846" y2="236.615384615" stroke="#9aa9af" stroke-width=".18" />
+        <line x1="28.461538462" y1="228.923076923" x2="203.846153846" y2="228.923076923" stroke="#9aa9af" stroke-width=".12" stroke-dasharray=".5 .6" />
+        <line x1="28.461538462" y1="221.230769231" x2="203.846153846" y2="221.230769231" stroke="#9aa9af" stroke-width=".18" />
+        <line x1="28.461538462" y1="213.538461538" x2="203.846153846" y2="213.538461538" stroke="#9aa9af" stroke-width=".12" stroke-dasharray=".5 .6" />
+        <line x1="28.461538462" y1="205.846153846" x2="203.846153846" y2="205.846153846" stroke="#9aa9af" stroke-width=".18" />
+        <line x1="28.461538462" y1="198.153846154" x2="203.846153846" y2="198.153846154" stroke="#9aa9af" stroke-width=".12" stroke-dasharray=".5 .6" />
+        <line x1="28.461538462" y1="190.461538462" x2="203.846153846" y2="190.461538462" stroke="#9aa9af" stroke-width=".18" />
+        <line x1="28.461538462" y1="182.769230769" x2="203.846153846" y2="182.769230769" stroke="#9aa9af" stroke-width=".12" stroke-dasharray=".5 .6" />
+        <line x1="28.461538462" y1="175.076923077" x2="203.846153846" y2="175.076923077" stroke="#9aa9af" stroke-width=".18" />
+        <line x1="28.461538462" y1="167.384615385" x2="203.846153846" y2="167.384615385" stroke="#9aa9af" stroke-width=".12" stroke-dasharray=".5 .6" />
+        <line x1="28.461538462" y1="159.692307692" x2="203.846153846" y2="159.692307692" stroke="#9aa9af" stroke-width=".18" />
+        <line x1="28.461538462" y1="152" x2="203.846153846" y2="152" stroke="#9aa9af" stroke-width=".12" stroke-dasharray=".5 .6" />
+        <line x1="28.461538462" y1="144.307692308" x2="203.846153846" y2="144.307692308" stroke="#9aa9af" stroke-width=".18" />
+        <line x1="28.461538462" y1="136.615384615" x2="203.846153846" y2="136.615384615" stroke="#9aa9af" stroke-width=".12" stroke-dasharray=".5 .6" />
+        <line x1="28.461538462" y1="128.923076923" x2="203.846153846" y2="128.923076923" stroke="#9aa9af" stroke-width=".18" />
+        <line x1="28.461538462" y1="121.230769231" x2="203.846153846" y2="121.230769231" stroke="#9aa9af" stroke-width=".12" stroke-dasharray=".5 .6" />
+        <line x1="28.461538462" y1="113.538461538" x2="203.846153846" y2="113.538461538" stroke="#9aa9af" stroke-width=".18" />
+        <line x1="28.461538462" y1="105.846153846" x2="203.846153846" y2="105.846153846" stroke="#9aa9af" stroke-width=".12" stroke-dasharray=".5 .6" />
+        <line x1="28.461538462" y1="98.153846154" x2="203.846153846" y2="98.153846154" stroke="#9aa9af" stroke-width=".18" />
+        <line x1="28.461538462" y1="90.461538462" x2="203.846153846" y2="90.461538462" stroke="#9aa9af" stroke-width=".12" stroke-dasharray=".5 .6" />
+        <line x1="28.461538462" y1="82.769230769" x2="203.846153846" y2="82.769230769" stroke="#9aa9af" stroke-width=".18" />
+        <line x1="28.461538462" y1="75.076923077" x2="203.846153846" y2="75.076923077" stroke="#9aa9af" stroke-width=".12" stroke-dasharray=".5 .6" />
+        <line x1="28.461538462" y1="67.384615385" x2="203.846153846" y2="67.384615385" stroke="#9aa9af" stroke-width=".18" />
+        <line x1="28.461538462" y1="59.692307692" x2="203.846153846" y2="59.692307692" stroke="#9aa9af" stroke-width=".12" stroke-dasharray=".5 .6" />
+        <line x1="28.461538462" y1="52" x2="203.846153846" y2="52" stroke="#9aa9af" stroke-width=".18" />
+      </g>
+      <g data-source-id="escalera-E2-representada">
+        <polygon points="135.209510430,77.610662609 167.517202737,77.610662609 167.517202737,59.149124147 135.209510430,59.149124147" fill="#edf1f2" stroke="#9aa9af" stroke-width=".3" fill-opacity="1" />
+        <line x1="135.20951043" y1="113.538461538" x2="135.20951043" y2="77.610662609" stroke="#9aa9af" stroke-width=".27" />
+        <line x1="167.517202737" y1="113.538461538" x2="167.517202737" y2="77.610662609" stroke="#9aa9af" stroke-width=".27" stroke-dasharray="1 .6" />
+        <line x1="150.594125814" y1="112" x2="150.594125814" y2="77.610662609" stroke="#9aa9af" stroke-width=".28" />
+        <line x1="152.132587353" y1="112" x2="152.132587353" y2="77.610662609" stroke="#9aa9af" stroke-width=".28" />
+        <line x1="135.20951043" y1="111.538461538" x2="150.594125814" y2="111.538461538" stroke="#9aa9af" stroke-width=".28" />
+        <line x1="152.132587353" y1="111.538461538" x2="167.517202737" y2="111.538461538" stroke="#9aa9af" stroke-width=".28" stroke-dasharray="1 .6" />
+        <line x1="135.20951043" y1="106.153846154" x2="150.594125814" y2="106.153846154" stroke="#9aa9af" stroke-width=".28" />
+        <line x1="152.132587353" y1="106.153846154" x2="167.517202737" y2="106.153846154" stroke="#9aa9af" stroke-width=".28" stroke-dasharray="1 .6" />
+        <line x1="135.20951043" y1="100.769230769" x2="150.594125814" y2="100.769230769" stroke="#9aa9af" stroke-width=".28" />
+        <line x1="152.132587353" y1="100.769230769" x2="167.517202737" y2="100.769230769" stroke="#9aa9af" stroke-width=".28" stroke-dasharray="1 .6" />
+        <line x1="135.20951043" y1="95.384615385" x2="150.594125814" y2="95.384615385" stroke="#9aa9af" stroke-width=".28" />
+        <line x1="152.132587353" y1="95.384615385" x2="167.517202737" y2="95.384615385" stroke="#9aa9af" stroke-width=".28" stroke-dasharray="1 .6" />
+        <line x1="135.20951043" y1="90" x2="150.594125814" y2="90" stroke="#9aa9af" stroke-width=".28" />
+        <line x1="152.132587353" y1="90" x2="167.517202737" y2="90" stroke="#9aa9af" stroke-width=".28" stroke-dasharray="1 .6" />
+        <line x1="135.20951043" y1="84.615384615" x2="150.594125814" y2="84.615384615" stroke="#9aa9af" stroke-width=".28" />
+        <line x1="152.132587353" y1="84.615384615" x2="167.517202737" y2="84.615384615" stroke="#9aa9af" stroke-width=".28" stroke-dasharray="1 .6" />
+        <line x1="135.20951043" y1="79.230769231" x2="150.594125814" y2="79.230769231" stroke="#9aa9af" stroke-width=".28" />
+        <line x1="152.132587353" y1="79.230769231" x2="167.517202737" y2="79.230769231" stroke="#9aa9af" stroke-width=".28" stroke-dasharray="1 .6" />
+        <line x1="152.132587353" y1="93.230769231" x2="167.517202737" y2="90.769230769" stroke="#9aa9af" stroke-width=".46" />
+        <line x1="152.132587353" y1="91.692307692" x2="167.517202737" y2="89.230769231" stroke="#9aa9af" stroke-width=".46" />
+        <line x1="159.824895045" y1="108.153846154" x2="159.824895045" y2="68.923076923" stroke="#9aa9af" stroke-width=".35" />
+        <line x1="159.824895045" y1="68.923076923" x2="142.901818122" y2="68.923076923" stroke="#9aa9af" stroke-width=".35" />
+        <line x1="142.901818122" y1="68.923076923" x2="142.901818122" y2="108.153846154" stroke="#9aa9af" stroke-width=".35" />
+        <line x1="144.132587353" y1="105.846153846" x2="142.901818122" y2="108.153846154" stroke="#9aa9af" stroke-width=".35" />
+        <line x1="141.671048891" y1="105.846153846" x2="142.901818122" y2="108.153846154" stroke="#9aa9af" stroke-width=".35" />
+      </g>
+      <g data-source-id="escalera-E1-esquema">
+        <line x1="87.900884145" y1="220.461538462" x2="99.900884145" y2="220.461538462" stroke="#9aa9af" stroke-width=".26" />
+        <line x1="87.900884145" y1="215.076923077" x2="99.900884145" y2="215.076923077" stroke="#9aa9af" stroke-width=".26" />
+        <line x1="87.900884145" y1="209.692307692" x2="99.900884145" y2="209.692307692" stroke="#9aa9af" stroke-width=".26" />
+        <line x1="87.900884145" y1="204.307692308" x2="99.900884145" y2="204.307692308" stroke="#9aa9af" stroke-width=".26" />
+        <line x1="87.900884145" y1="193.538461538" x2="99.900884145" y2="193.538461538" stroke="#9aa9af" stroke-width=".26" />
+        <line x1="87.900884145" y1="188.153846154" x2="99.900884145" y2="188.153846154" stroke="#9aa9af" stroke-width=".26" />
+        <line x1="87.900884145" y1="182.769230769" x2="99.900884145" y2="182.769230769" stroke="#9aa9af" stroke-width=".26" />
+        <line x1="87.900884145" y1="200.923076923" x2="99.900884145" y2="198.461538462" stroke="#9aa9af" stroke-width=".46" />
+        <line x1="87.900884145" y1="199.384615385" x2="99.900884145" y2="196.923076923" stroke="#9aa9af" stroke-width=".46" />
+        <line x1="93.900884145" y1="183.538461538" x2="93.900884145" y2="220.923076923" stroke="#9aa9af" stroke-width=".35" />
+        <line x1="95.131653376" y1="218.615384615" x2="93.900884145" y2="220.923076923" stroke="#9aa9af" stroke-width=".35" />
+        <line x1="92.670114915" y1="218.615384615" x2="93.900884145" y2="220.923076923" stroke="#9aa9af" stroke-width=".35" />
+      </g>
+      <g data-source-id="rotulos-y-accesos">
+        <polygon points="119.824895045,114.307692308 132.132587353,114.307692308 132.132587353,112.769230769 119.824895045,112.769230769" fill="white" stroke="none" stroke-width=".3" />
+        <line x1="132.132587353" y1="113.538461538" x2="132.132587353" y2="101.230769231" stroke="#9aa9af" stroke-width=".25" />
+        <line x1="153.0769230769231" y1="162.533739532" x2="153.0769230769231" y2="140.226047224" stroke="#9aa9af" stroke-width=".9" />
+        <line x1="154.9230769230769" y1="113.538461538" x2="171.23076923076923" y2="113.538461538" stroke="#9aa9af" stroke-width=".9" />
+        <circle cx="45.047771008947194" cy="113.53846153846155" r="1.2" fill="white" stroke="#9aa9af" stroke-width=".35" />
+        <circle cx="180.57163251002135" cy="113.53846153846155" r="1.2" fill="white" stroke="#9aa9af" stroke-width=".35" />
+        <polygon points="78.207537113,114.307692308 90.515229421,114.307692308 90.515229421,112.769230769 78.207537113,112.769230769" fill="white" stroke="none" stroke-width=".3" data-source-id="puerta-L4-vano-junto-L5" />
+        <line x1="90.515229421" y1="113.538461538" x2="90.515229421" y2="101.230769231" stroke="#9aa9af" stroke-width=".25" data-source-id="puerta-L4-hoja-junto-L5" />
+        <polygon points="134.747971968,114.153846154 152.769230769,114.153846154 152.769230769,112.923076923 134.747971968,112.923076923" fill="#edf1f2" stroke="none" stroke-width=".3" data-source-id="paso-abierto-E2-a-terraza" />
+        <polygon points="152.153846154,132.000000000 154.000000000,132.000000000 154.000000000,119.692307692 152.153846154,119.692307692" fill="white" stroke="none" stroke-width=".3" data-source-id="puerta-L6-vano-desde-terraza" />
+        <line x1="153.076923077" y1="132" x2="165.384615385" y2="132" stroke="#9aa9af" stroke-width=".25" data-source-id="puerta-L6-hoja-desde-terraza" />
+        <polygon points="99.900884145,233.538461538 101.747037991,233.538461538 101.747037991,219.692307692 99.900884145,219.692307692" fill="white" stroke="none" stroke-width=".3" />
+        <line x1="100.823961068" y1="233.538461538" x2="114.670114915" y2="233.538461538" stroke="#9aa9af" stroke-width=".25" />
+        <path d="M 100.82396106835395 219.69230769230768 A 13.846153846153847 13.846153846153847 0 0 1 114.6701149145078 233.53846153846155" fill="none" stroke="#9aa9af" stroke-width=".15" stroke-dasharray=".6 .4" />
+        <polygon points="123.987783527,168.153846154 153.076923077,168.153846154 153.076923077,166.615384615 123.987783527,166.615384615" fill="#edf1f2" stroke="none" stroke-width=".3" />
+        <line x1="123.987783527" y1="167.384615385" x2="127.692307692" y2="167.384615385" stroke="#9aa9af" stroke-width=".5" />
+        <line x1="146.153846154" y1="167.384615385" x2="153.076923077" y2="167.384615385" stroke="#9aa9af" stroke-width=".5" />
+        <polygon points="127.692307692,168.076923077 146.153846154,168.076923077 146.153846154,166.692307692 127.692307692,166.692307692" fill="white" stroke="none" stroke-width=".3" />
+      </g>
+      <g data-source-id="equipamiento-adaptado-CJ78">
+        <polygon points="52.747971968,64.533739532 69.671048891,64.533739532 69.671048891,58.379893378 52.747971968,58.379893378" fill="#edf1f2" stroke="#9aa9af" stroke-width=".22" />
+        <line x1="53.20951043" y1="62.995277993" x2="69.20951043" y2="62.995277993" stroke="#9aa9af" stroke-width=".13" stroke-dasharray=".6 .4" />
+        <text x="61.20951043" y="61.841431839" fill="#75858b" font-family="Arial, sans-serif" font-size="1.0" font-weight="400" text-anchor="middle">PR/FR</text>
+        <polygon points="69.671048891,64.533739532 75.824895045,64.533739532 75.824895045,58.379893378 69.671048891,58.379893378" fill="#edf1f2" stroke="#9aa9af" stroke-width=".22" />
+        <polygon points="70.440279660,63.764508762 74.671048891,63.764508762 74.671048891,59.149124147 70.440279660,59.149124147" fill="white" stroke="#9aa9af" stroke-width=".13" />
+        <polygon points="75.824895045,65.302970301 84.286433507,65.302970301 84.286433507,58.379893378 75.824895045,58.379893378" fill="#edf1f2" stroke="#9aa9af" stroke-width=".22" />
+        <polygon points="76.594125814,64.533739532 83.132587353,64.533739532 83.132587353,59.149124147 76.594125814,59.149124147" fill="white" stroke="#9aa9af" stroke-width=".13" />
+        <text x="80.055664276" y="62.226047224" fill="#75858b" font-family="Arial, sans-serif" font-size="1.0" font-weight="400" text-anchor="middle">LP</text>
+        <polygon points="92.822921728,64.533739532 109.745998651,64.533739532 109.745998651,58.379893378 92.822921728,58.379893378" fill="#edf1f2" stroke="#9aa9af" stroke-width=".22" />
+        <line x1="93.28446019" y1="62.995277993" x2="109.28446019" y2="62.995277993" stroke="#9aa9af" stroke-width=".13" stroke-dasharray=".6 .4" />
+        <text x="101.28446019" y="61.841431839" fill="#75858b" font-family="Arial, sans-serif" font-size="1.0" font-weight="400" text-anchor="middle">PR/FR</text>
+        <polygon points="109.745998651,64.533739532 115.899844805,64.533739532 115.899844805,58.379893378 109.745998651,58.379893378" fill="#edf1f2" stroke="#9aa9af" stroke-width=".22" />
+        <polygon points="110.515229421,63.764508762 114.745998651,63.764508762 114.745998651,59.149124147 110.515229421,59.149124147" fill="white" stroke="#9aa9af" stroke-width=".13" />
+        <polygon points="115.899844805,65.302970301 124.361383267,65.302970301 124.361383267,58.379893378 115.899844805,58.379893378" fill="#edf1f2" stroke="#9aa9af" stroke-width=".22" />
+        <polygon points="116.669075575,64.533739532 123.207537113,64.533739532 123.207537113,59.149124147 116.669075575,59.149124147" fill="white" stroke="#9aa9af" stroke-width=".13" />
+        <text x="120.130614036" y="62.226047224" fill="#75858b" font-family="Arial, sans-serif" font-size="1.0" font-weight="400" text-anchor="middle">LP</text>
+        <polygon points="49.076923077,112.307692308 73.692307692,112.307692308 73.692307692,102.307692308 49.076923077,102.307692308" fill="#edf1f2" stroke="#9aa9af" stroke-width=".22" />
+        <text x="61.384615385" y="107.692307692" fill="#75858b" font-family="Arial, sans-serif" font-size="1.0" font-weight="400" text-anchor="middle">V4</text>
+        <polygon points="93.745998651,112.307692308 116.822921728,112.307692308 116.822921728,103.846153846 93.745998651,103.846153846" fill="#edf1f2" stroke="#9aa9af" stroke-width=".22" />
+        <text x="105.28446019" y="108.461538462" fill="#75858b" font-family="Arial, sans-serif" font-size="1.0" font-weight="400" text-anchor="middle">V5</text>
+        <polygon points="122.901818122,80.687585686 132.901818122,80.687585686 132.901818122,68.379893378 122.901818122,68.379893378" fill="#edf1f2" stroke="#9aa9af" stroke-width=".22" />
+        <text x="127.901818122" y="74.918354916" fill="#75858b" font-family="Arial, sans-serif" font-size="1.0" font-weight="400" text-anchor="middle">Horno</text>
+        <polygon points="153.076923077,162.533739532 159.230769231,162.533739532 159.230769231,140.226047224 153.076923077,140.226047224" fill="#edf1f2" stroke="#9aa9af" stroke-width=".22" />
+        <text x="156.153846154" y="151.764508762" fill="#75858b" font-family="Arial, sans-serif" font-size="1.0" font-weight="400" text-anchor="middle">V1</text>
+        <polygon points="176.153846154,165.076923077 186.923076923,165.076923077 186.923076923,155.846153846 176.153846154,155.846153846" fill="#edf1f2" stroke="#9aa9af" stroke-width=".22" />
+        <text x="181.538461538" y="160.846153846" fill="#75858b" font-family="Arial, sans-serif" font-size="1.0" font-weight="400" text-anchor="middle">MO</text>
+        <polygon points="51.538461538,142.769230769 62.307692308,142.769230769 62.307692308,133.538461538 51.538461538,133.538461538" fill="#edf1f2" stroke="#9aa9af" stroke-width=".22" />
+        <text x="56.923076923" y="138.538461538" fill="#75858b" font-family="Arial, sans-serif" font-size="1.0" font-weight="700" text-anchor="middle">T1</text>
+        <polygon points="43.846153846,141.615384615 50.769230769,141.615384615 50.769230769,134.692307692 43.846153846,134.692307692" fill="#edf1f2" stroke="#9aa9af" stroke-width=".22" />
+        <line x1="44.307692308" y1="135.307692308" x2="50.307692308" y2="135.307692308" stroke="#9aa9af" stroke-width=".28" />
+        <polygon points="63.076923077,141.615384615 70.000000000,141.615384615 70.000000000,134.692307692 63.076923077,134.692307692" fill="#edf1f2" stroke="#9aa9af" stroke-width=".22" />
+        <line x1="63.538461538" y1="135.307692308" x2="69.538461538" y2="135.307692308" stroke="#9aa9af" stroke-width=".28" />
+        <polygon points="78.461538462,142.769230769 89.230769231,142.769230769 89.230769231,133.538461538 78.461538462,133.538461538" fill="#edf1f2" stroke="#9aa9af" stroke-width=".22" />
+        <text x="83.846153846" y="138.538461538" fill="#75858b" font-family="Arial, sans-serif" font-size="1.0" font-weight="700" text-anchor="middle">T2</text>
+        <polygon points="70.769230769,141.615384615 77.692307692,141.615384615 77.692307692,134.692307692 70.769230769,134.692307692" fill="#edf1f2" stroke="#9aa9af" stroke-width=".22" />
+        <line x1="71.230769231" y1="135.307692308" x2="77.230769231" y2="135.307692308" stroke="#9aa9af" stroke-width=".28" />
+        <polygon points="90.000000000,141.615384615 96.923076923,141.615384615 96.923076923,134.692307692 90.000000000,134.692307692" fill="#edf1f2" stroke="#9aa9af" stroke-width=".22" />
+        <line x1="90.461538462" y1="135.307692308" x2="96.461538462" y2="135.307692308" stroke="#9aa9af" stroke-width=".28" />
+        <polygon points="105.384615385,142.769230769 116.153846154,142.769230769 116.153846154,133.538461538 105.384615385,133.538461538" fill="#edf1f2" stroke="#9aa9af" stroke-width=".22" />
+        <text x="110.769230769" y="138.538461538" fill="#75858b" font-family="Arial, sans-serif" font-size="1.0" font-weight="700" text-anchor="middle">T3</text>
+        <polygon points="97.692307692,141.615384615 104.615384615,141.615384615 104.615384615,134.692307692 97.692307692,134.692307692" fill="#edf1f2" stroke="#9aa9af" stroke-width=".22" />
+        <line x1="98.153846154" y1="135.307692308" x2="104.153846154" y2="135.307692308" stroke="#9aa9af" stroke-width=".28" />
+        <polygon points="116.923076923,141.615384615 123.846153846,141.615384615 123.846153846,134.692307692 116.923076923,134.692307692" fill="#edf1f2" stroke="#9aa9af" stroke-width=".22" />
+        <line x1="117.384615385" y1="135.307692308" x2="123.384615385" y2="135.307692308" stroke="#9aa9af" stroke-width=".28" />
+        <polygon points="101.846153846,195.076923077 111.846153846,195.076923077 111.846153846,178.923076923 124.153846154,178.923076923 124.153846154,168.923076923 101.846153846,168.923076923" fill="#edf1f2" stroke="#9aa9af" stroke-width=".24" />
+        <line x1="102.769230769" y1="186.615384615" x2="111.076923077" y2="186.615384615" stroke="#9aa9af" stroke-width=".16" />
+        <line x1="102.769230769" y1="178.153846154" x2="111.076923077" y2="178.153846154" stroke="#9aa9af" stroke-width=".16" />
+        <line x1="117.692307692" y1="178.153846154" x2="117.692307692" y2="169.846153846" stroke="#9aa9af" stroke-width=".16" />
+        <line x1="103.384615385" y1="194.307692308" x2="103.384615385" y2="170.461538462" stroke="#9aa9af" stroke-width=".22" />
+        <line x1="103.384615385" y1="170.461538462" x2="123.384615385" y2="170.461538462" stroke="#9aa9af" stroke-width=".22" />
+        <text x="106.846153846" y="182" fill="#75858b" font-family="Arial, sans-serif" font-size="1.1" font-weight="700" text-anchor="middle">Sofá L</text>
+        <polygon points="114.923076923,187.384615385 124.923076923,187.384615385 124.923076923,180.461538462 114.923076923,180.461538462" fill="#edf1f2" stroke="#9aa9af" stroke-width=".22" />
+        <text x="119.923076923" y="184.307692308" fill="#75858b" font-family="Arial, sans-serif" font-size="1.0" font-weight="400" text-anchor="middle">Mesa baja</text>
+        <polygon points="135.000000000,202.769230769 145.000000000,202.769230769 145.000000000,195.076923077 135.000000000,195.076923077" fill="#edf1f2" stroke="#9aa9af" stroke-width=".22" />
+        <text x="140" y="199.307692308" fill="#75858b" font-family="Arial, sans-serif" font-size="1.0" font-weight="700" text-anchor="middle">B1</text>
+        <polygon points="127.307692308,202.384615385 134.230769231,202.384615385 134.230769231,195.461538462 127.307692308,195.461538462" fill="#edf1f2" stroke="#9aa9af" stroke-width=".22" />
+        <line x1="127.769230769" y1="196.076923077" x2="133.769230769" y2="196.076923077" stroke="#9aa9af" stroke-width=".28" />
+        <polygon points="145.769230769,202.384615385 152.692307692,202.384615385 152.692307692,195.461538462 145.769230769,195.461538462" fill="#edf1f2" stroke="#9aa9af" stroke-width=".22" />
+        <line x1="146.230769231" y1="196.076923077" x2="152.230769231" y2="196.076923077" stroke="#9aa9af" stroke-width=".28" />
+        <polygon points="135.000000000,218.153846154 145.000000000,218.153846154 145.000000000,210.461538462 135.000000000,210.461538462" fill="#edf1f2" stroke="#9aa9af" stroke-width=".22" />
+        <text x="140" y="214.692307692" fill="#75858b" font-family="Arial, sans-serif" font-size="1.0" font-weight="700" text-anchor="middle">B2</text>
+        <polygon points="127.307692308,217.769230769 134.230769231,217.769230769 134.230769231,210.846153846 127.307692308,210.846153846" fill="#edf1f2" stroke="#9aa9af" stroke-width=".22" />
+        <line x1="127.769230769" y1="211.461538462" x2="133.769230769" y2="211.461538462" stroke="#9aa9af" stroke-width=".28" />
+        <polygon points="145.769230769,217.769230769 152.692307692,217.769230769 152.692307692,210.846153846 145.769230769,210.846153846" fill="#edf1f2" stroke="#9aa9af" stroke-width=".22" />
+        <line x1="146.230769231" y1="211.461538462" x2="152.230769231" y2="211.461538462" stroke="#9aa9af" stroke-width=".28" />
+        <polygon points="160.000000000,220.512809342 182.307692308,213.595168971 182.307692308,204.736125276 168.461538462,209.029833093 168.461538462,182.000000000 160.000000000,182.000000000" fill="#edf1f2" stroke="#9aa9af" stroke-width=".24" />
+        <text x="164.230769231" y="192.769230769" fill="#75858b" font-family="Arial, sans-serif" font-size="1.1" font-weight="700" text-anchor="middle">Barra</text>
+        <polygon points="160.000000000,182.000000000 168.461538462,182.000000000 168.461538462,169.692307692 160.000000000,169.692307692" fill="#edf1f2" stroke="#9aa9af" stroke-width=".22" stroke-dasharray=".7 .4" />
+        <circle cx="154.76923076923077" cy="191.23076923076923" r="3.076923076923077" fill="#edf1f2" stroke="#9aa9af" stroke-width=".22" />
+        <circle cx="154.76923076923077" cy="206.15384615384616" r="3.076923076923077" fill="#edf1f2" stroke="#9aa9af" stroke-width=".22" />
+        <g transform="matrix(-0.21176721959395164 -0.9773201341962864 0.9773201341962864 -0.21176721959395164 -40.360108155133446 286.8152616525453)">
+          <polygon points="30.000000000,252.000000000 39.230769231,252.000000000 39.230769231,242.769230769 30.000000000,242.769230769" fill="#edf1f2" stroke="#9aa9af" stroke-width=".22" />
+          <polygon points="30.769230769,251.230769231 38.076923077,251.230769231 38.076923077,243.538461538 30.769230769,243.538461538" fill="white" stroke="#9aa9af" stroke-width=".13" />
+          <text x="34.615384615" y="247.769230769" fill="#75858b" font-family="Arial, sans-serif" font-size="1.0" font-weight="400" text-anchor="middle">LV</text>
+        </g>
+        <g transform="matrix(-0.21176721959395164 -0.9773201341962864 0.9773201341962864 -0.21176721959395164 -42.47778035107294 277.04206031058243)">
+          <polygon points="30.000000000,252.000000000 40.769230769,252.000000000 40.769230769,242.769230769 30.000000000,242.769230769" fill="#edf1f2" stroke="#9aa9af" stroke-width=".22" />
+          <line x1="30.461538462" y1="250.461538462" x2="40.307692308" y2="250.461538462" stroke="#9aa9af" stroke-width=".13" stroke-dasharray=".6 .4" />
+          <text x="35.384615385" y="247.769230769" fill="#75858b" font-family="Arial, sans-serif" font-size="1.0" font-weight="400" text-anchor="middle">PR/FR</text>
+        </g>
+        <g transform="matrix(-0.21176721959395164 -0.9773201341962864 0.9773201341962864 -0.21176721959395164 -44.92124826946471 265.7652895313945)">
+          <polygon points="30.000000000,252.000000000 37.692307692,252.000000000 37.692307692,242.769230769 30.000000000,242.769230769" fill="#edf1f2" stroke="#9aa9af" stroke-width=".22" />
+          <text x="33.846153846" y="247.769230769" fill="#75858b" font-family="Arial, sans-serif" font-size="1.0" font-weight="400" text-anchor="middle">Hielo</text>
+        </g>
+        <g transform="matrix(-0.21176721959395164 -0.9773201341962864 0.9773201341962864 -0.21176721959395164 -46.713124742952004 257.49565762665674)">
+          <polygon points="30.000000000,252.000000000 36.153846154,252.000000000 36.153846154,242.769230769 30.000000000,242.769230769" fill="#edf1f2" stroke="#9aa9af" stroke-width=".22" />
+          <polygon points="30.769230769,251.230769231 35.000000000,251.230769231 35.000000000,243.538461538 30.769230769,243.538461538" fill="white" stroke="#9aa9af" stroke-width=".13" />
+        </g>
+        <g transform="matrix(-0.21176721959395164 -0.9773201341962864 0.9773201341962864 -0.21176721959395164 -40.05939426768842 286.75010250805485)">
+          <polygon points="30.000000000,252.000000000 66.153846154,252.000000000 66.153846154,248.615384615 30.000000000,248.615384615" fill="none" stroke="#9aa9af" stroke-width=".20" stroke-dasharray="1 .5" />
+        </g>
+        <line x1="96.669075575" y1="113.538461538" x2="105.899844805" y2="113.538461538" stroke="#9aa9af" stroke-width=".65" />
+        <line x1="41.703821896" y1="144.307692308" x2="123.987783527" y2="144.307692308" stroke="#9aa9af" stroke-width=".22" />
+        <line x1="41.703821896" y1="143.615384615" x2="123.987783527" y2="143.615384615" stroke="#9aa9af" stroke-width=".18" />
+        <line x1="41.703821896" y1="144.307692308" x2="41.703821896" y2="143.615384615" stroke="#9aa9af" stroke-width=".15" />
+        <line x1="45.622105783" y1="144.307692308" x2="45.622105783" y2="143.615384615" stroke="#9aa9af" stroke-width=".15" />
+        <line x1="49.54038967" y1="144.307692308" x2="49.54038967" y2="143.615384615" stroke="#9aa9af" stroke-width=".15" />
+        <line x1="53.458673557" y1="144.307692308" x2="53.458673557" y2="143.615384615" stroke="#9aa9af" stroke-width=".15" />
+        <line x1="57.376957445" y1="144.307692308" x2="57.376957445" y2="143.615384615" stroke="#9aa9af" stroke-width=".15" />
+        <line x1="61.295241332" y1="144.307692308" x2="61.295241332" y2="143.615384615" stroke="#9aa9af" stroke-width=".15" />
+        <line x1="65.213525219" y1="144.307692308" x2="65.213525219" y2="143.615384615" stroke="#9aa9af" stroke-width=".15" />
+        <line x1="69.131809106" y1="144.307692308" x2="69.131809106" y2="143.615384615" stroke="#9aa9af" stroke-width=".15" />
+        <line x1="73.050092993" y1="144.307692308" x2="73.050092993" y2="143.615384615" stroke="#9aa9af" stroke-width=".15" />
+        <line x1="76.968376881" y1="144.307692308" x2="76.968376881" y2="143.615384615" stroke="#9aa9af" stroke-width=".15" />
+        <line x1="80.886660768" y1="144.307692308" x2="80.886660768" y2="143.615384615" stroke="#9aa9af" stroke-width=".15" />
+        <line x1="84.804944655" y1="144.307692308" x2="84.804944655" y2="143.615384615" stroke="#9aa9af" stroke-width=".15" />
+        <line x1="88.723228542" y1="144.307692308" x2="88.723228542" y2="143.615384615" stroke="#9aa9af" stroke-width=".15" />
+        <line x1="92.641512429" y1="144.307692308" x2="92.641512429" y2="143.615384615" stroke="#9aa9af" stroke-width=".15" />
+        <line x1="96.559796316" y1="144.307692308" x2="96.559796316" y2="143.615384615" stroke="#9aa9af" stroke-width=".15" />
+        <line x1="100.478080204" y1="144.307692308" x2="100.478080204" y2="143.615384615" stroke="#9aa9af" stroke-width=".15" />
+        <line x1="104.396364091" y1="144.307692308" x2="104.396364091" y2="143.615384615" stroke="#9aa9af" stroke-width=".15" />
+        <line x1="108.314647978" y1="144.307692308" x2="108.314647978" y2="143.615384615" stroke="#9aa9af" stroke-width=".15" />
+        <line x1="112.232931865" y1="144.307692308" x2="112.232931865" y2="143.615384615" stroke="#9aa9af" stroke-width=".15" />
+        <line x1="116.151215752" y1="144.307692308" x2="116.151215752" y2="143.615384615" stroke="#9aa9af" stroke-width=".15" />
+        <line x1="120.06949964" y1="144.307692308" x2="120.06949964" y2="143.615384615" stroke="#9aa9af" stroke-width=".15" />
+        <line x1="123.987783527" y1="144.307692308" x2="123.987783527" y2="143.615384615" stroke="#9aa9af" stroke-width=".15" />
+        <line x1="123.987783527" y1="167.384615385" x2="123.987783527" y2="144.307692308" stroke="#9aa9af" stroke-width=".22" />
+        <line x1="123.295475834" y1="167.384615385" x2="123.295475834" y2="144.307692308" stroke="#9aa9af" stroke-width=".18" />
+        <line x1="123.987783527" y1="167.384615385" x2="123.295475834" y2="167.384615385" stroke="#9aa9af" stroke-width=".15" />
+        <line x1="123.987783527" y1="163.538461538" x2="123.295475834" y2="163.538461538" stroke="#9aa9af" stroke-width=".15" />
+        <line x1="123.987783527" y1="159.692307692" x2="123.295475834" y2="159.692307692" stroke="#9aa9af" stroke-width=".15" />
+        <line x1="123.987783527" y1="155.846153846" x2="123.295475834" y2="155.846153846" stroke="#9aa9af" stroke-width=".15" />
+        <line x1="123.987783527" y1="152" x2="123.295475834" y2="152" stroke="#9aa9af" stroke-width=".15" />
+        <line x1="123.987783527" y1="148.153846154" x2="123.295475834" y2="148.153846154" stroke="#9aa9af" stroke-width=".15" />
+        <line x1="123.987783527" y1="144.307692308" x2="123.295475834" y2="144.307692308" stroke="#9aa9af" stroke-width=".15" />
+        <line x1="41.703821896" y1="144.307692308" x2="45.047771009" y2="113.538461538" stroke="#9aa9af" stroke-width=".22" />
+        <line x1="41.015566757" y1="144.232893877" x2="44.35951587" y2="113.463663108" stroke="#9aa9af" stroke-width=".18" />
+        <line x1="41.703821896" y1="144.307692308" x2="41.015566757" y2="144.232893877" stroke="#9aa9af" stroke-width=".15" />
+        <line x1="42.121815535" y1="140.461538462" x2="41.433560396" y2="140.386740031" stroke="#9aa9af" stroke-width=".15" />
+        <line x1="42.539809174" y1="136.615384615" x2="41.851554036" y2="136.540586185" stroke="#9aa9af" stroke-width=".15" />
+        <line x1="42.957802813" y1="132.769230769" x2="42.269547675" y2="132.694432339" stroke="#9aa9af" stroke-width=".15" />
+        <line x1="43.375796452" y1="128.923076923" x2="42.687541314" y2="128.848278493" stroke="#9aa9af" stroke-width=".15" />
+        <line x1="43.793790092" y1="125.076923077" x2="43.105534953" y2="125.002124647" stroke="#9aa9af" stroke-width=".15" />
+        <line x1="44.211783731" y1="121.230769231" x2="43.523528592" y2="121.155970801" stroke="#9aa9af" stroke-width=".15" />
+        <line x1="44.62977737" y1="117.384615385" x2="43.941522231" y2="117.309816954" stroke="#9aa9af" stroke-width=".15" />
+        <line x1="45.047771009" y1="113.538461538" x2="44.35951587" y2="113.463663108" stroke="#9aa9af" stroke-width=".15" />
+        <line x1="100.823961068" y1="167.384615385" x2="123.987783527" y2="167.384615385" stroke="#9aa9af" stroke-width=".22" />
+        <line x1="100.823961068" y1="166.692307692" x2="123.987783527" y2="166.692307692" stroke="#9aa9af" stroke-width=".18" />
+        <line x1="100.823961068" y1="167.384615385" x2="100.823961068" y2="166.692307692" stroke="#9aa9af" stroke-width=".15" />
+        <line x1="104.684598145" y1="167.384615385" x2="104.684598145" y2="166.692307692" stroke="#9aa9af" stroke-width=".15" />
+        <line x1="108.545235221" y1="167.384615385" x2="108.545235221" y2="166.692307692" stroke="#9aa9af" stroke-width=".15" />
+        <line x1="112.405872298" y1="167.384615385" x2="112.405872298" y2="166.692307692" stroke="#9aa9af" stroke-width=".15" />
+        <line x1="116.266509374" y1="167.384615385" x2="116.266509374" y2="166.692307692" stroke="#9aa9af" stroke-width=".15" />
+        <line x1="120.12714645" y1="167.384615385" x2="120.12714645" y2="166.692307692" stroke="#9aa9af" stroke-width=".15" />
+        <line x1="123.987783527" y1="167.384615385" x2="123.987783527" y2="166.692307692" stroke="#9aa9af" stroke-width=".15" />
+        <line x1="160" y1="182" x2="168.461538462" y2="182" stroke="#9aa9af" stroke-width=".40" />
+        <line x1="160" y1="182" x2="160" y2="169.692307692" stroke="#9aa9af" stroke-width=".22" stroke-dasharray=".7 .4" />
+        <line x1="160" y1="169.692307692" x2="172.307692308" y2="169.692307692" stroke="#9aa9af" stroke-width=".23" />
+        <path d="M 160.0 182.0 A 12.307692307692308 12.307692307692308 0 0 0 172.30769230769232 169.69230769230768" fill="none" stroke="#9aa9af" stroke-width=".14" stroke-dasharray=".5 .4" />
+        <text x="164.230769231" y="176" fill="#75858b" font-family="Arial, sans-serif" font-size="1.0" font-weight="700" text-anchor="middle">Tapa ↑</text>
+        <text x="175.384615385" y="177.384615385" fill="#75858b" font-family="Arial, sans-serif" font-size="1.0" font-weight="700" text-anchor="middle">Media puerta · 0,80 m</text>
+        <text x="136.923076923" y="172.923076923" fill="#75858b" font-family="Arial, sans-serif" font-size="1.1" font-weight="700" text-anchor="middle">Paso abierto · 1,20 m</text>
+      </g>
+      <g data-source-id="anchos-y-largos-en-planta">
+        <line x1="45.047771009" y1="113.538461538" x2="45.047771009" y2="112.238461538" stroke="#9aa9af" stroke-width=".13" />
+        <line x1="91.28446019" y1="113.538461538" x2="91.28446019" y2="112.238461538" stroke="#9aa9af" stroke-width=".13" />
+        <line x1="45.047771009" y1="110.938461538" x2="91.28446019" y2="110.938461538" stroke="#9aa9af" stroke-width=".18" />
+        <line x1="44.397771009" y1="110.288461538" x2="45.697771009" y2="111.588461538" stroke="#9aa9af" stroke-width=".18" />
+        <line x1="90.63446019" y1="110.288461538" x2="91.93446019" y2="111.588461538" stroke="#9aa9af" stroke-width=".18" />
+        <g transform="translate(68.166116,110.938462) rotate(0.0000)">
+          <rect x="-3.4185" y="-1.5695" width="6.837" height="2.408" fill="white" stroke="none" />
+          <text x="0" y="0.215" fill="#75858b" font-family="Arial, sans-serif" font-size="2.15" font-weight="700" text-anchor="middle">3,01 m</text>
+        </g>
+        <line x1="91.28446019" y1="113.538461538" x2="89.98446019" y2="113.538461538" stroke="#9aa9af" stroke-width=".13" />
+        <line x1="91.28446019" y1="56.841431839" x2="89.98446019" y2="56.841431839" stroke="#9aa9af" stroke-width=".13" />
+        <line x1="88.68446019" y1="113.538461538" x2="88.68446019" y2="56.841431839" stroke="#9aa9af" stroke-width=".18" />
+        <line x1="88.03446019" y1="114.188461538" x2="89.33446019" y2="112.888461538" stroke="#9aa9af" stroke-width=".18" />
+        <line x1="88.03446019" y1="57.491431839" x2="89.33446019" y2="56.191431839" stroke="#9aa9af" stroke-width=".18" />
+        <g transform="translate(88.684460,85.189947) rotate(-90.0000)">
+          <rect x="-3.4185" y="-1.5695" width="6.837" height="2.408" fill="white" stroke="none" />
+          <text x="0" y="0.215" fill="#75858b" font-family="Arial, sans-serif" font-size="2.15" font-weight="700" text-anchor="middle">3,69 m</text>
+        </g>
+        <line x1="91.28446019" y1="56.841431839" x2="91.28446019" y2="58.141431839" stroke="#9aa9af" stroke-width=".13" />
+        <line x1="51.20951043" y1="56.841431839" x2="51.20951043" y2="58.141431839" stroke="#9aa9af" stroke-width=".13" />
+        <line x1="91.28446019" y1="59.441431839" x2="51.20951043" y2="59.441431839" stroke="#9aa9af" stroke-width=".18" />
+        <line x1="91.93446019" y1="60.091431839" x2="90.63446019" y2="58.791431839" stroke="#9aa9af" stroke-width=".18" />
+        <line x1="51.85951043" y1="60.091431839" x2="50.55951043" y2="58.791431839" stroke="#9aa9af" stroke-width=".18" />
+        <g transform="translate(71.246985,59.441432) rotate(0.0000)">
+          <rect x="-3.4185" y="-1.5695" width="6.837" height="2.408" fill="white" stroke="none" />
+          <text x="0" y="0.215" fill="#75858b" font-family="Arial, sans-serif" font-size="2.15" font-weight="700" text-anchor="middle">2,60 m</text>
+        </g>
+        <line x1="51.20951043" y1="56.841431839" x2="52.501900634" y2="56.981886669" stroke="#9aa9af" stroke-width=".13" />
+        <line x1="45.047771009" y1="113.538461538" x2="46.340161213" y2="113.678916369" stroke="#9aa9af" stroke-width=".13" />
+        <line x1="53.794290839" y1="57.122341499" x2="47.632551418" y2="113.819371199" stroke="#9aa9af" stroke-width=".18" />
+        <line x1="54.510713356" y1="56.546373812" x2="53.077868321" y2="57.698309187" stroke="#9aa9af" stroke-width=".18" />
+        <line x1="48.348973935" y1="113.243403511" x2="46.916128901" y2="114.395338886" stroke="#9aa9af" stroke-width=".18" />
+        <g transform="translate(50.713421,85.470856) rotate(-83.7975)">
+          <rect x="-3.4185" y="-1.5695" width="6.837" height="2.408" fill="white" stroke="none" />
+          <text x="0" y="0.215" fill="#75858b" font-family="Arial, sans-serif" font-size="2.15" font-weight="700" text-anchor="middle">3,71 m</text>
+        </g>
+        <line x1="134.44027966" y1="56.841431839" x2="134.44027966" y2="58.141431839" stroke="#9aa9af" stroke-width=".13" />
+        <line x1="91.28446019" y1="56.841431839" x2="91.28446019" y2="58.141431839" stroke="#9aa9af" stroke-width=".13" />
+        <line x1="134.44027966" y1="59.441431839" x2="91.28446019" y2="59.441431839" stroke="#9aa9af" stroke-width=".18" />
+        <line x1="135.09027966" y1="60.091431839" x2="133.79027966" y2="58.791431839" stroke="#9aa9af" stroke-width=".18" />
+        <line x1="91.93446019" y1="60.091431839" x2="90.63446019" y2="58.791431839" stroke="#9aa9af" stroke-width=".18" />
+        <g transform="translate(112.862370,59.441432) rotate(0.0000)">
+          <rect x="-3.4185" y="-1.5695" width="6.837" height="2.408" fill="white" stroke="none" />
+          <text x="0" y="0.215" fill="#75858b" font-family="Arial, sans-serif" font-size="2.15" font-weight="700" text-anchor="middle">2,81 m</text>
+        </g>
+        <line x1="91.28446019" y1="56.841431839" x2="92.58446019" y2="56.841431839" stroke="#9aa9af" stroke-width=".13" />
+        <line x1="91.28446019" y1="113.538461538" x2="92.58446019" y2="113.538461538" stroke="#9aa9af" stroke-width=".13" />
+        <line x1="93.88446019" y1="56.841431839" x2="93.88446019" y2="113.538461538" stroke="#9aa9af" stroke-width=".18" />
+        <line x1="94.53446019" y1="56.191431839" x2="93.23446019" y2="57.491431839" stroke="#9aa9af" stroke-width=".18" />
+        <line x1="94.53446019" y1="112.888461538" x2="93.23446019" y2="114.188461538" stroke="#9aa9af" stroke-width=".18" />
+        <g transform="translate(93.884460,85.189947) rotate(90.0000)">
+          <rect x="-3.4185" y="-1.5695" width="6.837" height="2.408" fill="white" stroke="none" />
+          <text x="0" y="0.215" fill="#75858b" font-family="Arial, sans-serif" font-size="2.15" font-weight="700" text-anchor="middle">3,69 m</text>
+        </g>
+        <line x1="153.076923077" y1="167.384615385" x2="153.076923077" y2="166.084615385" stroke="#9aa9af" stroke-width=".13" />
+        <line x1="192.239099379" y1="167.384615385" x2="192.239099379" y2="166.084615385" stroke="#9aa9af" stroke-width=".13" />
+        <line x1="153.076923077" y1="164.784615385" x2="192.239099379" y2="164.784615385" stroke="#9aa9af" stroke-width=".18" />
+        <line x1="152.426923077" y1="164.134615385" x2="153.726923077" y2="165.434615385" stroke="#9aa9af" stroke-width=".18" />
+        <line x1="191.589099379" y1="164.134615385" x2="192.889099379" y2="165.434615385" stroke="#9aa9af" stroke-width=".18" />
+        <g transform="translate(172.658011,164.784615) rotate(0.0000)">
+          <rect x="-3.4185" y="-1.5695" width="6.837" height="2.408" fill="white" stroke="none" />
+          <text x="0" y="0.215" fill="#75858b" font-family="Arial, sans-serif" font-size="2.15" font-weight="700" text-anchor="middle">2,55 m</text>
+        </g>
+        <line x1="192.239099379" y1="167.384615385" x2="190.968583204" y2="167.65991277" stroke="#9aa9af" stroke-width=".13" />
+        <line x1="180.57163251" y1="113.538461538" x2="179.301116336" y2="113.813758924" stroke="#9aa9af" stroke-width=".13" />
+        <line x1="189.69806703" y1="167.935210156" x2="178.030600161" y2="114.089056309" stroke="#9aa9af" stroke-width=".18" />
+        <line x1="189.200457635" y1="168.708116936" x2="190.195676424" y2="167.162303376" stroke="#9aa9af" stroke-width=".18" />
+        <line x1="177.532990767" y1="114.861963089" x2="178.528209556" y2="113.316149529" stroke="#9aa9af" stroke-width=".18" />
+        <g transform="translate(183.864334,141.012133) rotate(77.7741)">
+          <rect x="-3.4185" y="-1.5695" width="6.837" height="2.408" fill="white" stroke="none" />
+          <text x="0" y="0.215" fill="#75858b" font-family="Arial, sans-serif" font-size="2.15" font-weight="700" text-anchor="middle">3,58 m</text>
+        </g>
+        <line x1="180.57163251" y1="113.538461538" x2="180.57163251" y2="114.838461538" stroke="#9aa9af" stroke-width=".13" />
+        <line x1="153.076923077" y1="113.538461538" x2="153.076923077" y2="114.838461538" stroke="#9aa9af" stroke-width=".13" />
+        <line x1="180.57163251" y1="116.138461538" x2="153.076923077" y2="116.138461538" stroke="#9aa9af" stroke-width=".18" />
+        <line x1="181.22163251" y1="116.788461538" x2="179.92163251" y2="115.488461538" stroke="#9aa9af" stroke-width=".18" />
+        <line x1="153.726923077" y1="116.788461538" x2="152.426923077" y2="115.488461538" stroke="#9aa9af" stroke-width=".18" />
+        <g transform="translate(166.824278,116.138462) rotate(0.0000)">
+          <rect x="-3.4185" y="-1.5695" width="6.837" height="2.408" fill="white" stroke="none" />
+          <text x="0" y="0.215" fill="#75858b" font-family="Arial, sans-serif" font-size="2.15" font-weight="700" text-anchor="middle">1,79 m</text>
+        </g>
+        <line x1="153.076923077" y1="113.538461538" x2="154.376923077" y2="113.538461538" stroke="#9aa9af" stroke-width=".13" />
+        <line x1="153.076923077" y1="167.384615385" x2="154.376923077" y2="167.384615385" stroke="#9aa9af" stroke-width=".13" />
+        <line x1="155.676923077" y1="113.538461538" x2="155.676923077" y2="167.384615385" stroke="#9aa9af" stroke-width=".18" />
+        <line x1="156.326923077" y1="112.888461538" x2="155.026923077" y2="114.188461538" stroke="#9aa9af" stroke-width=".18" />
+        <line x1="156.326923077" y1="166.734615385" x2="155.026923077" y2="168.034615385" stroke="#9aa9af" stroke-width=".18" />
+        <g transform="translate(155.676923,140.461538) rotate(90.0000)">
+          <rect x="-3.4185" y="-1.5695" width="6.837" height="2.408" fill="white" stroke="none" />
+          <text x="0" y="0.215" fill="#75858b" font-family="Arial, sans-serif" font-size="2.15" font-weight="700" text-anchor="middle">3,50 m</text>
+        </g>
+        <line x1="100.823961068" y1="238.863365299" x2="100.438918118" y2="237.621696291" stroke="#9aa9af" stroke-width=".13" />
+        <line x1="200.996324041" y1="207.799803337" x2="200.611281091" y2="206.558134328" stroke="#9aa9af" stroke-width=".13" />
+        <line x1="100.053875168" y1="236.380027282" x2="200.22623814" y2="205.31646532" stroke="#9aa9af" stroke-width=".18" />
+        <line x1="99.240519188" y1="235.951714253" x2="100.867231147" y2="236.808340311" stroke="#9aa9af" stroke-width=".18" />
+        <line x1="199.412882161" y1="204.888152291" x2="201.03959412" y2="205.744778349" stroke="#9aa9af" stroke-width=".18" />
+        <g transform="translate(150.140057,220.848246) rotate(-17.2287)">
+          <rect x="-3.4185" y="-1.5695" width="6.837" height="2.408" fill="white" stroke="none" />
+          <text x="0" y="0.215" fill="#75858b" font-family="Arial, sans-serif" font-size="2.15" font-weight="700" text-anchor="middle">6,82 m</text>
+        </g>
+        <line x1="200.996324041" y1="207.799803337" x2="199.725807866" y2="208.075100722" stroke="#9aa9af" stroke-width=".13" />
+        <line x1="192.239099379" y1="167.384615385" x2="190.968583204" y2="167.65991277" stroke="#9aa9af" stroke-width=".13" />
+        <line x1="198.455291692" y1="208.350398108" x2="189.69806703" y2="167.935210156" stroke="#9aa9af" stroke-width=".18" />
+        <line x1="197.957682297" y1="209.123304888" x2="198.952901086" y2="207.577491328" stroke="#9aa9af" stroke-width=".18" />
+        <line x1="189.200457635" y1="168.708116936" x2="190.195676424" y2="167.162303376" stroke="#9aa9af" stroke-width=".18" />
+        <g transform="translate(194.076679,188.142804) rotate(77.7741)">
+          <rect x="-3.4185" y="-1.5695" width="6.837" height="2.408" fill="white" stroke="none" />
+          <text x="0" y="0.215" fill="#75858b" font-family="Arial, sans-serif" font-size="2.15" font-weight="700" text-anchor="middle">2,69 m</text>
+        </g>
+        <line x1="192.239099379" y1="167.384615385" x2="192.239099379" y2="168.684615385" stroke="#9aa9af" stroke-width=".13" />
+        <line x1="100.823961068" y1="167.384615385" x2="100.823961068" y2="168.684615385" stroke="#9aa9af" stroke-width=".13" />
+        <line x1="192.239099379" y1="169.984615385" x2="100.823961068" y2="169.984615385" stroke="#9aa9af" stroke-width=".18" />
+        <line x1="192.889099379" y1="170.634615385" x2="191.589099379" y2="169.334615385" stroke="#9aa9af" stroke-width=".18" />
+        <line x1="101.473961068" y1="170.634615385" x2="100.173961068" y2="169.334615385" stroke="#9aa9af" stroke-width=".18" />
+        <g transform="translate(146.531530,169.984615) rotate(0.0000)">
+          <rect x="-3.4185" y="-1.5695" width="6.837" height="2.408" fill="white" stroke="none" />
+          <text x="0" y="0.215" fill="#75858b" font-family="Arial, sans-serif" font-size="2.15" font-weight="700" text-anchor="middle">5,94 m</text>
+        </g>
+        <line x1="100.823961068" y1="167.384615385" x2="102.123961068" y2="167.384615385" stroke="#9aa9af" stroke-width=".13" />
+        <line x1="100.823961068" y1="238.863365299" x2="102.123961068" y2="238.863365299" stroke="#9aa9af" stroke-width=".13" />
+        <line x1="103.423961068" y1="167.384615385" x2="103.423961068" y2="238.863365299" stroke="#9aa9af" stroke-width=".18" />
+        <line x1="104.073961068" y1="166.734615385" x2="102.773961068" y2="168.034615385" stroke="#9aa9af" stroke-width=".18" />
+        <line x1="104.073961068" y1="238.213365299" x2="102.773961068" y2="239.513365299" stroke="#9aa9af" stroke-width=".18" />
+        <g transform="translate(103.423961,203.123990) rotate(90.0000)">
+          <rect x="-3.4185" y="-1.5695" width="6.837" height="2.408" fill="white" stroke="none" />
+          <text x="0" y="0.215" fill="#75858b" font-family="Arial, sans-serif" font-size="2.15" font-weight="700" text-anchor="middle">4,65 m</text>
+        </g>
+        <line x1="41.703821896" y1="144.307692308" x2="41.703821896" y2="143.007692308" stroke="#9aa9af" stroke-width=".13" />
+        <line x1="153.076923077" y1="144.307692308" x2="153.076923077" y2="143.007692308" stroke="#9aa9af" stroke-width=".13" />
+        <line x1="41.703821896" y1="141.707692308" x2="153.076923077" y2="141.707692308" stroke="#9aa9af" stroke-width=".18" />
+        <line x1="41.053821896" y1="141.057692308" x2="42.353821896" y2="142.357692308" stroke="#9aa9af" stroke-width=".18" />
+        <line x1="152.426923077" y1="141.057692308" x2="153.726923077" y2="142.357692308" stroke="#9aa9af" stroke-width=".18" />
+        <g transform="translate(97.390372,141.707692) rotate(0.0000)">
+          <rect x="-3.4185" y="-1.5695" width="6.837" height="2.408" fill="white" stroke="none" />
+          <text x="0" y="0.215" fill="#75858b" font-family="Arial, sans-serif" font-size="2.15" font-weight="700" text-anchor="middle">7,24 m</text>
+        </g>
+        <line x1="153.076923077" y1="144.307692308" x2="151.776923077" y2="144.307692308" stroke="#9aa9af" stroke-width=".13" />
+        <line x1="153.076923077" y1="113.538461538" x2="151.776923077" y2="113.538461538" stroke="#9aa9af" stroke-width=".13" />
+        <line x1="150.476923077" y1="144.307692308" x2="150.476923077" y2="113.538461538" stroke="#9aa9af" stroke-width=".18" />
+        <line x1="149.826923077" y1="144.957692308" x2="151.126923077" y2="143.657692308" stroke="#9aa9af" stroke-width=".18" />
+        <line x1="149.826923077" y1="114.188461538" x2="151.126923077" y2="112.888461538" stroke="#9aa9af" stroke-width=".18" />
+        <g transform="translate(150.476923,128.923077) rotate(-90.0000)">
+          <rect x="-3.4185" y="-1.5695" width="6.837" height="2.408" fill="white" stroke="none" />
+          <text x="0" y="0.215" fill="#75858b" font-family="Arial, sans-serif" font-size="2.15" font-weight="700" text-anchor="middle">2,00 m</text>
+        </g>
+        <line x1="153.076923077" y1="113.538461538" x2="153.076923077" y2="114.838461538" stroke="#9aa9af" stroke-width=".13" />
+        <line x1="45.047771009" y1="113.538461538" x2="45.047771009" y2="114.838461538" stroke="#9aa9af" stroke-width=".13" />
+        <line x1="153.076923077" y1="116.138461538" x2="45.047771009" y2="116.138461538" stroke="#9aa9af" stroke-width=".18" />
+        <line x1="153.726923077" y1="116.788461538" x2="152.426923077" y2="115.488461538" stroke="#9aa9af" stroke-width=".18" />
+        <line x1="45.697771009" y1="116.788461538" x2="44.397771009" y2="115.488461538" stroke="#9aa9af" stroke-width=".18" />
+        <g transform="translate(99.062347,116.138462) rotate(0.0000)">
+          <rect x="-3.4185" y="-1.5695" width="6.837" height="2.408" fill="white" stroke="none" />
+          <text x="0" y="0.215" fill="#75858b" font-family="Arial, sans-serif" font-size="2.15" font-weight="700" text-anchor="middle">7,02 m</text>
+        </g>
+        <line x1="45.047771009" y1="113.538461538" x2="46.340161213" y2="113.678916369" stroke="#9aa9af" stroke-width=".13" />
+        <line x1="41.703821896" y1="144.307692308" x2="42.9962121" y2="144.448147138" stroke="#9aa9af" stroke-width=".13" />
+        <line x1="47.632551418" y1="113.819371199" x2="44.288602305" y2="144.588601968" stroke="#9aa9af" stroke-width=".18" />
+        <line x1="48.348973935" y1="113.243403511" x2="46.916128901" y2="114.395338886" stroke="#9aa9af" stroke-width=".18" />
+        <line x1="45.005024822" y1="144.012634281" x2="43.572179788" y2="145.164569655" stroke="#9aa9af" stroke-width=".18" />
+        <g transform="translate(45.960577,129.203987) rotate(-83.7975)">
+          <rect x="-3.4185" y="-1.5695" width="6.837" height="2.408" fill="white" stroke="none" />
+          <text x="0" y="0.215" fill="#75858b" font-family="Arial, sans-serif" font-size="2.15" font-weight="700" text-anchor="middle">2,01 m</text>
+        </g>
+        <line x1="153.076923077" y1="144.307692308" x2="153.076923077" y2="145.207692308" stroke="#9aa9af" stroke-width=".13" />
+        <line x1="123.987783527" y1="144.307692308" x2="123.987783527" y2="145.207692308" stroke="#9aa9af" stroke-width=".13" />
+        <line x1="153.076923077" y1="146.507692308" x2="123.987783527" y2="146.507692308" stroke="#9aa9af" stroke-width=".18" />
+        <line x1="153.726923077" y1="147.157692308" x2="152.426923077" y2="145.857692308" stroke="#9aa9af" stroke-width=".18" />
+        <line x1="124.637783527" y1="147.157692308" x2="123.337783527" y2="145.857692308" stroke="#9aa9af" stroke-width=".18" />
+        <g transform="translate(138.532353,146.507692) rotate(0.0000)">
+          <rect x="-2.862" y="-1.314" width="5.724" height="2.016" fill="white" stroke="none" />
+          <text x="0" y="0.18" fill="#75858b" font-family="Arial, sans-serif" font-size="1.8" font-weight="700" text-anchor="middle">1,89 m</text>
+        </g>
+        <line x1="123.987783527" y1="144.307692308" x2="124.887783527" y2="144.307692308" stroke="#9aa9af" stroke-width=".13" />
+        <line x1="123.987783527" y1="167.384615385" x2="124.887783527" y2="167.384615385" stroke="#9aa9af" stroke-width=".13" />
+        <line x1="126.187783527" y1="144.307692308" x2="126.187783527" y2="167.384615385" stroke="#9aa9af" stroke-width=".18" />
+        <line x1="126.837783527" y1="143.657692308" x2="125.537783527" y2="144.957692308" stroke="#9aa9af" stroke-width=".18" />
+        <line x1="126.837783527" y1="166.734615385" x2="125.537783527" y2="168.034615385" stroke="#9aa9af" stroke-width=".18" />
+        <g transform="translate(126.187784,155.846154) rotate(90.0000)">
+          <rect x="-2.862" y="-1.314" width="5.724" height="2.016" fill="white" stroke="none" />
+          <text x="0" y="0.18" fill="#75858b" font-family="Arial, sans-serif" font-size="1.8" font-weight="700" text-anchor="middle">1,50 m</text>
+        </g>
+        <line x1="86.977807222" y1="243.157073116" x2="86.82971378" y2="242.679508113" stroke="#9aa9af" stroke-width=".13" />
+        <line x1="100.823961068" y1="238.863365299" x2="100.675867626" y2="238.385800296" stroke="#9aa9af" stroke-width=".13" />
+        <line x1="86.444670829" y1="241.437839104" x2="100.290824676" y2="237.144131287" stroke="#9aa9af" stroke-width=".18" />
+        <line x1="85.63131485" y1="241.009526075" x2="87.258026809" y2="241.866152133" stroke="#9aa9af" stroke-width=".18" />
+        <line x1="99.477468696" y1="236.715818258" x2="101.104180655" y2="237.572444316" stroke="#9aa9af" stroke-width=".18" />
+        <g transform="translate(93.367748,239.290985) rotate(-17.2287)">
+          <rect x="-2.544" y="-1.168" width="5.088" height="1.792" fill="white" stroke="none" />
+          <text x="0" y="0.16" fill="#75858b" font-family="Arial, sans-serif" font-size="1.6" font-weight="700" text-anchor="middle">0,94 m</text>
+        </g>
+        <line x1="100.823961068" y1="238.863365299" x2="100.323961068" y2="238.863365299" stroke="#9aa9af" stroke-width=".13" />
+        <line x1="100.823961068" y1="167.764508762" x2="100.323961068" y2="167.764508762" stroke="#9aa9af" stroke-width=".13" />
+        <line x1="99.023961068" y1="238.863365299" x2="99.023961068" y2="167.764508762" stroke="#9aa9af" stroke-width=".18" />
+        <line x1="98.373961068" y1="239.513365299" x2="99.673961068" y2="238.213365299" stroke="#9aa9af" stroke-width=".18" />
+        <line x1="98.373961068" y1="168.414508762" x2="99.673961068" y2="167.114508762" stroke="#9aa9af" stroke-width=".18" />
+        <g transform="translate(99.023961,203.313937) rotate(-90.0000)">
+          <rect x="-2.544" y="-1.168" width="5.088" height="1.792" fill="white" stroke="none" />
+          <text x="0" y="0.16" fill="#75858b" font-family="Arial, sans-serif" font-size="1.6" font-weight="700" text-anchor="middle">4,62 m</text>
+        </g>
+        <line x1="100.823961068" y1="167.764508762" x2="100.823961068" y2="168.264508762" stroke="#9aa9af" stroke-width=".13" />
+        <line x1="86.977807222" y1="167.764508762" x2="86.977807222" y2="168.264508762" stroke="#9aa9af" stroke-width=".13" />
+        <line x1="100.823961068" y1="169.564508762" x2="86.977807222" y2="169.564508762" stroke="#9aa9af" stroke-width=".18" />
+        <line x1="101.473961068" y1="170.214508762" x2="100.173961068" y2="168.914508762" stroke="#9aa9af" stroke-width=".18" />
+        <line x1="87.627807222" y1="170.214508762" x2="86.327807222" y2="168.914508762" stroke="#9aa9af" stroke-width=".18" />
+        <g transform="translate(93.900884,169.564509) rotate(0.0000)">
+          <rect x="-2.544" y="-1.168" width="5.088" height="1.792" fill="white" stroke="none" />
+          <text x="0" y="0.16" fill="#75858b" font-family="Arial, sans-serif" font-size="1.6" font-weight="700" text-anchor="middle">0,90 m</text>
+        </g>
+        <line x1="86.977807222" y1="167.764508762" x2="87.477807222" y2="167.764508762" stroke="#9aa9af" stroke-width=".13" />
+        <line x1="86.977807222" y1="243.157073116" x2="87.477807222" y2="243.157073116" stroke="#9aa9af" stroke-width=".13" />
+        <line x1="88.777807222" y1="167.764508762" x2="88.777807222" y2="243.157073116" stroke="#9aa9af" stroke-width=".18" />
+        <line x1="89.427807222" y1="167.114508762" x2="88.127807222" y2="168.414508762" stroke="#9aa9af" stroke-width=".18" />
+        <line x1="89.427807222" y1="242.507073116" x2="88.127807222" y2="243.807073116" stroke="#9aa9af" stroke-width=".18" />
+        <g transform="translate(88.777807,205.460791) rotate(90.0000)">
+          <rect x="-2.544" y="-1.168" width="5.088" height="1.792" fill="white" stroke="none" />
+          <text x="0" y="0.16" fill="#75858b" font-family="Arial, sans-serif" font-size="1.6" font-weight="700" text-anchor="middle">4,90 m</text>
+        </g>
+        <line x1="134.44027966" y1="113.538461538" x2="134.44027966" y2="112.738461538" stroke="#9aa9af" stroke-width=".13" />
+        <line x1="180.57163251" y1="113.538461538" x2="180.57163251" y2="112.738461538" stroke="#9aa9af" stroke-width=".13" />
+        <line x1="134.44027966" y1="111.438461538" x2="180.57163251" y2="111.438461538" stroke="#9aa9af" stroke-width=".18" />
+        <line x1="133.79027966" y1="110.788461538" x2="135.09027966" y2="112.088461538" stroke="#9aa9af" stroke-width=".18" />
+        <line x1="179.92163251" y1="110.788461538" x2="181.22163251" y2="112.088461538" stroke="#9aa9af" stroke-width=".18" />
+        <g transform="translate(157.505956,111.438462) rotate(0.0000)">
+          <rect x="-2.9415" y="-1.3505" width="5.883" height="2.072" fill="white" stroke="none" />
+          <text x="0" y="0.185" fill="#75858b" font-family="Arial, sans-serif" font-size="1.85" font-weight="700" text-anchor="middle">3,00 m</text>
+        </g>
+        <line x1="180.57163251" y1="113.538461538" x2="179.789776403" y2="113.707875314" stroke="#9aa9af" stroke-width=".13" />
+        <line x1="168.286433507" y1="56.841431839" x2="167.504577399" y2="57.010845615" stroke="#9aa9af" stroke-width=".13" />
+        <line x1="178.519260228" y1="113.9831727" x2="166.234061225" y2="57.286143001" stroke="#9aa9af" stroke-width=".18" />
+        <line x1="178.021650834" y1="114.75607948" x2="179.016869623" y2="113.21026592" stroke="#9aa9af" stroke-width=".18" />
+        <line x1="165.73645183" y1="58.05904978" x2="166.731670619" y2="56.513236221" stroke="#9aa9af" stroke-width=".18" />
+        <g transform="translate(172.376661,85.634658) rotate(77.7741)">
+          <rect x="-2.9415" y="-1.3505" width="5.883" height="2.072" fill="white" stroke="none" />
+          <text x="0" y="0.185" fill="#75858b" font-family="Arial, sans-serif" font-size="1.85" font-weight="700" text-anchor="middle">3,77 m</text>
+        </g>
+        <line x1="168.286433507" y1="56.841431839" x2="168.286433507" y2="57.641431839" stroke="#9aa9af" stroke-width=".13" />
+        <line x1="134.44027966" y1="56.841431839" x2="134.44027966" y2="57.641431839" stroke="#9aa9af" stroke-width=".13" />
+        <line x1="168.286433507" y1="58.941431839" x2="134.44027966" y2="58.941431839" stroke="#9aa9af" stroke-width=".18" />
+        <line x1="168.936433507" y1="59.591431839" x2="167.636433507" y2="58.291431839" stroke="#9aa9af" stroke-width=".18" />
+        <line x1="135.09027966" y1="59.591431839" x2="133.79027966" y2="58.291431839" stroke="#9aa9af" stroke-width=".18" />
+        <g transform="translate(151.363357,58.941432) rotate(0.0000)">
+          <rect x="-2.9415" y="-1.3505" width="5.883" height="2.072" fill="white" stroke="none" />
+          <text x="0" y="0.185" fill="#75858b" font-family="Arial, sans-serif" font-size="1.85" font-weight="700" text-anchor="middle">2,20 m</text>
+        </g>
+        <line x1="134.44027966" y1="56.841431839" x2="135.24027966" y2="56.841431839" stroke="#9aa9af" stroke-width=".13" />
+        <line x1="134.44027966" y1="113.538461538" x2="135.24027966" y2="113.538461538" stroke="#9aa9af" stroke-width=".13" />
+        <line x1="136.54027966" y1="56.841431839" x2="136.54027966" y2="113.538461538" stroke="#9aa9af" stroke-width=".18" />
+        <line x1="137.19027966" y1="56.191431839" x2="135.89027966" y2="57.491431839" stroke="#9aa9af" stroke-width=".18" />
+        <line x1="137.19027966" y1="112.888461538" x2="135.89027966" y2="114.188461538" stroke="#9aa9af" stroke-width=".18" />
+        <g transform="translate(136.540280,85.189947) rotate(90.0000)">
+          <rect x="-2.9415" y="-1.3505" width="5.883" height="2.072" fill="white" stroke="none" />
+          <text x="0" y="0.185" fill="#75858b" font-family="Arial, sans-serif" font-size="1.85" font-weight="700" text-anchor="middle">3,69 m</text>
+        </g>
+      </g>
+      <g data-source-id="nombre-y-area-en-cada-espacio">
+        <rect x="64.293893528" y="82.157041539" width="10.752" height="7.415" fill="white" stroke="none" fill-opacity=".88" rx=".6" />
+        <text x="69.669893528" y="85.287041539" fill="#75858b" font-family="Arial, sans-serif" font-size="2.6" font-weight="700" text-anchor="middle">Local 4</text>
+        <text x="69.669893528" y="88.482041539" fill="#75858b" font-family="Arial, sans-serif" font-size="2.3" font-weight="700" text-anchor="middle">10,34 m²</text>
+        <rect x="107.486369925" y="81.482446689" width="10.752" height="7.415" fill="white" stroke="none" fill-opacity=".88" rx=".6" />
+        <text x="112.862369925" y="84.612446689" fill="#75858b" font-family="Arial, sans-serif" font-size="2.6" font-weight="700" text-anchor="middle">Local 5</text>
+        <text x="112.862369925" y="87.807446689" fill="#75858b" font-family="Arial, sans-serif" font-size="2.3" font-weight="700" text-anchor="middle">10,34 m²</text>
+        <rect x="164.588331708" y="138.324889467" width="10.646" height="7.415" fill="white" stroke="none" fill-opacity=".88" rx=".6" />
+        <text x="169.911331708" y="141.454889467" fill="#75858b" font-family="Arial, sans-serif" font-size="2.6" font-weight="700" text-anchor="middle">Local 6</text>
+        <text x="169.911331708" y="144.649889467" fill="#75858b" font-family="Arial, sans-serif" font-size="2.3" font-weight="700" text-anchor="middle">7,58 m²</text>
+        <rect x="126.798461538" y="175.688076923" width="9.48" height="6.47" fill="white" stroke="none" fill-opacity=".88" rx=".6" />
+        <text x="131.538461538" y="178.398076923" fill="#75858b" font-family="Arial, sans-serif" font-size="2.2" font-weight="700" text-anchor="middle">Local 3</text>
+        <text x="131.538461538" y="181.158076923" fill="#75858b" font-family="Arial, sans-serif" font-size="2.0" font-weight="700" text-anchor="middle">22,93 m²</text>
+        <rect x="92.846112621" y="125.293736818" width="10.752" height="7.415" fill="white" stroke="none" fill-opacity=".88" rx=".6" />
+        <text x="98.222112621" y="128.423736818" fill="#75858b" font-family="Arial, sans-serif" font-size="2.6" font-weight="700" text-anchor="middle">Terraza</text>
+        <text x="98.222112621" y="131.618736818" fill="#75858b" font-family="Arial, sans-serif" font-size="2.3" font-weight="700" text-anchor="middle">14,26 m²</text>
+        <rect x="133.951353302" y="152.611153846" width="9.162" height="6.47" fill="white" stroke="none" fill-opacity=".88" rx=".6" />
+        <text x="138.532353302" y="155.321153846" fill="#75858b" font-family="Arial, sans-serif" font-size="2.2" font-weight="700" text-anchor="middle">Pasillo</text>
+        <text x="138.532353302" y="158.081153846" fill="#75858b" font-family="Arial, sans-serif" font-size="2.0" font-weight="700" text-anchor="middle">2,84 m²</text>
+        <rect x="90.153244986" y="201.027851474" width="7.36" height="6.74" fill="white" stroke="none" fill-opacity=".88" rx=".6" />
+        <text x="93.833244986" y="203.002851474" fill="#75858b" font-family="Arial, sans-serif" font-size="1.5" font-weight="700" text-anchor="middle">E1</text>
+        <text x="93.833244986" y="205.027851474" fill="#75858b" font-family="Arial, sans-serif" font-size="1.5" font-weight="700" text-anchor="middle">Escalera</text>
+        <text x="93.833244986" y="206.947851474" fill="#75858b" font-family="Arial, sans-serif" font-size="1.4" font-weight="400" text-anchor="middle">4,28 m²</text>
+        <rect x="148.553415253" y="83.811467918" width="12.077" height="5.66" fill="white" stroke="none" fill-opacity=".88" rx=".6" />
+        <text x="154.591915253" y="86.206467918" fill="#75858b" font-family="Arial, sans-serif" font-size="1.9" font-weight="700" text-anchor="middle">Escalera E2</text>
+        <text x="154.591915253" y="88.561467918" fill="#75858b" font-family="Arial, sans-serif" font-size="1.7" font-weight="700" text-anchor="middle">9,58 m²</text>
+      </g>
+      <g data-source-id="paso-libre-referencia">
+        <text x="103.846153846" y="120.461538462" fill="#75858b" font-family="Arial, sans-serif" font-size="1.45" font-weight="700" text-anchor="middle">Paso reservado 1,20 m</text>
+      </g>
+    </g>
+  </g>
+  <g clip-path="url(#fase-actual)">
+    <g>
+      <g data-source-id="arquitectura">
+        <polygon points="51.209510430,56.841431839 168.286433507,56.841431839 200.996324041,207.799803337 58.461538462,252.000000000 30.000000000,252.000000000" fill="#fafcf9" stroke="#536568" stroke-width=".4" />
+        <polygon points="45.047771009,113.538461538 91.284460190,113.538461538 91.284460190,56.841431839 51.209510430,56.841431839" fill="#e0efe4" stroke="#23343b" stroke-width=".6" />
+        <polygon points="91.284460190,113.538461538 134.440279660,113.538461538 134.440279660,56.841431839 91.284460190,56.841431839" fill="#f3e2ce" stroke="#23343b" stroke-width=".6" />
+        <polygon points="134.440279660,113.538461538 180.571632510,113.538461538 168.286433507,56.841431839 134.440279660,56.841431839" fill="#fff0d5" stroke="#23343b" stroke-width=".6" />
+        <polygon points="41.703821896,144.307692308 153.076923077,144.307692308 153.076923077,113.538461538 45.047771009,113.538461538" fill="#f6ecd6" stroke="none" stroke-width=".4" data-source-id="terraza-borde-y700" />
+        <polygon points="123.987783527,167.384615385 153.076923077,167.384615385 153.076923077,144.307692308 123.987783527,144.307692308" fill="#e0f0ec" stroke="none" stroke-width=".45" data-source-id="pasillo-sin-invadir-local3" />
+        <polygon points="153.076923077,167.384615385 192.239099379,167.384615385 180.571632510,113.538461538 153.076923077,113.538461538" fill="#f2efd9" stroke="#23343b" stroke-width=".6" data-source-id="local6-pared-oeste-x800" />
+        <polygon points="100.823961068,238.863365299 200.996324041,207.799803337 192.239099379,167.384615385 100.823961068,167.384615385" fill="#f2e7ed" stroke="#23343b" stroke-width=".6" data-source-id="local3-hasta-y550" />
+        <polygon points="86.977807222,243.157073116 100.823961068,238.863365299 100.823961068,167.764508762 86.977807222,167.764508762" fill="#fff0d9" stroke="#ab6422" stroke-width=".45" />
+        <line x1="91.28446019" y1="113.538461538" x2="91.28446019" y2="56.841431839" stroke="#23343b" stroke-width=".7" />
+        <line x1="45.047771009" y1="113.538461538" x2="180.57163251" y2="113.538461538" stroke="#147a69" stroke-width=".65" />
+        <line x1="45.047771009" y1="113.538461538" x2="51.20951043" y2="56.841431839" stroke="#23343b" stroke-width=".75" />
+        <line x1="51.20951043" y1="56.841431839" x2="168.286433507" y2="56.841431839" stroke="#23343b" stroke-width=".75" />
+        <line x1="168.286433507" y1="56.841431839" x2="200.996324041" y2="207.799803337" stroke="#23343b" stroke-width=".75" />
+        <line x1="200.996324041" y1="207.799803337" x2="100.823961068" y2="238.863365299" stroke="#23343b" stroke-width=".75" />
+        <line x1="41.703821896" y1="144.307692308" x2="123.987783527" y2="144.307692308" stroke="#ab6422" stroke-width=".4" data-source-id="borde-terraza-sin-cerrar-pasillo" />
+        <line x1="123.987783527" y1="167.384615385" x2="123.987783527" y2="144.307692308" stroke="#2378a5" stroke-width=".45" data-source-id="borde-pasillo-solo-y550-y700" />
+        <line x1="153.0769230769231" y1="113.538461538" x2="180.57163251" y2="113.538461538" stroke="#23343b" stroke-width=".7" data-source-id="pared-norte-local6-y900" />
+      </g>
+      <g clip-path="url(#lote-clip)" data-source-id="cuadricula">
+        <line x1="30" y1="253.538461538" x2="30" y2="55.302970301" stroke="#c4d1cf" stroke-width=".18" />
+        <line x1="37.692307692" y1="253.538461538" x2="37.692307692" y2="55.302970301" stroke="#e0e8e5" stroke-width=".12" stroke-dasharray=".5 .6" />
+        <line x1="45.384615385" y1="253.538461538" x2="45.384615385" y2="55.302970301" stroke="#c4d1cf" stroke-width=".18" />
+        <line x1="53.076923077" y1="253.538461538" x2="53.076923077" y2="55.302970301" stroke="#e0e8e5" stroke-width=".12" stroke-dasharray=".5 .6" />
+        <line x1="60.769230769" y1="253.538461538" x2="60.769230769" y2="55.302970301" stroke="#c4d1cf" stroke-width=".18" />
+        <line x1="68.461538462" y1="253.538461538" x2="68.461538462" y2="55.302970301" stroke="#e0e8e5" stroke-width=".12" stroke-dasharray=".5 .6" />
+        <line x1="76.153846154" y1="253.538461538" x2="76.153846154" y2="55.302970301" stroke="#c4d1cf" stroke-width=".18" />
+        <line x1="83.846153846" y1="253.538461538" x2="83.846153846" y2="55.302970301" stroke="#e0e8e5" stroke-width=".12" stroke-dasharray=".5 .6" />
+        <line x1="91.538461538" y1="253.538461538" x2="91.538461538" y2="55.302970301" stroke="#c4d1cf" stroke-width=".18" />
+        <line x1="99.230769231" y1="253.538461538" x2="99.230769231" y2="55.302970301" stroke="#e0e8e5" stroke-width=".12" stroke-dasharray=".5 .6" />
+        <line x1="106.923076923" y1="253.538461538" x2="106.923076923" y2="55.302970301" stroke="#c4d1cf" stroke-width=".18" />
+        <line x1="114.615384615" y1="253.538461538" x2="114.615384615" y2="55.302970301" stroke="#e0e8e5" stroke-width=".12" stroke-dasharray=".5 .6" />
+        <line x1="122.307692308" y1="253.538461538" x2="122.307692308" y2="55.302970301" stroke="#c4d1cf" stroke-width=".18" />
+        <line x1="130" y1="253.538461538" x2="130" y2="55.302970301" stroke="#e0e8e5" stroke-width=".12" stroke-dasharray=".5 .6" />
+        <line x1="137.692307692" y1="253.538461538" x2="137.692307692" y2="55.302970301" stroke="#c4d1cf" stroke-width=".18" />
+        <line x1="145.384615385" y1="253.538461538" x2="145.384615385" y2="55.302970301" stroke="#e0e8e5" stroke-width=".12" stroke-dasharray=".5 .6" />
+        <line x1="153.076923077" y1="253.538461538" x2="153.076923077" y2="55.302970301" stroke="#c4d1cf" stroke-width=".18" />
+        <line x1="160.769230769" y1="253.538461538" x2="160.769230769" y2="55.302970301" stroke="#e0e8e5" stroke-width=".12" stroke-dasharray=".5 .6" />
+        <line x1="168.461538462" y1="253.538461538" x2="168.461538462" y2="55.302970301" stroke="#c4d1cf" stroke-width=".18" />
+        <line x1="176.153846154" y1="253.538461538" x2="176.153846154" y2="55.302970301" stroke="#e0e8e5" stroke-width=".12" stroke-dasharray=".5 .6" />
+        <line x1="183.846153846" y1="253.538461538" x2="183.846153846" y2="55.302970301" stroke="#c4d1cf" stroke-width=".18" />
+        <line x1="191.538461538" y1="253.538461538" x2="191.538461538" y2="55.302970301" stroke="#e0e8e5" stroke-width=".12" stroke-dasharray=".5 .6" />
+        <line x1="199.230769231" y1="253.538461538" x2="199.230769231" y2="55.302970301" stroke="#c4d1cf" stroke-width=".18" />
+        <line x1="206.923076923" y1="253.538461538" x2="206.923076923" y2="55.302970301" stroke="#e0e8e5" stroke-width=".12" stroke-dasharray=".5 .6" />
+        <line x1="214.615384615" y1="253.538461538" x2="214.615384615" y2="55.302970301" stroke="#c4d1cf" stroke-width=".18" />
+        <line x1="28.461538462" y1="252" x2="203.846153846" y2="252" stroke="#c4d1cf" stroke-width=".18" />
+        <line x1="28.461538462" y1="244.307692308" x2="203.846153846" y2="244.307692308" stroke="#e0e8e5" stroke-width=".12" stroke-dasharray=".5 .6" />
+        <line x1="28.461538462" y1="236.615384615" x2="203.846153846" y2="236.615384615" stroke="#c4d1cf" stroke-width=".18" />
+        <line x1="28.461538462" y1="228.923076923" x2="203.846153846" y2="228.923076923" stroke="#e0e8e5" stroke-width=".12" stroke-dasharray=".5 .6" />
+        <line x1="28.461538462" y1="221.230769231" x2="203.846153846" y2="221.230769231" stroke="#c4d1cf" stroke-width=".18" />
+        <line x1="28.461538462" y1="213.538461538" x2="203.846153846" y2="213.538461538" stroke="#e0e8e5" stroke-width=".12" stroke-dasharray=".5 .6" />
+        <line x1="28.461538462" y1="205.846153846" x2="203.846153846" y2="205.846153846" stroke="#c4d1cf" stroke-width=".18" />
+        <line x1="28.461538462" y1="198.153846154" x2="203.846153846" y2="198.153846154" stroke="#e0e8e5" stroke-width=".12" stroke-dasharray=".5 .6" />
+        <line x1="28.461538462" y1="190.461538462" x2="203.846153846" y2="190.461538462" stroke="#c4d1cf" stroke-width=".18" />
+        <line x1="28.461538462" y1="182.769230769" x2="203.846153846" y2="182.769230769" stroke="#e0e8e5" stroke-width=".12" stroke-dasharray=".5 .6" />
+        <line x1="28.461538462" y1="175.076923077" x2="203.846153846" y2="175.076923077" stroke="#c4d1cf" stroke-width=".18" />
+        <line x1="28.461538462" y1="167.384615385" x2="203.846153846" y2="167.384615385" stroke="#e0e8e5" stroke-width=".12" stroke-dasharray=".5 .6" />
+        <line x1="28.461538462" y1="159.692307692" x2="203.846153846" y2="159.692307692" stroke="#c4d1cf" stroke-width=".18" />
+        <line x1="28.461538462" y1="152" x2="203.846153846" y2="152" stroke="#e0e8e5" stroke-width=".12" stroke-dasharray=".5 .6" />
+        <line x1="28.461538462" y1="144.307692308" x2="203.846153846" y2="144.307692308" stroke="#c4d1cf" stroke-width=".18" />
+        <line x1="28.461538462" y1="136.615384615" x2="203.846153846" y2="136.615384615" stroke="#e0e8e5" stroke-width=".12" stroke-dasharray=".5 .6" />
+        <line x1="28.461538462" y1="128.923076923" x2="203.846153846" y2="128.923076923" stroke="#c4d1cf" stroke-width=".18" />
+        <line x1="28.461538462" y1="121.230769231" x2="203.846153846" y2="121.230769231" stroke="#e0e8e5" stroke-width=".12" stroke-dasharray=".5 .6" />
+        <line x1="28.461538462" y1="113.538461538" x2="203.846153846" y2="113.538461538" stroke="#c4d1cf" stroke-width=".18" />
+        <line x1="28.461538462" y1="105.846153846" x2="203.846153846" y2="105.846153846" stroke="#e0e8e5" stroke-width=".12" stroke-dasharray=".5 .6" />
+        <line x1="28.461538462" y1="98.153846154" x2="203.846153846" y2="98.153846154" stroke="#c4d1cf" stroke-width=".18" />
+        <line x1="28.461538462" y1="90.461538462" x2="203.846153846" y2="90.461538462" stroke="#e0e8e5" stroke-width=".12" stroke-dasharray=".5 .6" />
+        <line x1="28.461538462" y1="82.769230769" x2="203.846153846" y2="82.769230769" stroke="#c4d1cf" stroke-width=".18" />
+        <line x1="28.461538462" y1="75.076923077" x2="203.846153846" y2="75.076923077" stroke="#e0e8e5" stroke-width=".12" stroke-dasharray=".5 .6" />
+        <line x1="28.461538462" y1="67.384615385" x2="203.846153846" y2="67.384615385" stroke="#c4d1cf" stroke-width=".18" />
+        <line x1="28.461538462" y1="59.692307692" x2="203.846153846" y2="59.692307692" stroke="#e0e8e5" stroke-width=".12" stroke-dasharray=".5 .6" />
+        <line x1="28.461538462" y1="52" x2="203.846153846" y2="52" stroke="#c4d1cf" stroke-width=".18" />
+      </g>
+      <g data-source-id="escalera-E2-representada">
+        <polygon points="135.209510430,77.610662609 167.517202737,77.610662609 167.517202737,59.149124147 135.209510430,59.149124147" fill="#fbe2ac" stroke="#985514" stroke-width=".3" fill-opacity="1" />
+        <line x1="135.20951043" y1="113.538461538" x2="135.20951043" y2="77.610662609" stroke="#985514" stroke-width=".27" />
+        <line x1="167.517202737" y1="113.538461538" x2="167.517202737" y2="77.610662609" stroke="#985514" stroke-width=".27" stroke-dasharray="1 .6" />
+        <line x1="150.594125814" y1="112" x2="150.594125814" y2="77.610662609" stroke="#985514" stroke-width=".28" />
+        <line x1="152.132587353" y1="112" x2="152.132587353" y2="77.610662609" stroke="#985514" stroke-width=".28" />
+        <line x1="135.20951043" y1="111.538461538" x2="150.594125814" y2="111.538461538" stroke="#985514" stroke-width=".28" />
+        <line x1="152.132587353" y1="111.538461538" x2="167.517202737" y2="111.538461538" stroke="#985514" stroke-width=".28" stroke-dasharray="1 .6" />
+        <line x1="135.20951043" y1="106.153846154" x2="150.594125814" y2="106.153846154" stroke="#985514" stroke-width=".28" />
+        <line x1="152.132587353" y1="106.153846154" x2="167.517202737" y2="106.153846154" stroke="#985514" stroke-width=".28" stroke-dasharray="1 .6" />
+        <line x1="135.20951043" y1="100.769230769" x2="150.594125814" y2="100.769230769" stroke="#985514" stroke-width=".28" />
+        <line x1="152.132587353" y1="100.769230769" x2="167.517202737" y2="100.769230769" stroke="#985514" stroke-width=".28" stroke-dasharray="1 .6" />
+        <line x1="135.20951043" y1="95.384615385" x2="150.594125814" y2="95.384615385" stroke="#985514" stroke-width=".28" />
+        <line x1="152.132587353" y1="95.384615385" x2="167.517202737" y2="95.384615385" stroke="#985514" stroke-width=".28" stroke-dasharray="1 .6" />
+        <line x1="135.20951043" y1="90" x2="150.594125814" y2="90" stroke="#985514" stroke-width=".28" />
+        <line x1="152.132587353" y1="90" x2="167.517202737" y2="90" stroke="#985514" stroke-width=".28" stroke-dasharray="1 .6" />
+        <line x1="135.20951043" y1="84.615384615" x2="150.594125814" y2="84.615384615" stroke="#985514" stroke-width=".28" />
+        <line x1="152.132587353" y1="84.615384615" x2="167.517202737" y2="84.615384615" stroke="#985514" stroke-width=".28" stroke-dasharray="1 .6" />
+        <line x1="135.20951043" y1="79.230769231" x2="150.594125814" y2="79.230769231" stroke="#985514" stroke-width=".28" />
+        <line x1="152.132587353" y1="79.230769231" x2="167.517202737" y2="79.230769231" stroke="#985514" stroke-width=".28" stroke-dasharray="1 .6" />
+        <line x1="152.132587353" y1="93.230769231" x2="167.517202737" y2="90.769230769" stroke="#985514" stroke-width=".46" />
+        <line x1="152.132587353" y1="91.692307692" x2="167.517202737" y2="89.230769231" stroke="#985514" stroke-width=".46" />
+        <line x1="159.824895045" y1="108.153846154" x2="159.824895045" y2="68.923076923" stroke="#985514" stroke-width=".35" />
+        <line x1="159.824895045" y1="68.923076923" x2="142.901818122" y2="68.923076923" stroke="#985514" stroke-width=".35" />
+        <line x1="142.901818122" y1="68.923076923" x2="142.901818122" y2="108.153846154" stroke="#985514" stroke-width=".35" />
+        <line x1="144.132587353" y1="105.846153846" x2="142.901818122" y2="108.153846154" stroke="#985514" stroke-width=".35" />
+        <line x1="141.671048891" y1="105.846153846" x2="142.901818122" y2="108.153846154" stroke="#985514" stroke-width=".35" />
+      </g>
+      <g data-source-id="escalera-E1-esquema">
+        <line x1="87.900884145" y1="220.461538462" x2="99.900884145" y2="220.461538462" stroke="#985514" stroke-width=".26" />
+        <line x1="87.900884145" y1="215.076923077" x2="99.900884145" y2="215.076923077" stroke="#985514" stroke-width=".26" />
+        <line x1="87.900884145" y1="209.692307692" x2="99.900884145" y2="209.692307692" stroke="#985514" stroke-width=".26" />
+        <line x1="87.900884145" y1="204.307692308" x2="99.900884145" y2="204.307692308" stroke="#985514" stroke-width=".26" />
+        <line x1="87.900884145" y1="193.538461538" x2="99.900884145" y2="193.538461538" stroke="#985514" stroke-width=".26" />
+        <line x1="87.900884145" y1="188.153846154" x2="99.900884145" y2="188.153846154" stroke="#985514" stroke-width=".26" />
+        <line x1="87.900884145" y1="182.769230769" x2="99.900884145" y2="182.769230769" stroke="#985514" stroke-width=".26" />
+        <line x1="87.900884145" y1="200.923076923" x2="99.900884145" y2="198.461538462" stroke="#985514" stroke-width=".46" />
+        <line x1="87.900884145" y1="199.384615385" x2="99.900884145" y2="196.923076923" stroke="#985514" stroke-width=".46" />
+        <line x1="93.900884145" y1="183.538461538" x2="93.900884145" y2="220.923076923" stroke="#985514" stroke-width=".35" />
+        <line x1="95.131653376" y1="218.615384615" x2="93.900884145" y2="220.923076923" stroke="#985514" stroke-width=".35" />
+        <line x1="92.670114915" y1="218.615384615" x2="93.900884145" y2="220.923076923" stroke="#985514" stroke-width=".35" />
+      </g>
+      <g data-source-id="rotulos-y-accesos">
+        <polygon points="119.824895045,114.307692308 132.132587353,114.307692308 132.132587353,112.769230769 119.824895045,112.769230769" fill="white" stroke="none" stroke-width=".3" />
+        <line x1="132.132587353" y1="113.538461538" x2="132.132587353" y2="101.230769231" stroke="#2378a5" stroke-width=".25" />
+        <line x1="153.0769230769231" y1="162.533739532" x2="153.0769230769231" y2="140.226047224" stroke="#2378a5" stroke-width=".9" />
+        <line x1="154.9230769230769" y1="113.538461538" x2="171.23076923076923" y2="113.538461538" stroke="#2378a5" stroke-width=".9" />
+        <circle cx="45.047771008947194" cy="113.53846153846155" r="1.2" fill="white" stroke="#147a69" stroke-width=".35" />
+        <circle cx="180.57163251002135" cy="113.53846153846155" r="1.2" fill="white" stroke="#147a69" stroke-width=".35" />
+        <polygon points="78.207537113,114.307692308 90.515229421,114.307692308 90.515229421,112.769230769 78.207537113,112.769230769" fill="white" stroke="none" stroke-width=".3" data-source-id="puerta-L4-vano-junto-L5" />
+        <line x1="90.515229421" y1="113.538461538" x2="90.515229421" y2="101.230769231" stroke="#2378a5" stroke-width=".25" data-source-id="puerta-L4-hoja-junto-L5" />
+        <polygon points="134.747971968,114.153846154 152.769230769,114.153846154 152.769230769,112.923076923 134.747971968,112.923076923" fill="#f6ecd6" stroke="none" stroke-width=".3" data-source-id="paso-abierto-E2-a-terraza" />
+        <polygon points="152.153846154,132.000000000 154.000000000,132.000000000 154.000000000,119.692307692 152.153846154,119.692307692" fill="white" stroke="none" stroke-width=".3" data-source-id="puerta-L6-vano-desde-terraza" />
+        <line x1="153.076923077" y1="132" x2="165.384615385" y2="132" stroke="#2378a5" stroke-width=".25" data-source-id="puerta-L6-hoja-desde-terraza" />
+        <polygon points="99.900884145,233.538461538 101.747037991,233.538461538 101.747037991,219.692307692 99.900884145,219.692307692" fill="white" stroke="none" stroke-width=".3" />
+        <line x1="100.823961068" y1="233.538461538" x2="114.670114915" y2="233.538461538" stroke="#2378a5" stroke-width=".25" />
+        <path d="M 100.82396106835395 219.69230769230768 A 13.846153846153847 13.846153846153847 0 0 1 114.6701149145078 233.53846153846155" fill="none" stroke="#2378a5" stroke-width=".15" stroke-dasharray=".6 .4" />
+        <polygon points="123.987783527,168.153846154 153.076923077,168.153846154 153.076923077,166.615384615 123.987783527,166.615384615" fill="#eee5ec" stroke="none" stroke-width=".3" />
+        <line x1="123.987783527" y1="167.384615385" x2="127.692307692" y2="167.384615385" stroke="#23343b" stroke-width=".5" />
+        <line x1="146.153846154" y1="167.384615385" x2="153.076923077" y2="167.384615385" stroke="#23343b" stroke-width=".5" />
+        <polygon points="127.692307692,168.076923077 146.153846154,168.076923077 146.153846154,166.692307692 127.692307692,166.692307692" fill="white" stroke="none" stroke-width=".3" />
+      </g>
+      <g data-source-id="equipamiento-adaptado-CJ78">
+        <polygon points="52.747971968,64.533739532 69.671048891,64.533739532 69.671048891,58.379893378 52.747971968,58.379893378" fill="#dce5e7" stroke="#a4672f" stroke-width=".22" />
+        <line x1="53.20951043" y1="62.995277993" x2="69.20951043" y2="62.995277993" stroke="#5b6b73" stroke-width=".13" stroke-dasharray=".6 .4" />
+        <text x="61.20951043" y="61.841431839" fill="#a4672f" font-family="Arial, sans-serif" font-size="1.0" font-weight="400" text-anchor="middle">PR/FR</text>
+        <polygon points="69.671048891,64.533739532 75.824895045,64.533739532 75.824895045,58.379893378 69.671048891,58.379893378" fill="#edf5fc" stroke="#7957a0" stroke-width=".22" />
+        <polygon points="70.440279660,63.764508762 74.671048891,63.764508762 74.671048891,59.149124147 70.440279660,59.149124147" fill="white" stroke="#2378a5" stroke-width=".13" />
+        <polygon points="75.824895045,65.302970301 84.286433507,65.302970301 84.286433507,58.379893378 75.824895045,58.379893378" fill="#e0f1fb" stroke="#2378a5" stroke-width=".22" />
+        <polygon points="76.594125814,64.533739532 83.132587353,64.533739532 83.132587353,59.149124147 76.594125814,59.149124147" fill="white" stroke="#2378a5" stroke-width=".13" />
+        <text x="80.055664276" y="62.226047224" fill="#2378a5" font-family="Arial, sans-serif" font-size="1.0" font-weight="400" text-anchor="middle">LP</text>
+        <polygon points="92.822921728,64.533739532 109.745998651,64.533739532 109.745998651,58.379893378 92.822921728,58.379893378" fill="#dce5e7" stroke="#a4672f" stroke-width=".22" />
+        <line x1="93.28446019" y1="62.995277993" x2="109.28446019" y2="62.995277993" stroke="#5b6b73" stroke-width=".13" stroke-dasharray=".6 .4" />
+        <text x="101.28446019" y="61.841431839" fill="#a4672f" font-family="Arial, sans-serif" font-size="1.0" font-weight="400" text-anchor="middle">PR/FR</text>
+        <polygon points="109.745998651,64.533739532 115.899844805,64.533739532 115.899844805,58.379893378 109.745998651,58.379893378" fill="#edf5fc" stroke="#7957a0" stroke-width=".22" />
+        <polygon points="110.515229421,63.764508762 114.745998651,63.764508762 114.745998651,59.149124147 110.515229421,59.149124147" fill="white" stroke="#2378a5" stroke-width=".13" />
+        <polygon points="115.899844805,65.302970301 124.361383267,65.302970301 124.361383267,58.379893378 115.899844805,58.379893378" fill="#e0f1fb" stroke="#2378a5" stroke-width=".22" />
+        <polygon points="116.669075575,64.533739532 123.207537113,64.533739532 123.207537113,59.149124147 116.669075575,59.149124147" fill="white" stroke="#2378a5" stroke-width=".13" />
+        <text x="120.130614036" y="62.226047224" fill="#2378a5" font-family="Arial, sans-serif" font-size="1.0" font-weight="400" text-anchor="middle">LP</text>
+        <polygon points="49.076923077,112.307692308 73.692307692,112.307692308 73.692307692,102.307692308 49.076923077,102.307692308" fill="#faedbb" stroke="#a4672f" stroke-width=".22" />
+        <text x="61.384615385" y="107.692307692" fill="#a4672f" font-family="Arial, sans-serif" font-size="1.0" font-weight="400" text-anchor="middle">V4</text>
+        <polygon points="93.745998651,112.307692308 116.822921728,112.307692308 116.822921728,103.846153846 93.745998651,103.846153846" fill="#faedbb" stroke="#a4672f" stroke-width=".22" />
+        <text x="105.28446019" y="108.461538462" fill="#a4672f" font-family="Arial, sans-serif" font-size="1.0" font-weight="400" text-anchor="middle">V5</text>
+        <polygon points="122.901818122,80.687585686 132.901818122,80.687585686 132.901818122,68.379893378 122.901818122,68.379893378" fill="#f8d4bd" stroke="#a4672f" stroke-width=".22" />
+        <text x="127.901818122" y="74.918354916" fill="#a4672f" font-family="Arial, sans-serif" font-size="1.0" font-weight="400" text-anchor="middle">Horno</text>
+        <polygon points="153.076923077,162.533739532 159.230769231,162.533739532 159.230769231,140.226047224 153.076923077,140.226047224" fill="#faedbb" stroke="#a4672f" stroke-width=".22" />
+        <text x="156.153846154" y="151.764508762" fill="#a4672f" font-family="Arial, sans-serif" font-size="1.0" font-weight="400" text-anchor="middle">V1</text>
+        <polygon points="176.153846154,165.076923077 186.923076923,165.076923077 186.923076923,155.846153846 176.153846154,155.846153846" fill="#d2e4f4" stroke="#2378a5" stroke-width=".22" />
+        <text x="181.538461538" y="160.846153846" fill="#2378a5" font-family="Arial, sans-serif" font-size="1.0" font-weight="400" text-anchor="middle">MO</text>
+        <polygon points="51.538461538,142.769230769 62.307692308,142.769230769 62.307692308,133.538461538 51.538461538,133.538461538" fill="#f1d8a7" stroke="#a4672f" stroke-width=".22" />
+        <text x="56.923076923" y="138.538461538" fill="#a4672f" font-family="Arial, sans-serif" font-size="1.0" font-weight="700" text-anchor="middle">T1</text>
+        <polygon points="43.846153846,141.615384615 50.769230769,141.615384615 50.769230769,134.692307692 43.846153846,134.692307692" fill="#fffaf0" stroke="#a4672f" stroke-width=".22" />
+        <line x1="44.307692308" y1="135.307692308" x2="50.307692308" y2="135.307692308" stroke="#a4672f" stroke-width=".28" />
+        <polygon points="63.076923077,141.615384615 70.000000000,141.615384615 70.000000000,134.692307692 63.076923077,134.692307692" fill="#fffaf0" stroke="#a4672f" stroke-width=".22" />
+        <line x1="63.538461538" y1="135.307692308" x2="69.538461538" y2="135.307692308" stroke="#a4672f" stroke-width=".28" />
+        <polygon points="78.461538462,142.769230769 89.230769231,142.769230769 89.230769231,133.538461538 78.461538462,133.538461538" fill="#f1d8a7" stroke="#a4672f" stroke-width=".22" />
+        <text x="83.846153846" y="138.538461538" fill="#a4672f" font-family="Arial, sans-serif" font-size="1.0" font-weight="700" text-anchor="middle">T2</text>
+        <polygon points="70.769230769,141.615384615 77.692307692,141.615384615 77.692307692,134.692307692 70.769230769,134.692307692" fill="#fffaf0" stroke="#a4672f" stroke-width=".22" />
+        <line x1="71.230769231" y1="135.307692308" x2="77.230769231" y2="135.307692308" stroke="#a4672f" stroke-width=".28" />
+        <polygon points="90.000000000,141.615384615 96.923076923,141.615384615 96.923076923,134.692307692 90.000000000,134.692307692" fill="#fffaf0" stroke="#a4672f" stroke-width=".22" />
+        <line x1="90.461538462" y1="135.307692308" x2="96.461538462" y2="135.307692308" stroke="#a4672f" stroke-width=".28" />
+        <polygon points="105.384615385,142.769230769 116.153846154,142.769230769 116.153846154,133.538461538 105.384615385,133.538461538" fill="#f1d8a7" stroke="#a4672f" stroke-width=".22" />
+        <text x="110.769230769" y="138.538461538" fill="#a4672f" font-family="Arial, sans-serif" font-size="1.0" font-weight="700" text-anchor="middle">T3</text>
+        <polygon points="97.692307692,141.615384615 104.615384615,141.615384615 104.615384615,134.692307692 97.692307692,134.692307692" fill="#fffaf0" stroke="#a4672f" stroke-width=".22" />
+        <line x1="98.153846154" y1="135.307692308" x2="104.153846154" y2="135.307692308" stroke="#a4672f" stroke-width=".28" />
+        <polygon points="116.923076923,141.615384615 123.846153846,141.615384615 123.846153846,134.692307692 116.923076923,134.692307692" fill="#fffaf0" stroke="#a4672f" stroke-width=".22" />
+        <line x1="117.384615385" y1="135.307692308" x2="123.384615385" y2="135.307692308" stroke="#a4672f" stroke-width=".28" />
+        <polygon points="101.846153846,195.076923077 111.846153846,195.076923077 111.846153846,178.923076923 124.153846154,178.923076923 124.153846154,168.923076923 101.846153846,168.923076923" fill="#d7e7e4" stroke="#a4672f" stroke-width=".24" />
+        <line x1="102.769230769" y1="186.615384615" x2="111.076923077" y2="186.615384615" stroke="#147a69" stroke-width=".16" />
+        <line x1="102.769230769" y1="178.153846154" x2="111.076923077" y2="178.153846154" stroke="#147a69" stroke-width=".16" />
+        <line x1="117.692307692" y1="178.153846154" x2="117.692307692" y2="169.846153846" stroke="#147a69" stroke-width=".16" />
+        <line x1="103.384615385" y1="194.307692308" x2="103.384615385" y2="170.461538462" stroke="#147a69" stroke-width=".22" />
+        <line x1="103.384615385" y1="170.461538462" x2="123.384615385" y2="170.461538462" stroke="#147a69" stroke-width=".22" />
+        <text x="106.846153846" y="182" fill="#147a69" font-family="Arial, sans-serif" font-size="1.1" font-weight="700" text-anchor="middle">Sofá L</text>
+        <polygon points="114.923076923,187.384615385 124.923076923,187.384615385 124.923076923,180.461538462 114.923076923,180.461538462" fill="#f1d8a7" stroke="#a4672f" stroke-width=".22" />
+        <text x="119.923076923" y="184.307692308" fill="#a4672f" font-family="Arial, sans-serif" font-size="1.0" font-weight="400" text-anchor="middle">Mesa baja</text>
+        <polygon points="135.000000000,202.769230769 145.000000000,202.769230769 145.000000000,195.076923077 135.000000000,195.076923077" fill="#f1d8a7" stroke="#a4672f" stroke-width=".22" />
+        <text x="140" y="199.307692308" fill="#a4672f" font-family="Arial, sans-serif" font-size="1.0" font-weight="700" text-anchor="middle">B1</text>
+        <polygon points="127.307692308,202.384615385 134.230769231,202.384615385 134.230769231,195.461538462 127.307692308,195.461538462" fill="#fffaf0" stroke="#a4672f" stroke-width=".22" />
+        <line x1="127.769230769" y1="196.076923077" x2="133.769230769" y2="196.076923077" stroke="#a4672f" stroke-width=".28" />
+        <polygon points="145.769230769,202.384615385 152.692307692,202.384615385 152.692307692,195.461538462 145.769230769,195.461538462" fill="#fffaf0" stroke="#a4672f" stroke-width=".22" />
+        <line x1="146.230769231" y1="196.076923077" x2="152.230769231" y2="196.076923077" stroke="#a4672f" stroke-width=".28" />
+        <polygon points="135.000000000,218.153846154 145.000000000,218.153846154 145.000000000,210.461538462 135.000000000,210.461538462" fill="#f1d8a7" stroke="#a4672f" stroke-width=".22" />
+        <text x="140" y="214.692307692" fill="#a4672f" font-family="Arial, sans-serif" font-size="1.0" font-weight="700" text-anchor="middle">B2</text>
+        <polygon points="127.307692308,217.769230769 134.230769231,217.769230769 134.230769231,210.846153846 127.307692308,210.846153846" fill="#fffaf0" stroke="#a4672f" stroke-width=".22" />
+        <line x1="127.769230769" y1="211.461538462" x2="133.769230769" y2="211.461538462" stroke="#a4672f" stroke-width=".28" />
+        <polygon points="145.769230769,217.769230769 152.692307692,217.769230769 152.692307692,210.846153846 145.769230769,210.846153846" fill="#fffaf0" stroke="#a4672f" stroke-width=".22" />
+        <line x1="146.230769231" y1="211.461538462" x2="152.230769231" y2="211.461538462" stroke="#a4672f" stroke-width=".28" />
+        <polygon points="160.000000000,220.512809342 182.307692308,213.595168971 182.307692308,204.736125276 168.461538462,209.029833093 168.461538462,182.000000000 160.000000000,182.000000000" fill="#d6b38b" stroke="#a4672f" stroke-width=".24" />
+        <text x="164.230769231" y="192.769230769" fill="#a4672f" font-family="Arial, sans-serif" font-size="1.1" font-weight="700" text-anchor="middle">Barra</text>
+        <polygon points="160.000000000,182.000000000 168.461538462,182.000000000 168.461538462,169.692307692 160.000000000,169.692307692" fill="#f6e6d6" stroke="#a4672f" stroke-width=".22" stroke-dasharray=".7 .4" />
+        <circle cx="154.76923076923077" cy="191.23076923076923" r="3.076923076923077" fill="#ece0e4" stroke="#a4672f" stroke-width=".22" />
+        <circle cx="154.76923076923077" cy="206.15384615384616" r="3.076923076923077" fill="#ece0e4" stroke="#a4672f" stroke-width=".22" />
+        <g transform="matrix(-0.21176721959395164 -0.9773201341962864 0.9773201341962864 -0.21176721959395164 -40.360108155133446 286.8152616525453)">
+          <polygon points="30.000000000,252.000000000 39.230769231,252.000000000 39.230769231,242.769230769 30.000000000,242.769230769" fill="#e0f1fb" stroke="#2378a5" stroke-width=".22" />
+          <polygon points="30.769230769,251.230769231 38.076923077,251.230769231 38.076923077,243.538461538 30.769230769,243.538461538" fill="white" stroke="#2378a5" stroke-width=".13" />
+          <text x="34.615384615" y="247.769230769" fill="#2378a5" font-family="Arial, sans-serif" font-size="1.0" font-weight="400" text-anchor="middle">LV</text>
+        </g>
+        <g transform="matrix(-0.21176721959395164 -0.9773201341962864 0.9773201341962864 -0.21176721959395164 -42.47778035107294 277.04206031058243)">
+          <polygon points="30.000000000,252.000000000 40.769230769,252.000000000 40.769230769,242.769230769 30.000000000,242.769230769" fill="#dce5e7" stroke="#a4672f" stroke-width=".22" />
+          <line x1="30.461538462" y1="250.461538462" x2="40.307692308" y2="250.461538462" stroke="#5b6b73" stroke-width=".13" stroke-dasharray=".6 .4" />
+          <text x="35.384615385" y="247.769230769" fill="#a4672f" font-family="Arial, sans-serif" font-size="1.0" font-weight="400" text-anchor="middle">PR/FR</text>
+        </g>
+        <g transform="matrix(-0.21176721959395164 -0.9773201341962864 0.9773201341962864 -0.21176721959395164 -44.92124826946471 265.7652895313945)">
+          <polygon points="30.000000000,252.000000000 37.692307692,252.000000000 37.692307692,242.769230769 30.000000000,242.769230769" fill="#dce5e7" stroke="#a4672f" stroke-width=".22" />
+          <text x="33.846153846" y="247.769230769" fill="#a4672f" font-family="Arial, sans-serif" font-size="1.0" font-weight="400" text-anchor="middle">Hielo</text>
+        </g>
+        <g transform="matrix(-0.21176721959395164 -0.9773201341962864 0.9773201341962864 -0.21176721959395164 -46.713124742952004 257.49565762665674)">
+          <polygon points="30.000000000,252.000000000 36.153846154,252.000000000 36.153846154,242.769230769 30.000000000,242.769230769" fill="#edf5fc" stroke="#7957a0" stroke-width=".22" />
+          <polygon points="30.769230769,251.230769231 35.000000000,251.230769231 35.000000000,243.538461538 30.769230769,243.538461538" fill="white" stroke="#2378a5" stroke-width=".13" />
+        </g>
+        <g transform="matrix(-0.21176721959395164 -0.9773201341962864 0.9773201341962864 -0.21176721959395164 -40.05939426768842 286.75010250805485)">
+          <polygon points="30.000000000,252.000000000 66.153846154,252.000000000 66.153846154,248.615384615 30.000000000,248.615384615" fill="none" stroke="#7957a0" stroke-width=".20" stroke-dasharray="1 .5" />
+        </g>
+        <line x1="96.669075575" y1="113.538461538" x2="105.899844805" y2="113.538461538" stroke="#2378a5" stroke-width=".65" />
+        <line x1="41.703821896" y1="144.307692308" x2="123.987783527" y2="144.307692308" stroke="#2378a5" stroke-width=".22" />
+        <line x1="41.703821896" y1="143.615384615" x2="123.987783527" y2="143.615384615" stroke="#2378a5" stroke-width=".18" />
+        <line x1="41.703821896" y1="144.307692308" x2="41.703821896" y2="143.615384615" stroke="#2378a5" stroke-width=".15" />
+        <line x1="45.622105783" y1="144.307692308" x2="45.622105783" y2="143.615384615" stroke="#2378a5" stroke-width=".15" />
+        <line x1="49.54038967" y1="144.307692308" x2="49.54038967" y2="143.615384615" stroke="#2378a5" stroke-width=".15" />
+        <line x1="53.458673557" y1="144.307692308" x2="53.458673557" y2="143.615384615" stroke="#2378a5" stroke-width=".15" />
+        <line x1="57.376957445" y1="144.307692308" x2="57.376957445" y2="143.615384615" stroke="#2378a5" stroke-width=".15" />
+        <line x1="61.295241332" y1="144.307692308" x2="61.295241332" y2="143.615384615" stroke="#2378a5" stroke-width=".15" />
+        <line x1="65.213525219" y1="144.307692308" x2="65.213525219" y2="143.615384615" stroke="#2378a5" stroke-width=".15" />
+        <line x1="69.131809106" y1="144.307692308" x2="69.131809106" y2="143.615384615" stroke="#2378a5" stroke-width=".15" />
+        <line x1="73.050092993" y1="144.307692308" x2="73.050092993" y2="143.615384615" stroke="#2378a5" stroke-width=".15" />
+        <line x1="76.968376881" y1="144.307692308" x2="76.968376881" y2="143.615384615" stroke="#2378a5" stroke-width=".15" />
+        <line x1="80.886660768" y1="144.307692308" x2="80.886660768" y2="143.615384615" stroke="#2378a5" stroke-width=".15" />
+        <line x1="84.804944655" y1="144.307692308" x2="84.804944655" y2="143.615384615" stroke="#2378a5" stroke-width=".15" />
+        <line x1="88.723228542" y1="144.307692308" x2="88.723228542" y2="143.615384615" stroke="#2378a5" stroke-width=".15" />
+        <line x1="92.641512429" y1="144.307692308" x2="92.641512429" y2="143.615384615" stroke="#2378a5" stroke-width=".15" />
+        <line x1="96.559796316" y1="144.307692308" x2="96.559796316" y2="143.615384615" stroke="#2378a5" stroke-width=".15" />
+        <line x1="100.478080204" y1="144.307692308" x2="100.478080204" y2="143.615384615" stroke="#2378a5" stroke-width=".15" />
+        <line x1="104.396364091" y1="144.307692308" x2="104.396364091" y2="143.615384615" stroke="#2378a5" stroke-width=".15" />
+        <line x1="108.314647978" y1="144.307692308" x2="108.314647978" y2="143.615384615" stroke="#2378a5" stroke-width=".15" />
+        <line x1="112.232931865" y1="144.307692308" x2="112.232931865" y2="143.615384615" stroke="#2378a5" stroke-width=".15" />
+        <line x1="116.151215752" y1="144.307692308" x2="116.151215752" y2="143.615384615" stroke="#2378a5" stroke-width=".15" />
+        <line x1="120.06949964" y1="144.307692308" x2="120.06949964" y2="143.615384615" stroke="#2378a5" stroke-width=".15" />
+        <line x1="123.987783527" y1="144.307692308" x2="123.987783527" y2="143.615384615" stroke="#2378a5" stroke-width=".15" />
+        <line x1="123.987783527" y1="167.384615385" x2="123.987783527" y2="144.307692308" stroke="#2378a5" stroke-width=".22" />
+        <line x1="123.295475834" y1="167.384615385" x2="123.295475834" y2="144.307692308" stroke="#2378a5" stroke-width=".18" />
+        <line x1="123.987783527" y1="167.384615385" x2="123.295475834" y2="167.384615385" stroke="#2378a5" stroke-width=".15" />
+        <line x1="123.987783527" y1="163.538461538" x2="123.295475834" y2="163.538461538" stroke="#2378a5" stroke-width=".15" />
+        <line x1="123.987783527" y1="159.692307692" x2="123.295475834" y2="159.692307692" stroke="#2378a5" stroke-width=".15" />
+        <line x1="123.987783527" y1="155.846153846" x2="123.295475834" y2="155.846153846" stroke="#2378a5" stroke-width=".15" />
+        <line x1="123.987783527" y1="152" x2="123.295475834" y2="152" stroke="#2378a5" stroke-width=".15" />
+        <line x1="123.987783527" y1="148.153846154" x2="123.295475834" y2="148.153846154" stroke="#2378a5" stroke-width=".15" />
+        <line x1="123.987783527" y1="144.307692308" x2="123.295475834" y2="144.307692308" stroke="#2378a5" stroke-width=".15" />
+        <line x1="41.703821896" y1="144.307692308" x2="45.047771009" y2="113.538461538" stroke="#2378a5" stroke-width=".22" />
+        <line x1="41.015566757" y1="144.232893877" x2="44.35951587" y2="113.463663108" stroke="#2378a5" stroke-width=".18" />
+        <line x1="41.703821896" y1="144.307692308" x2="41.015566757" y2="144.232893877" stroke="#2378a5" stroke-width=".15" />
+        <line x1="42.121815535" y1="140.461538462" x2="41.433560396" y2="140.386740031" stroke="#2378a5" stroke-width=".15" />
+        <line x1="42.539809174" y1="136.615384615" x2="41.851554036" y2="136.540586185" stroke="#2378a5" stroke-width=".15" />
+        <line x1="42.957802813" y1="132.769230769" x2="42.269547675" y2="132.694432339" stroke="#2378a5" stroke-width=".15" />
+        <line x1="43.375796452" y1="128.923076923" x2="42.687541314" y2="128.848278493" stroke="#2378a5" stroke-width=".15" />
+        <line x1="43.793790092" y1="125.076923077" x2="43.105534953" y2="125.002124647" stroke="#2378a5" stroke-width=".15" />
+        <line x1="44.211783731" y1="121.230769231" x2="43.523528592" y2="121.155970801" stroke="#2378a5" stroke-width=".15" />
+        <line x1="44.62977737" y1="117.384615385" x2="43.941522231" y2="117.309816954" stroke="#2378a5" stroke-width=".15" />
+        <line x1="45.047771009" y1="113.538461538" x2="44.35951587" y2="113.463663108" stroke="#2378a5" stroke-width=".15" />
+        <line x1="100.823961068" y1="167.384615385" x2="123.987783527" y2="167.384615385" stroke="#2378a5" stroke-width=".22" />
+        <line x1="100.823961068" y1="166.692307692" x2="123.987783527" y2="166.692307692" stroke="#2378a5" stroke-width=".18" />
+        <line x1="100.823961068" y1="167.384615385" x2="100.823961068" y2="166.692307692" stroke="#2378a5" stroke-width=".15" />
+        <line x1="104.684598145" y1="167.384615385" x2="104.684598145" y2="166.692307692" stroke="#2378a5" stroke-width=".15" />
+        <line x1="108.545235221" y1="167.384615385" x2="108.545235221" y2="166.692307692" stroke="#2378a5" stroke-width=".15" />
+        <line x1="112.405872298" y1="167.384615385" x2="112.405872298" y2="166.692307692" stroke="#2378a5" stroke-width=".15" />
+        <line x1="116.266509374" y1="167.384615385" x2="116.266509374" y2="166.692307692" stroke="#2378a5" stroke-width=".15" />
+        <line x1="120.12714645" y1="167.384615385" x2="120.12714645" y2="166.692307692" stroke="#2378a5" stroke-width=".15" />
+        <line x1="123.987783527" y1="167.384615385" x2="123.987783527" y2="166.692307692" stroke="#2378a5" stroke-width=".15" />
+        <line x1="160" y1="182" x2="168.461538462" y2="182" stroke="#a4672f" stroke-width=".40" />
+        <line x1="160" y1="182" x2="160" y2="169.692307692" stroke="#7957a0" stroke-width=".22" stroke-dasharray=".7 .4" />
+        <line x1="160" y1="169.692307692" x2="172.307692308" y2="169.692307692" stroke="#7957a0" stroke-width=".23" />
+        <path d="M 160.0 182.0 A 12.307692307692308 12.307692307692308 0 0 0 172.30769230769232 169.69230769230768" fill="none" stroke="#7957a0" stroke-width=".14" stroke-dasharray=".5 .4" />
+        <text x="164.230769231" y="176" fill="#a4672f" font-family="Arial, sans-serif" font-size="1.0" font-weight="700" text-anchor="middle">Tapa ↑</text>
+        <text x="175.384615385" y="177.384615385" fill="#7957a0" font-family="Arial, sans-serif" font-size="1.0" font-weight="700" text-anchor="middle">Media puerta · 0,80 m</text>
+        <text x="136.923076923" y="172.923076923" fill="#147a69" font-family="Arial, sans-serif" font-size="1.1" font-weight="700" text-anchor="middle">Paso abierto · 1,20 m</text>
+      </g>
+      <g data-source-id="anchos-y-largos-en-planta">
+        <line x1="45.047771009" y1="113.538461538" x2="45.047771009" y2="112.238461538" stroke="#2378a5" stroke-width=".13" />
+        <line x1="91.28446019" y1="113.538461538" x2="91.28446019" y2="112.238461538" stroke="#2378a5" stroke-width=".13" />
+        <line x1="45.047771009" y1="110.938461538" x2="91.28446019" y2="110.938461538" stroke="#2378a5" stroke-width=".18" />
+        <line x1="44.397771009" y1="110.288461538" x2="45.697771009" y2="111.588461538" stroke="#2378a5" stroke-width=".18" />
+        <line x1="90.63446019" y1="110.288461538" x2="91.93446019" y2="111.588461538" stroke="#2378a5" stroke-width=".18" />
+        <g transform="translate(68.166116,110.938462) rotate(0.0000)">
+          <rect x="-3.4185" y="-1.5695" width="6.837" height="2.408" fill="white" stroke="none" />
+          <text x="0" y="0.215" fill="#2378a5" font-family="Arial, sans-serif" font-size="2.15" font-weight="700" text-anchor="middle">3,01 m</text>
+        </g>
+        <line x1="91.28446019" y1="113.538461538" x2="89.98446019" y2="113.538461538" stroke="#2378a5" stroke-width=".13" />
+        <line x1="91.28446019" y1="56.841431839" x2="89.98446019" y2="56.841431839" stroke="#2378a5" stroke-width=".13" />
+        <line x1="88.68446019" y1="113.538461538" x2="88.68446019" y2="56.841431839" stroke="#2378a5" stroke-width=".18" />
+        <line x1="88.03446019" y1="114.188461538" x2="89.33446019" y2="112.888461538" stroke="#2378a5" stroke-width=".18" />
+        <line x1="88.03446019" y1="57.491431839" x2="89.33446019" y2="56.191431839" stroke="#2378a5" stroke-width=".18" />
+        <g transform="translate(88.684460,85.189947) rotate(-90.0000)">
+          <rect x="-3.4185" y="-1.5695" width="6.837" height="2.408" fill="white" stroke="none" />
+          <text x="0" y="0.215" fill="#2378a5" font-family="Arial, sans-serif" font-size="2.15" font-weight="700" text-anchor="middle">3,69 m</text>
+        </g>
+        <line x1="91.28446019" y1="56.841431839" x2="91.28446019" y2="58.141431839" stroke="#2378a5" stroke-width=".13" />
+        <line x1="51.20951043" y1="56.841431839" x2="51.20951043" y2="58.141431839" stroke="#2378a5" stroke-width=".13" />
+        <line x1="91.28446019" y1="59.441431839" x2="51.20951043" y2="59.441431839" stroke="#2378a5" stroke-width=".18" />
+        <line x1="91.93446019" y1="60.091431839" x2="90.63446019" y2="58.791431839" stroke="#2378a5" stroke-width=".18" />
+        <line x1="51.85951043" y1="60.091431839" x2="50.55951043" y2="58.791431839" stroke="#2378a5" stroke-width=".18" />
+        <g transform="translate(71.246985,59.441432) rotate(0.0000)">
+          <rect x="-3.4185" y="-1.5695" width="6.837" height="2.408" fill="white" stroke="none" />
+          <text x="0" y="0.215" fill="#2378a5" font-family="Arial, sans-serif" font-size="2.15" font-weight="700" text-anchor="middle">2,60 m</text>
+        </g>
+        <line x1="51.20951043" y1="56.841431839" x2="52.501900634" y2="56.981886669" stroke="#2378a5" stroke-width=".13" />
+        <line x1="45.047771009" y1="113.538461538" x2="46.340161213" y2="113.678916369" stroke="#2378a5" stroke-width=".13" />
+        <line x1="53.794290839" y1="57.122341499" x2="47.632551418" y2="113.819371199" stroke="#2378a5" stroke-width=".18" />
+        <line x1="54.510713356" y1="56.546373812" x2="53.077868321" y2="57.698309187" stroke="#2378a5" stroke-width=".18" />
+        <line x1="48.348973935" y1="113.243403511" x2="46.916128901" y2="114.395338886" stroke="#2378a5" stroke-width=".18" />
+        <g transform="translate(50.713421,85.470856) rotate(-83.7975)">
+          <rect x="-3.4185" y="-1.5695" width="6.837" height="2.408" fill="white" stroke="none" />
+          <text x="0" y="0.215" fill="#2378a5" font-family="Arial, sans-serif" font-size="2.15" font-weight="700" text-anchor="middle">3,71 m</text>
+        </g>
+        <line x1="134.44027966" y1="56.841431839" x2="134.44027966" y2="58.141431839" stroke="#2378a5" stroke-width=".13" />
+        <line x1="91.28446019" y1="56.841431839" x2="91.28446019" y2="58.141431839" stroke="#2378a5" stroke-width=".13" />
+        <line x1="134.44027966" y1="59.441431839" x2="91.28446019" y2="59.441431839" stroke="#2378a5" stroke-width=".18" />
+        <line x1="135.09027966" y1="60.091431839" x2="133.79027966" y2="58.791431839" stroke="#2378a5" stroke-width=".18" />
+        <line x1="91.93446019" y1="60.091431839" x2="90.63446019" y2="58.791431839" stroke="#2378a5" stroke-width=".18" />
+        <g transform="translate(112.862370,59.441432) rotate(0.0000)">
+          <rect x="-3.4185" y="-1.5695" width="6.837" height="2.408" fill="white" stroke="none" />
+          <text x="0" y="0.215" fill="#2378a5" font-family="Arial, sans-serif" font-size="2.15" font-weight="700" text-anchor="middle">2,81 m</text>
+        </g>
+        <line x1="91.28446019" y1="56.841431839" x2="92.58446019" y2="56.841431839" stroke="#2378a5" stroke-width=".13" />
+        <line x1="91.28446019" y1="113.538461538" x2="92.58446019" y2="113.538461538" stroke="#2378a5" stroke-width=".13" />
+        <line x1="93.88446019" y1="56.841431839" x2="93.88446019" y2="113.538461538" stroke="#2378a5" stroke-width=".18" />
+        <line x1="94.53446019" y1="56.191431839" x2="93.23446019" y2="57.491431839" stroke="#2378a5" stroke-width=".18" />
+        <line x1="94.53446019" y1="112.888461538" x2="93.23446019" y2="114.188461538" stroke="#2378a5" stroke-width=".18" />
+        <g transform="translate(93.884460,85.189947) rotate(90.0000)">
+          <rect x="-3.4185" y="-1.5695" width="6.837" height="2.408" fill="white" stroke="none" />
+          <text x="0" y="0.215" fill="#2378a5" font-family="Arial, sans-serif" font-size="2.15" font-weight="700" text-anchor="middle">3,69 m</text>
+        </g>
+        <line x1="153.076923077" y1="167.384615385" x2="153.076923077" y2="166.084615385" stroke="#2378a5" stroke-width=".13" />
+        <line x1="192.239099379" y1="167.384615385" x2="192.239099379" y2="166.084615385" stroke="#2378a5" stroke-width=".13" />
+        <line x1="153.076923077" y1="164.784615385" x2="192.239099379" y2="164.784615385" stroke="#2378a5" stroke-width=".18" />
+        <line x1="152.426923077" y1="164.134615385" x2="153.726923077" y2="165.434615385" stroke="#2378a5" stroke-width=".18" />
+        <line x1="191.589099379" y1="164.134615385" x2="192.889099379" y2="165.434615385" stroke="#2378a5" stroke-width=".18" />
+        <g transform="translate(172.658011,164.784615) rotate(0.0000)">
+          <rect x="-3.4185" y="-1.5695" width="6.837" height="2.408" fill="white" stroke="none" />
+          <text x="0" y="0.215" fill="#2378a5" font-family="Arial, sans-serif" font-size="2.15" font-weight="700" text-anchor="middle">2,55 m</text>
+        </g>
+        <line x1="192.239099379" y1="167.384615385" x2="190.968583204" y2="167.65991277" stroke="#2378a5" stroke-width=".13" />
+        <line x1="180.57163251" y1="113.538461538" x2="179.301116336" y2="113.813758924" stroke="#2378a5" stroke-width=".13" />
+        <line x1="189.69806703" y1="167.935210156" x2="178.030600161" y2="114.089056309" stroke="#2378a5" stroke-width=".18" />
+        <line x1="189.200457635" y1="168.708116936" x2="190.195676424" y2="167.162303376" stroke="#2378a5" stroke-width=".18" />
+        <line x1="177.532990767" y1="114.861963089" x2="178.528209556" y2="113.316149529" stroke="#2378a5" stroke-width=".18" />
+        <g transform="translate(183.864334,141.012133) rotate(77.7741)">
+          <rect x="-3.4185" y="-1.5695" width="6.837" height="2.408" fill="white" stroke="none" />
+          <text x="0" y="0.215" fill="#2378a5" font-family="Arial, sans-serif" font-size="2.15" font-weight="700" text-anchor="middle">3,58 m</text>
+        </g>
+        <line x1="180.57163251" y1="113.538461538" x2="180.57163251" y2="114.838461538" stroke="#2378a5" stroke-width=".13" />
+        <line x1="153.076923077" y1="113.538461538" x2="153.076923077" y2="114.838461538" stroke="#2378a5" stroke-width=".13" />
+        <line x1="180.57163251" y1="116.138461538" x2="153.076923077" y2="116.138461538" stroke="#2378a5" stroke-width=".18" />
+        <line x1="181.22163251" y1="116.788461538" x2="179.92163251" y2="115.488461538" stroke="#2378a5" stroke-width=".18" />
+        <line x1="153.726923077" y1="116.788461538" x2="152.426923077" y2="115.488461538" stroke="#2378a5" stroke-width=".18" />
+        <g transform="translate(166.824278,116.138462) rotate(0.0000)">
+          <rect x="-3.4185" y="-1.5695" width="6.837" height="2.408" fill="white" stroke="none" />
+          <text x="0" y="0.215" fill="#2378a5" font-family="Arial, sans-serif" font-size="2.15" font-weight="700" text-anchor="middle">1,79 m</text>
+        </g>
+        <line x1="153.076923077" y1="113.538461538" x2="154.376923077" y2="113.538461538" stroke="#2378a5" stroke-width=".13" />
+        <line x1="153.076923077" y1="167.384615385" x2="154.376923077" y2="167.384615385" stroke="#2378a5" stroke-width=".13" />
+        <line x1="155.676923077" y1="113.538461538" x2="155.676923077" y2="167.384615385" stroke="#2378a5" stroke-width=".18" />
+        <line x1="156.326923077" y1="112.888461538" x2="155.026923077" y2="114.188461538" stroke="#2378a5" stroke-width=".18" />
+        <line x1="156.326923077" y1="166.734615385" x2="155.026923077" y2="168.034615385" stroke="#2378a5" stroke-width=".18" />
+        <g transform="translate(155.676923,140.461538) rotate(90.0000)">
+          <rect x="-3.4185" y="-1.5695" width="6.837" height="2.408" fill="white" stroke="none" />
+          <text x="0" y="0.215" fill="#2378a5" font-family="Arial, sans-serif" font-size="2.15" font-weight="700" text-anchor="middle">3,50 m</text>
+        </g>
+        <line x1="100.823961068" y1="238.863365299" x2="100.438918118" y2="237.621696291" stroke="#2378a5" stroke-width=".13" />
+        <line x1="200.996324041" y1="207.799803337" x2="200.611281091" y2="206.558134328" stroke="#2378a5" stroke-width=".13" />
+        <line x1="100.053875168" y1="236.380027282" x2="200.22623814" y2="205.31646532" stroke="#2378a5" stroke-width=".18" />
+        <line x1="99.240519188" y1="235.951714253" x2="100.867231147" y2="236.808340311" stroke="#2378a5" stroke-width=".18" />
+        <line x1="199.412882161" y1="204.888152291" x2="201.03959412" y2="205.744778349" stroke="#2378a5" stroke-width=".18" />
+        <g transform="translate(150.140057,220.848246) rotate(-17.2287)">
+          <rect x="-3.4185" y="-1.5695" width="6.837" height="2.408" fill="white" stroke="none" />
+          <text x="0" y="0.215" fill="#2378a5" font-family="Arial, sans-serif" font-size="2.15" font-weight="700" text-anchor="middle">6,82 m</text>
+        </g>
+        <line x1="200.996324041" y1="207.799803337" x2="199.725807866" y2="208.075100722" stroke="#2378a5" stroke-width=".13" />
+        <line x1="192.239099379" y1="167.384615385" x2="190.968583204" y2="167.65991277" stroke="#2378a5" stroke-width=".13" />
+        <line x1="198.455291692" y1="208.350398108" x2="189.69806703" y2="167.935210156" stroke="#2378a5" stroke-width=".18" />
+        <line x1="197.957682297" y1="209.123304888" x2="198.952901086" y2="207.577491328" stroke="#2378a5" stroke-width=".18" />
+        <line x1="189.200457635" y1="168.708116936" x2="190.195676424" y2="167.162303376" stroke="#2378a5" stroke-width=".18" />
+        <g transform="translate(194.076679,188.142804) rotate(77.7741)">
+          <rect x="-3.4185" y="-1.5695" width="6.837" height="2.408" fill="white" stroke="none" />
+          <text x="0" y="0.215" fill="#2378a5" font-family="Arial, sans-serif" font-size="2.15" font-weight="700" text-anchor="middle">2,69 m</text>
+        </g>
+        <line x1="192.239099379" y1="167.384615385" x2="192.239099379" y2="168.684615385" stroke="#2378a5" stroke-width=".13" />
+        <line x1="100.823961068" y1="167.384615385" x2="100.823961068" y2="168.684615385" stroke="#2378a5" stroke-width=".13" />
+        <line x1="192.239099379" y1="169.984615385" x2="100.823961068" y2="169.984615385" stroke="#2378a5" stroke-width=".18" />
+        <line x1="192.889099379" y1="170.634615385" x2="191.589099379" y2="169.334615385" stroke="#2378a5" stroke-width=".18" />
+        <line x1="101.473961068" y1="170.634615385" x2="100.173961068" y2="169.334615385" stroke="#2378a5" stroke-width=".18" />
+        <g transform="translate(146.531530,169.984615) rotate(0.0000)">
+          <rect x="-3.4185" y="-1.5695" width="6.837" height="2.408" fill="white" stroke="none" />
+          <text x="0" y="0.215" fill="#2378a5" font-family="Arial, sans-serif" font-size="2.15" font-weight="700" text-anchor="middle">5,94 m</text>
+        </g>
+        <line x1="100.823961068" y1="167.384615385" x2="102.123961068" y2="167.384615385" stroke="#2378a5" stroke-width=".13" />
+        <line x1="100.823961068" y1="238.863365299" x2="102.123961068" y2="238.863365299" stroke="#2378a5" stroke-width=".13" />
+        <line x1="103.423961068" y1="167.384615385" x2="103.423961068" y2="238.863365299" stroke="#2378a5" stroke-width=".18" />
+        <line x1="104.073961068" y1="166.734615385" x2="102.773961068" y2="168.034615385" stroke="#2378a5" stroke-width=".18" />
+        <line x1="104.073961068" y1="238.213365299" x2="102.773961068" y2="239.513365299" stroke="#2378a5" stroke-width=".18" />
+        <g transform="translate(103.423961,203.123990) rotate(90.0000)">
+          <rect x="-3.4185" y="-1.5695" width="6.837" height="2.408" fill="white" stroke="none" />
+          <text x="0" y="0.215" fill="#2378a5" font-family="Arial, sans-serif" font-size="2.15" font-weight="700" text-anchor="middle">4,65 m</text>
+        </g>
+        <line x1="41.703821896" y1="144.307692308" x2="41.703821896" y2="143.007692308" stroke="#2378a5" stroke-width=".13" />
+        <line x1="153.076923077" y1="144.307692308" x2="153.076923077" y2="143.007692308" stroke="#2378a5" stroke-width=".13" />
+        <line x1="41.703821896" y1="141.707692308" x2="153.076923077" y2="141.707692308" stroke="#2378a5" stroke-width=".18" />
+        <line x1="41.053821896" y1="141.057692308" x2="42.353821896" y2="142.357692308" stroke="#2378a5" stroke-width=".18" />
+        <line x1="152.426923077" y1="141.057692308" x2="153.726923077" y2="142.357692308" stroke="#2378a5" stroke-width=".18" />
+        <g transform="translate(97.390372,141.707692) rotate(0.0000)">
+          <rect x="-3.4185" y="-1.5695" width="6.837" height="2.408" fill="white" stroke="none" />
+          <text x="0" y="0.215" fill="#2378a5" font-family="Arial, sans-serif" font-size="2.15" font-weight="700" text-anchor="middle">7,24 m</text>
+        </g>
+        <line x1="153.076923077" y1="144.307692308" x2="151.776923077" y2="144.307692308" stroke="#2378a5" stroke-width=".13" />
+        <line x1="153.076923077" y1="113.538461538" x2="151.776923077" y2="113.538461538" stroke="#2378a5" stroke-width=".13" />
+        <line x1="150.476923077" y1="144.307692308" x2="150.476923077" y2="113.538461538" stroke="#2378a5" stroke-width=".18" />
+        <line x1="149.826923077" y1="144.957692308" x2="151.126923077" y2="143.657692308" stroke="#2378a5" stroke-width=".18" />
+        <line x1="149.826923077" y1="114.188461538" x2="151.126923077" y2="112.888461538" stroke="#2378a5" stroke-width=".18" />
+        <g transform="translate(150.476923,128.923077) rotate(-90.0000)">
+          <rect x="-3.4185" y="-1.5695" width="6.837" height="2.408" fill="white" stroke="none" />
+          <text x="0" y="0.215" fill="#2378a5" font-family="Arial, sans-serif" font-size="2.15" font-weight="700" text-anchor="middle">2,00 m</text>
+        </g>
+        <line x1="153.076923077" y1="113.538461538" x2="153.076923077" y2="114.838461538" stroke="#2378a5" stroke-width=".13" />
+        <line x1="45.047771009" y1="113.538461538" x2="45.047771009" y2="114.838461538" stroke="#2378a5" stroke-width=".13" />
+        <line x1="153.076923077" y1="116.138461538" x2="45.047771009" y2="116.138461538" stroke="#2378a5" stroke-width=".18" />
+        <line x1="153.726923077" y1="116.788461538" x2="152.426923077" y2="115.488461538" stroke="#2378a5" stroke-width=".18" />
+        <line x1="45.697771009" y1="116.788461538" x2="44.397771009" y2="115.488461538" stroke="#2378a5" stroke-width=".18" />
+        <g transform="translate(99.062347,116.138462) rotate(0.0000)">
+          <rect x="-3.4185" y="-1.5695" width="6.837" height="2.408" fill="white" stroke="none" />
+          <text x="0" y="0.215" fill="#2378a5" font-family="Arial, sans-serif" font-size="2.15" font-weight="700" text-anchor="middle">7,02 m</text>
+        </g>
+        <line x1="45.047771009" y1="113.538461538" x2="46.340161213" y2="113.678916369" stroke="#2378a5" stroke-width=".13" />
+        <line x1="41.703821896" y1="144.307692308" x2="42.9962121" y2="144.448147138" stroke="#2378a5" stroke-width=".13" />
+        <line x1="47.632551418" y1="113.819371199" x2="44.288602305" y2="144.588601968" stroke="#2378a5" stroke-width=".18" />
+        <line x1="48.348973935" y1="113.243403511" x2="46.916128901" y2="114.395338886" stroke="#2378a5" stroke-width=".18" />
+        <line x1="45.005024822" y1="144.012634281" x2="43.572179788" y2="145.164569655" stroke="#2378a5" stroke-width=".18" />
+        <g transform="translate(45.960577,129.203987) rotate(-83.7975)">
+          <rect x="-3.4185" y="-1.5695" width="6.837" height="2.408" fill="white" stroke="none" />
+          <text x="0" y="0.215" fill="#2378a5" font-family="Arial, sans-serif" font-size="2.15" font-weight="700" text-anchor="middle">2,01 m</text>
+        </g>
+        <line x1="153.076923077" y1="144.307692308" x2="153.076923077" y2="145.207692308" stroke="#2378a5" stroke-width=".13" />
+        <line x1="123.987783527" y1="144.307692308" x2="123.987783527" y2="145.207692308" stroke="#2378a5" stroke-width=".13" />
+        <line x1="153.076923077" y1="146.507692308" x2="123.987783527" y2="146.507692308" stroke="#2378a5" stroke-width=".18" />
+        <line x1="153.726923077" y1="147.157692308" x2="152.426923077" y2="145.857692308" stroke="#2378a5" stroke-width=".18" />
+        <line x1="124.637783527" y1="147.157692308" x2="123.337783527" y2="145.857692308" stroke="#2378a5" stroke-width=".18" />
+        <g transform="translate(138.532353,146.507692) rotate(0.0000)">
+          <rect x="-2.862" y="-1.314" width="5.724" height="2.016" fill="white" stroke="none" />
+          <text x="0" y="0.18" fill="#2378a5" font-family="Arial, sans-serif" font-size="1.8" font-weight="700" text-anchor="middle">1,89 m</text>
+        </g>
+        <line x1="123.987783527" y1="144.307692308" x2="124.887783527" y2="144.307692308" stroke="#2378a5" stroke-width=".13" />
+        <line x1="123.987783527" y1="167.384615385" x2="124.887783527" y2="167.384615385" stroke="#2378a5" stroke-width=".13" />
+        <line x1="126.187783527" y1="144.307692308" x2="126.187783527" y2="167.384615385" stroke="#2378a5" stroke-width=".18" />
+        <line x1="126.837783527" y1="143.657692308" x2="125.537783527" y2="144.957692308" stroke="#2378a5" stroke-width=".18" />
+        <line x1="126.837783527" y1="166.734615385" x2="125.537783527" y2="168.034615385" stroke="#2378a5" stroke-width=".18" />
+        <g transform="translate(126.187784,155.846154) rotate(90.0000)">
+          <rect x="-2.862" y="-1.314" width="5.724" height="2.016" fill="white" stroke="none" />
+          <text x="0" y="0.18" fill="#2378a5" font-family="Arial, sans-serif" font-size="1.8" font-weight="700" text-anchor="middle">1,50 m</text>
+        </g>
+        <line x1="86.977807222" y1="243.157073116" x2="86.82971378" y2="242.679508113" stroke="#2378a5" stroke-width=".13" />
+        <line x1="100.823961068" y1="238.863365299" x2="100.675867626" y2="238.385800296" stroke="#2378a5" stroke-width=".13" />
+        <line x1="86.444670829" y1="241.437839104" x2="100.290824676" y2="237.144131287" stroke="#2378a5" stroke-width=".18" />
+        <line x1="85.63131485" y1="241.009526075" x2="87.258026809" y2="241.866152133" stroke="#2378a5" stroke-width=".18" />
+        <line x1="99.477468696" y1="236.715818258" x2="101.104180655" y2="237.572444316" stroke="#2378a5" stroke-width=".18" />
+        <g transform="translate(93.367748,239.290985) rotate(-17.2287)">
+          <rect x="-2.544" y="-1.168" width="5.088" height="1.792" fill="white" stroke="none" />
+          <text x="0" y="0.16" fill="#2378a5" font-family="Arial, sans-serif" font-size="1.6" font-weight="700" text-anchor="middle">0,94 m</text>
+        </g>
+        <line x1="100.823961068" y1="238.863365299" x2="100.323961068" y2="238.863365299" stroke="#2378a5" stroke-width=".13" />
+        <line x1="100.823961068" y1="167.764508762" x2="100.323961068" y2="167.764508762" stroke="#2378a5" stroke-width=".13" />
+        <line x1="99.023961068" y1="238.863365299" x2="99.023961068" y2="167.764508762" stroke="#2378a5" stroke-width=".18" />
+        <line x1="98.373961068" y1="239.513365299" x2="99.673961068" y2="238.213365299" stroke="#2378a5" stroke-width=".18" />
+        <line x1="98.373961068" y1="168.414508762" x2="99.673961068" y2="167.114508762" stroke="#2378a5" stroke-width=".18" />
+        <g transform="translate(99.023961,203.313937) rotate(-90.0000)">
+          <rect x="-2.544" y="-1.168" width="5.088" height="1.792" fill="white" stroke="none" />
+          <text x="0" y="0.16" fill="#2378a5" font-family="Arial, sans-serif" font-size="1.6" font-weight="700" text-anchor="middle">4,62 m</text>
+        </g>
+        <line x1="100.823961068" y1="167.764508762" x2="100.823961068" y2="168.264508762" stroke="#2378a5" stroke-width=".13" />
+        <line x1="86.977807222" y1="167.764508762" x2="86.977807222" y2="168.264508762" stroke="#2378a5" stroke-width=".13" />
+        <line x1="100.823961068" y1="169.564508762" x2="86.977807222" y2="169.564508762" stroke="#2378a5" stroke-width=".18" />
+        <line x1="101.473961068" y1="170.214508762" x2="100.173961068" y2="168.914508762" stroke="#2378a5" stroke-width=".18" />
+        <line x1="87.627807222" y1="170.214508762" x2="86.327807222" y2="168.914508762" stroke="#2378a5" stroke-width=".18" />
+        <g transform="translate(93.900884,169.564509) rotate(0.0000)">
+          <rect x="-2.544" y="-1.168" width="5.088" height="1.792" fill="white" stroke="none" />
+          <text x="0" y="0.16" fill="#2378a5" font-family="Arial, sans-serif" font-size="1.6" font-weight="700" text-anchor="middle">0,90 m</text>
+        </g>
+        <line x1="86.977807222" y1="167.764508762" x2="87.477807222" y2="167.764508762" stroke="#2378a5" stroke-width=".13" />
+        <line x1="86.977807222" y1="243.157073116" x2="87.477807222" y2="243.157073116" stroke="#2378a5" stroke-width=".13" />
+        <line x1="88.777807222" y1="167.764508762" x2="88.777807222" y2="243.157073116" stroke="#2378a5" stroke-width=".18" />
+        <line x1="89.427807222" y1="167.114508762" x2="88.127807222" y2="168.414508762" stroke="#2378a5" stroke-width=".18" />
+        <line x1="89.427807222" y1="242.507073116" x2="88.127807222" y2="243.807073116" stroke="#2378a5" stroke-width=".18" />
+        <g transform="translate(88.777807,205.460791) rotate(90.0000)">
+          <rect x="-2.544" y="-1.168" width="5.088" height="1.792" fill="white" stroke="none" />
+          <text x="0" y="0.16" fill="#2378a5" font-family="Arial, sans-serif" font-size="1.6" font-weight="700" text-anchor="middle">4,90 m</text>
+        </g>
+        <line x1="134.44027966" y1="113.538461538" x2="134.44027966" y2="112.738461538" stroke="#2378a5" stroke-width=".13" />
+        <line x1="180.57163251" y1="113.538461538" x2="180.57163251" y2="112.738461538" stroke="#2378a5" stroke-width=".13" />
+        <line x1="134.44027966" y1="111.438461538" x2="180.57163251" y2="111.438461538" stroke="#2378a5" stroke-width=".18" />
+        <line x1="133.79027966" y1="110.788461538" x2="135.09027966" y2="112.088461538" stroke="#2378a5" stroke-width=".18" />
+        <line x1="179.92163251" y1="110.788461538" x2="181.22163251" y2="112.088461538" stroke="#2378a5" stroke-width=".18" />
+        <g transform="translate(157.505956,111.438462) rotate(0.0000)">
+          <rect x="-2.9415" y="-1.3505" width="5.883" height="2.072" fill="white" stroke="none" />
+          <text x="0" y="0.185" fill="#2378a5" font-family="Arial, sans-serif" font-size="1.85" font-weight="700" text-anchor="middle">3,00 m</text>
+        </g>
+        <line x1="180.57163251" y1="113.538461538" x2="179.789776403" y2="113.707875314" stroke="#2378a5" stroke-width=".13" />
+        <line x1="168.286433507" y1="56.841431839" x2="167.504577399" y2="57.010845615" stroke="#2378a5" stroke-width=".13" />
+        <line x1="178.519260228" y1="113.9831727" x2="166.234061225" y2="57.286143001" stroke="#2378a5" stroke-width=".18" />
+        <line x1="178.021650834" y1="114.75607948" x2="179.016869623" y2="113.21026592" stroke="#2378a5" stroke-width=".18" />
+        <line x1="165.73645183" y1="58.05904978" x2="166.731670619" y2="56.513236221" stroke="#2378a5" stroke-width=".18" />
+        <g transform="translate(172.376661,85.634658) rotate(77.7741)">
+          <rect x="-2.9415" y="-1.3505" width="5.883" height="2.072" fill="white" stroke="none" />
+          <text x="0" y="0.185" fill="#2378a5" font-family="Arial, sans-serif" font-size="1.85" font-weight="700" text-anchor="middle">3,77 m</text>
+        </g>
+        <line x1="168.286433507" y1="56.841431839" x2="168.286433507" y2="57.641431839" stroke="#2378a5" stroke-width=".13" />
+        <line x1="134.44027966" y1="56.841431839" x2="134.44027966" y2="57.641431839" stroke="#2378a5" stroke-width=".13" />
+        <line x1="168.286433507" y1="58.941431839" x2="134.44027966" y2="58.941431839" stroke="#2378a5" stroke-width=".18" />
+        <line x1="168.936433507" y1="59.591431839" x2="167.636433507" y2="58.291431839" stroke="#2378a5" stroke-width=".18" />
+        <line x1="135.09027966" y1="59.591431839" x2="133.79027966" y2="58.291431839" stroke="#2378a5" stroke-width=".18" />
+        <g transform="translate(151.363357,58.941432) rotate(0.0000)">
+          <rect x="-2.9415" y="-1.3505" width="5.883" height="2.072" fill="white" stroke="none" />
+          <text x="0" y="0.185" fill="#2378a5" font-family="Arial, sans-serif" font-size="1.85" font-weight="700" text-anchor="middle">2,20 m</text>
+        </g>
+        <line x1="134.44027966" y1="56.841431839" x2="135.24027966" y2="56.841431839" stroke="#2378a5" stroke-width=".13" />
+        <line x1="134.44027966" y1="113.538461538" x2="135.24027966" y2="113.538461538" stroke="#2378a5" stroke-width=".13" />
+        <line x1="136.54027966" y1="56.841431839" x2="136.54027966" y2="113.538461538" stroke="#2378a5" stroke-width=".18" />
+        <line x1="137.19027966" y1="56.191431839" x2="135.89027966" y2="57.491431839" stroke="#2378a5" stroke-width=".18" />
+        <line x1="137.19027966" y1="112.888461538" x2="135.89027966" y2="114.188461538" stroke="#2378a5" stroke-width=".18" />
+        <g transform="translate(136.540280,85.189947) rotate(90.0000)">
+          <rect x="-2.9415" y="-1.3505" width="5.883" height="2.072" fill="white" stroke="none" />
+          <text x="0" y="0.185" fill="#2378a5" font-family="Arial, sans-serif" font-size="1.85" font-weight="700" text-anchor="middle">3,69 m</text>
+        </g>
+      </g>
+      <g data-source-id="nombre-y-area-en-cada-espacio">
+        <rect x="64.293893528" y="82.157041539" width="10.752" height="7.415" fill="white" stroke="none" fill-opacity=".88" rx=".6" />
+        <text x="69.669893528" y="85.287041539" fill="#147a69" font-family="Arial, sans-serif" font-size="2.6" font-weight="700" text-anchor="middle">Local 4</text>
+        <text x="69.669893528" y="88.482041539" fill="#23343b" font-family="Arial, sans-serif" font-size="2.3" font-weight="700" text-anchor="middle">10,34 m²</text>
+        <rect x="107.486369925" y="81.482446689" width="10.752" height="7.415" fill="white" stroke="none" fill-opacity=".88" rx=".6" />
+        <text x="112.862369925" y="84.612446689" fill="#147a69" font-family="Arial, sans-serif" font-size="2.6" font-weight="700" text-anchor="middle">Local 5</text>
+        <text x="112.862369925" y="87.807446689" fill="#23343b" font-family="Arial, sans-serif" font-size="2.3" font-weight="700" text-anchor="middle">10,34 m²</text>
+        <rect x="164.588331708" y="138.324889467" width="10.646" height="7.415" fill="white" stroke="none" fill-opacity=".88" rx=".6" />
+        <text x="169.911331708" y="141.454889467" fill="#147a69" font-family="Arial, sans-serif" font-size="2.6" font-weight="700" text-anchor="middle">Local 6</text>
+        <text x="169.911331708" y="144.649889467" fill="#23343b" font-family="Arial, sans-serif" font-size="2.3" font-weight="700" text-anchor="middle">7,58 m²</text>
+        <rect x="126.798461538" y="175.688076923" width="9.48" height="6.47" fill="white" stroke="none" fill-opacity=".88" rx=".6" />
+        <text x="131.538461538" y="178.398076923" fill="#147a69" font-family="Arial, sans-serif" font-size="2.2" font-weight="700" text-anchor="middle">Local 3</text>
+        <text x="131.538461538" y="181.158076923" fill="#23343b" font-family="Arial, sans-serif" font-size="2.0" font-weight="700" text-anchor="middle">22,93 m²</text>
+        <rect x="92.846112621" y="125.293736818" width="10.752" height="7.415" fill="white" stroke="none" fill-opacity=".88" rx=".6" />
+        <text x="98.222112621" y="128.423736818" fill="#147a69" font-family="Arial, sans-serif" font-size="2.6" font-weight="700" text-anchor="middle">Terraza</text>
+        <text x="98.222112621" y="131.618736818" fill="#23343b" font-family="Arial, sans-serif" font-size="2.3" font-weight="700" text-anchor="middle">14,26 m²</text>
+        <rect x="133.951353302" y="152.611153846" width="9.162" height="6.47" fill="white" stroke="none" fill-opacity=".88" rx=".6" />
+        <text x="138.532353302" y="155.321153846" fill="#147a69" font-family="Arial, sans-serif" font-size="2.2" font-weight="700" text-anchor="middle">Pasillo</text>
+        <text x="138.532353302" y="158.081153846" fill="#23343b" font-family="Arial, sans-serif" font-size="2.0" font-weight="700" text-anchor="middle">2,84 m²</text>
+        <rect x="90.153244986" y="201.027851474" width="7.36" height="6.74" fill="white" stroke="none" fill-opacity=".88" rx=".6" />
+        <text x="93.833244986" y="203.002851474" fill="#147a69" font-family="Arial, sans-serif" font-size="1.5" font-weight="700" text-anchor="middle">E1</text>
+        <text x="93.833244986" y="205.027851474" fill="#23343b" font-family="Arial, sans-serif" font-size="1.5" font-weight="700" text-anchor="middle">Escalera</text>
+        <text x="93.833244986" y="206.947851474" fill="#23343b" font-family="Arial, sans-serif" font-size="1.4" font-weight="400" text-anchor="middle">4,28 m²</text>
+        <rect x="148.553415253" y="83.811467918" width="12.077" height="5.66" fill="white" stroke="none" fill-opacity=".88" rx=".6" />
+        <text x="154.591915253" y="86.206467918" fill="#147a69" font-family="Arial, sans-serif" font-size="1.9" font-weight="700" text-anchor="middle">Escalera E2</text>
+        <text x="154.591915253" y="88.561467918" fill="#23343b" font-family="Arial, sans-serif" font-size="1.7" font-weight="700" text-anchor="middle">9,58 m²</text>
+      </g>
+      <g data-source-id="paso-libre-referencia">
+        <text x="103.846153846" y="120.461538462" fill="#147a69" font-family="Arial, sans-serif" font-size="1.45" font-weight="700" text-anchor="middle">Paso reservado 1,20 m</text>
+      </g>
+    </g>
+  </g>
+  <g id="anchos-y-largos-en-planta" opacity=".30">
+    <line x1="45.047771009" y1="113.538461538" x2="45.047771009" y2="112.238461538" stroke="#9aa9af" stroke-width=".13" />
+    <line x1="91.28446019" y1="113.538461538" x2="91.28446019" y2="112.238461538" stroke="#9aa9af" stroke-width=".13" />
+    <line x1="45.047771009" y1="110.938461538" x2="91.28446019" y2="110.938461538" stroke="#9aa9af" stroke-width=".18" />
+    <line x1="44.397771009" y1="110.288461538" x2="45.697771009" y2="111.588461538" stroke="#9aa9af" stroke-width=".18" />
+    <line x1="90.63446019" y1="110.288461538" x2="91.93446019" y2="111.588461538" stroke="#9aa9af" stroke-width=".18" />
+    <g transform="translate(68.166116,110.938462) rotate(0.0000)">
+      <rect x="-3.4185" y="-1.5695" width="6.837" height="2.408" fill="white" stroke="none" />
+      <text x="0" y="0.215" fill="#75858b" font-family="Arial, sans-serif" font-size="2.15" font-weight="700" text-anchor="middle">3,01 m</text>
+    </g>
+    <line x1="91.28446019" y1="113.538461538" x2="89.98446019" y2="113.538461538" stroke="#9aa9af" stroke-width=".13" />
+    <line x1="91.28446019" y1="56.841431839" x2="89.98446019" y2="56.841431839" stroke="#9aa9af" stroke-width=".13" />
+    <line x1="88.68446019" y1="113.538461538" x2="88.68446019" y2="56.841431839" stroke="#9aa9af" stroke-width=".18" />
+    <line x1="88.03446019" y1="114.188461538" x2="89.33446019" y2="112.888461538" stroke="#9aa9af" stroke-width=".18" />
+    <line x1="88.03446019" y1="57.491431839" x2="89.33446019" y2="56.191431839" stroke="#9aa9af" stroke-width=".18" />
+    <g transform="translate(88.684460,85.189947) rotate(-90.0000)">
+      <rect x="-3.4185" y="-1.5695" width="6.837" height="2.408" fill="white" stroke="none" />
+      <text x="0" y="0.215" fill="#75858b" font-family="Arial, sans-serif" font-size="2.15" font-weight="700" text-anchor="middle">3,69 m</text>
+    </g>
+    <line x1="91.28446019" y1="56.841431839" x2="91.28446019" y2="58.141431839" stroke="#9aa9af" stroke-width=".13" />
+    <line x1="51.20951043" y1="56.841431839" x2="51.20951043" y2="58.141431839" stroke="#9aa9af" stroke-width=".13" />
+    <line x1="91.28446019" y1="59.441431839" x2="51.20951043" y2="59.441431839" stroke="#9aa9af" stroke-width=".18" />
+    <line x1="91.93446019" y1="60.091431839" x2="90.63446019" y2="58.791431839" stroke="#9aa9af" stroke-width=".18" />
+    <line x1="51.85951043" y1="60.091431839" x2="50.55951043" y2="58.791431839" stroke="#9aa9af" stroke-width=".18" />
+    <g transform="translate(71.246985,59.441432) rotate(0.0000)">
+      <rect x="-3.4185" y="-1.5695" width="6.837" height="2.408" fill="white" stroke="none" />
+      <text x="0" y="0.215" fill="#75858b" font-family="Arial, sans-serif" font-size="2.15" font-weight="700" text-anchor="middle">2,60 m</text>
+    </g>
+    <line x1="51.20951043" y1="56.841431839" x2="52.501900634" y2="56.981886669" stroke="#9aa9af" stroke-width=".13" />
+    <line x1="45.047771009" y1="113.538461538" x2="46.340161213" y2="113.678916369" stroke="#9aa9af" stroke-width=".13" />
+    <line x1="53.794290839" y1="57.122341499" x2="47.632551418" y2="113.819371199" stroke="#9aa9af" stroke-width=".18" />
+    <line x1="54.510713356" y1="56.546373812" x2="53.077868321" y2="57.698309187" stroke="#9aa9af" stroke-width=".18" />
+    <line x1="48.348973935" y1="113.243403511" x2="46.916128901" y2="114.395338886" stroke="#9aa9af" stroke-width=".18" />
+    <g transform="translate(50.713421,85.470856) rotate(-83.7975)">
+      <rect x="-3.4185" y="-1.5695" width="6.837" height="2.408" fill="white" stroke="none" />
+      <text x="0" y="0.215" fill="#75858b" font-family="Arial, sans-serif" font-size="2.15" font-weight="700" text-anchor="middle">3,71 m</text>
+    </g>
+    <line x1="134.44027966" y1="56.841431839" x2="134.44027966" y2="58.141431839" stroke="#9aa9af" stroke-width=".13" />
+    <line x1="91.28446019" y1="56.841431839" x2="91.28446019" y2="58.141431839" stroke="#9aa9af" stroke-width=".13" />
+    <line x1="134.44027966" y1="59.441431839" x2="91.28446019" y2="59.441431839" stroke="#9aa9af" stroke-width=".18" />
+    <line x1="135.09027966" y1="60.091431839" x2="133.79027966" y2="58.791431839" stroke="#9aa9af" stroke-width=".18" />
+    <line x1="91.93446019" y1="60.091431839" x2="90.63446019" y2="58.791431839" stroke="#9aa9af" stroke-width=".18" />
+    <g transform="translate(112.862370,59.441432) rotate(0.0000)">
+      <rect x="-3.4185" y="-1.5695" width="6.837" height="2.408" fill="white" stroke="none" />
+      <text x="0" y="0.215" fill="#75858b" font-family="Arial, sans-serif" font-size="2.15" font-weight="700" text-anchor="middle">2,81 m</text>
+    </g>
+    <line x1="91.28446019" y1="56.841431839" x2="92.58446019" y2="56.841431839" stroke="#9aa9af" stroke-width=".13" />
+    <line x1="91.28446019" y1="113.538461538" x2="92.58446019" y2="113.538461538" stroke="#9aa9af" stroke-width=".13" />
+    <line x1="93.88446019" y1="56.841431839" x2="93.88446019" y2="113.538461538" stroke="#9aa9af" stroke-width=".18" />
+    <line x1="94.53446019" y1="56.191431839" x2="93.23446019" y2="57.491431839" stroke="#9aa9af" stroke-width=".18" />
+    <line x1="94.53446019" y1="112.888461538" x2="93.23446019" y2="114.188461538" stroke="#9aa9af" stroke-width=".18" />
+    <g transform="translate(93.884460,85.189947) rotate(90.0000)">
+      <rect x="-3.4185" y="-1.5695" width="6.837" height="2.408" fill="white" stroke="none" />
+      <text x="0" y="0.215" fill="#75858b" font-family="Arial, sans-serif" font-size="2.15" font-weight="700" text-anchor="middle">3,69 m</text>
+    </g>
+    <line x1="153.076923077" y1="167.384615385" x2="153.076923077" y2="166.084615385" stroke="#9aa9af" stroke-width=".13" />
+    <line x1="192.239099379" y1="167.384615385" x2="192.239099379" y2="166.084615385" stroke="#9aa9af" stroke-width=".13" />
+    <line x1="153.076923077" y1="164.784615385" x2="192.239099379" y2="164.784615385" stroke="#9aa9af" stroke-width=".18" />
+    <line x1="152.426923077" y1="164.134615385" x2="153.726923077" y2="165.434615385" stroke="#9aa9af" stroke-width=".18" />
+    <line x1="191.589099379" y1="164.134615385" x2="192.889099379" y2="165.434615385" stroke="#9aa9af" stroke-width=".18" />
+    <g transform="translate(172.658011,164.784615) rotate(0.0000)">
+      <rect x="-3.4185" y="-1.5695" width="6.837" height="2.408" fill="white" stroke="none" />
+      <text x="0" y="0.215" fill="#75858b" font-family="Arial, sans-serif" font-size="2.15" font-weight="700" text-anchor="middle">2,55 m</text>
+    </g>
+    <line x1="192.239099379" y1="167.384615385" x2="190.968583204" y2="167.65991277" stroke="#9aa9af" stroke-width=".13" />
+    <line x1="180.57163251" y1="113.538461538" x2="179.301116336" y2="113.813758924" stroke="#9aa9af" stroke-width=".13" />
+    <line x1="189.69806703" y1="167.935210156" x2="178.030600161" y2="114.089056309" stroke="#9aa9af" stroke-width=".18" />
+    <line x1="189.200457635" y1="168.708116936" x2="190.195676424" y2="167.162303376" stroke="#9aa9af" stroke-width=".18" />
+    <line x1="177.532990767" y1="114.861963089" x2="178.528209556" y2="113.316149529" stroke="#9aa9af" stroke-width=".18" />
+    <g transform="translate(183.864334,141.012133) rotate(77.7741)">
+      <rect x="-3.4185" y="-1.5695" width="6.837" height="2.408" fill="white" stroke="none" />
+      <text x="0" y="0.215" fill="#75858b" font-family="Arial, sans-serif" font-size="2.15" font-weight="700" text-anchor="middle">3,58 m</text>
+    </g>
+    <line x1="180.57163251" y1="113.538461538" x2="180.57163251" y2="114.838461538" stroke="#9aa9af" stroke-width=".13" />
+    <line x1="153.076923077" y1="113.538461538" x2="153.076923077" y2="114.838461538" stroke="#9aa9af" stroke-width=".13" />
+    <line x1="180.57163251" y1="116.138461538" x2="153.076923077" y2="116.138461538" stroke="#9aa9af" stroke-width=".18" />
+    <line x1="181.22163251" y1="116.788461538" x2="179.92163251" y2="115.488461538" stroke="#9aa9af" stroke-width=".18" />
+    <line x1="153.726923077" y1="116.788461538" x2="152.426923077" y2="115.488461538" stroke="#9aa9af" stroke-width=".18" />
+    <g transform="translate(166.824278,116.138462) rotate(0.0000)">
+      <rect x="-3.4185" y="-1.5695" width="6.837" height="2.408" fill="white" stroke="none" />
+      <text x="0" y="0.215" fill="#75858b" font-family="Arial, sans-serif" font-size="2.15" font-weight="700" text-anchor="middle">1,79 m</text>
+    </g>
+    <line x1="153.076923077" y1="113.538461538" x2="154.376923077" y2="113.538461538" stroke="#9aa9af" stroke-width=".13" />
+    <line x1="153.076923077" y1="167.384615385" x2="154.376923077" y2="167.384615385" stroke="#9aa9af" stroke-width=".13" />
+    <line x1="155.676923077" y1="113.538461538" x2="155.676923077" y2="167.384615385" stroke="#9aa9af" stroke-width=".18" />
+    <line x1="156.326923077" y1="112.888461538" x2="155.026923077" y2="114.188461538" stroke="#9aa9af" stroke-width=".18" />
+    <line x1="156.326923077" y1="166.734615385" x2="155.026923077" y2="168.034615385" stroke="#9aa9af" stroke-width=".18" />
+    <g transform="translate(155.676923,140.461538) rotate(90.0000)">
+      <rect x="-3.4185" y="-1.5695" width="6.837" height="2.408" fill="white" stroke="none" />
+      <text x="0" y="0.215" fill="#75858b" font-family="Arial, sans-serif" font-size="2.15" font-weight="700" text-anchor="middle">3,50 m</text>
+    </g>
+    <line x1="100.823961068" y1="238.863365299" x2="100.438918118" y2="237.621696291" stroke="#9aa9af" stroke-width=".13" />
+    <line x1="200.996324041" y1="207.799803337" x2="200.611281091" y2="206.558134328" stroke="#9aa9af" stroke-width=".13" />
+    <line x1="100.053875168" y1="236.380027282" x2="200.22623814" y2="205.31646532" stroke="#9aa9af" stroke-width=".18" />
+    <line x1="99.240519188" y1="235.951714253" x2="100.867231147" y2="236.808340311" stroke="#9aa9af" stroke-width=".18" />
+    <line x1="199.412882161" y1="204.888152291" x2="201.03959412" y2="205.744778349" stroke="#9aa9af" stroke-width=".18" />
+    <g transform="translate(150.140057,220.848246) rotate(-17.2287)">
+      <rect x="-3.4185" y="-1.5695" width="6.837" height="2.408" fill="white" stroke="none" />
+      <text x="0" y="0.215" fill="#75858b" font-family="Arial, sans-serif" font-size="2.15" font-weight="700" text-anchor="middle">6,82 m</text>
+    </g>
+    <line x1="200.996324041" y1="207.799803337" x2="199.725807866" y2="208.075100722" stroke="#9aa9af" stroke-width=".13" />
+    <line x1="192.239099379" y1="167.384615385" x2="190.968583204" y2="167.65991277" stroke="#9aa9af" stroke-width=".13" />
+    <line x1="198.455291692" y1="208.350398108" x2="189.69806703" y2="167.935210156" stroke="#9aa9af" stroke-width=".18" />
+    <line x1="197.957682297" y1="209.123304888" x2="198.952901086" y2="207.577491328" stroke="#9aa9af" stroke-width=".18" />
+    <line x1="189.200457635" y1="168.708116936" x2="190.195676424" y2="167.162303376" stroke="#9aa9af" stroke-width=".18" />
+    <g transform="translate(194.076679,188.142804) rotate(77.7741)">
+      <rect x="-3.4185" y="-1.5695" width="6.837" height="2.408" fill="white" stroke="none" />
+      <text x="0" y="0.215" fill="#75858b" font-family="Arial, sans-serif" font-size="2.15" font-weight="700" text-anchor="middle">2,69 m</text>
+    </g>
+    <line x1="192.239099379" y1="167.384615385" x2="192.239099379" y2="168.684615385" stroke="#9aa9af" stroke-width=".13" />
+    <line x1="100.823961068" y1="167.384615385" x2="100.823961068" y2="168.684615385" stroke="#9aa9af" stroke-width=".13" />
+    <line x1="192.239099379" y1="169.984615385" x2="100.823961068" y2="169.984615385" stroke="#9aa9af" stroke-width=".18" />
+    <line x1="192.889099379" y1="170.634615385" x2="191.589099379" y2="169.334615385" stroke="#9aa9af" stroke-width=".18" />
+    <line x1="101.473961068" y1="170.634615385" x2="100.173961068" y2="169.334615385" stroke="#9aa9af" stroke-width=".18" />
+    <g transform="translate(146.531530,169.984615) rotate(0.0000)">
+      <rect x="-3.4185" y="-1.5695" width="6.837" height="2.408" fill="white" stroke="none" />
+      <text x="0" y="0.215" fill="#75858b" font-family="Arial, sans-serif" font-size="2.15" font-weight="700" text-anchor="middle">5,94 m</text>
+    </g>
+    <line x1="100.823961068" y1="167.384615385" x2="102.123961068" y2="167.384615385" stroke="#9aa9af" stroke-width=".13" />
+    <line x1="100.823961068" y1="238.863365299" x2="102.123961068" y2="238.863365299" stroke="#9aa9af" stroke-width=".13" />
+    <line x1="103.423961068" y1="167.384615385" x2="103.423961068" y2="238.863365299" stroke="#9aa9af" stroke-width=".18" />
+    <line x1="104.073961068" y1="166.734615385" x2="102.773961068" y2="168.034615385" stroke="#9aa9af" stroke-width=".18" />
+    <line x1="104.073961068" y1="238.213365299" x2="102.773961068" y2="239.513365299" stroke="#9aa9af" stroke-width=".18" />
+    <g transform="translate(103.423961,203.123990) rotate(90.0000)">
+      <rect x="-3.4185" y="-1.5695" width="6.837" height="2.408" fill="white" stroke="none" />
+      <text x="0" y="0.215" fill="#75858b" font-family="Arial, sans-serif" font-size="2.15" font-weight="700" text-anchor="middle">4,65 m</text>
+    </g>
+    <line x1="41.703821896" y1="144.307692308" x2="41.703821896" y2="143.007692308" stroke="#9aa9af" stroke-width=".13" />
+    <line x1="153.076923077" y1="144.307692308" x2="153.076923077" y2="143.007692308" stroke="#9aa9af" stroke-width=".13" />
+    <line x1="41.703821896" y1="141.707692308" x2="153.076923077" y2="141.707692308" stroke="#9aa9af" stroke-width=".18" />
+    <line x1="41.053821896" y1="141.057692308" x2="42.353821896" y2="142.357692308" stroke="#9aa9af" stroke-width=".18" />
+    <line x1="152.426923077" y1="141.057692308" x2="153.726923077" y2="142.357692308" stroke="#9aa9af" stroke-width=".18" />
+    <g transform="translate(97.390372,141.707692) rotate(0.0000)">
+      <rect x="-3.4185" y="-1.5695" width="6.837" height="2.408" fill="white" stroke="none" />
+      <text x="0" y="0.215" fill="#75858b" font-family="Arial, sans-serif" font-size="2.15" font-weight="700" text-anchor="middle">7,24 m</text>
+    </g>
+    <line x1="153.076923077" y1="144.307692308" x2="151.776923077" y2="144.307692308" stroke="#9aa9af" stroke-width=".13" />
+    <line x1="153.076923077" y1="113.538461538" x2="151.776923077" y2="113.538461538" stroke="#9aa9af" stroke-width=".13" />
+    <line x1="150.476923077" y1="144.307692308" x2="150.476923077" y2="113.538461538" stroke="#9aa9af" stroke-width=".18" />
+    <line x1="149.826923077" y1="144.957692308" x2="151.126923077" y2="143.657692308" stroke="#9aa9af" stroke-width=".18" />
+    <line x1="149.826923077" y1="114.188461538" x2="151.126923077" y2="112.888461538" stroke="#9aa9af" stroke-width=".18" />
+    <g transform="translate(150.476923,128.923077) rotate(-90.0000)">
+      <rect x="-3.4185" y="-1.5695" width="6.837" height="2.408" fill="white" stroke="none" />
+      <text x="0" y="0.215" fill="#75858b" font-family="Arial, sans-serif" font-size="2.15" font-weight="700" text-anchor="middle">2,00 m</text>
+    </g>
+    <line x1="153.076923077" y1="113.538461538" x2="153.076923077" y2="114.838461538" stroke="#9aa9af" stroke-width=".13" />
+    <line x1="45.047771009" y1="113.538461538" x2="45.047771009" y2="114.838461538" stroke="#9aa9af" stroke-width=".13" />
+    <line x1="153.076923077" y1="116.138461538" x2="45.047771009" y2="116.138461538" stroke="#9aa9af" stroke-width=".18" />
+    <line x1="153.726923077" y1="116.788461538" x2="152.426923077" y2="115.488461538" stroke="#9aa9af" stroke-width=".18" />
+    <line x1="45.697771009" y1="116.788461538" x2="44.397771009" y2="115.488461538" stroke="#9aa9af" stroke-width=".18" />
+    <g transform="translate(99.062347,116.138462) rotate(0.0000)">
+      <rect x="-3.4185" y="-1.5695" width="6.837" height="2.408" fill="white" stroke="none" />
+      <text x="0" y="0.215" fill="#75858b" font-family="Arial, sans-serif" font-size="2.15" font-weight="700" text-anchor="middle">7,02 m</text>
+    </g>
+    <line x1="45.047771009" y1="113.538461538" x2="46.340161213" y2="113.678916369" stroke="#9aa9af" stroke-width=".13" />
+    <line x1="41.703821896" y1="144.307692308" x2="42.9962121" y2="144.448147138" stroke="#9aa9af" stroke-width=".13" />
+    <line x1="47.632551418" y1="113.819371199" x2="44.288602305" y2="144.588601968" stroke="#9aa9af" stroke-width=".18" />
+    <line x1="48.348973935" y1="113.243403511" x2="46.916128901" y2="114.395338886" stroke="#9aa9af" stroke-width=".18" />
+    <line x1="45.005024822" y1="144.012634281" x2="43.572179788" y2="145.164569655" stroke="#9aa9af" stroke-width=".18" />
+    <g transform="translate(45.960577,129.203987) rotate(-83.7975)">
+      <rect x="-3.4185" y="-1.5695" width="6.837" height="2.408" fill="white" stroke="none" />
+      <text x="0" y="0.215" fill="#75858b" font-family="Arial, sans-serif" font-size="2.15" font-weight="700" text-anchor="middle">2,01 m</text>
+    </g>
+    <line x1="153.076923077" y1="144.307692308" x2="153.076923077" y2="145.207692308" stroke="#9aa9af" stroke-width=".13" />
+    <line x1="123.987783527" y1="144.307692308" x2="123.987783527" y2="145.207692308" stroke="#9aa9af" stroke-width=".13" />
+    <line x1="153.076923077" y1="146.507692308" x2="123.987783527" y2="146.507692308" stroke="#9aa9af" stroke-width=".18" />
+    <line x1="153.726923077" y1="147.157692308" x2="152.426923077" y2="145.857692308" stroke="#9aa9af" stroke-width=".18" />
+    <line x1="124.637783527" y1="147.157692308" x2="123.337783527" y2="145.857692308" stroke="#9aa9af" stroke-width=".18" />
+    <g transform="translate(138.532353,146.507692) rotate(0.0000)">
+      <rect x="-2.862" y="-1.314" width="5.724" height="2.016" fill="white" stroke="none" />
+      <text x="0" y="0.18" fill="#75858b" font-family="Arial, sans-serif" font-size="1.8" font-weight="700" text-anchor="middle">1,89 m</text>
+    </g>
+    <line x1="123.987783527" y1="144.307692308" x2="124.887783527" y2="144.307692308" stroke="#9aa9af" stroke-width=".13" />
+    <line x1="123.987783527" y1="167.384615385" x2="124.887783527" y2="167.384615385" stroke="#9aa9af" stroke-width=".13" />
+    <line x1="126.187783527" y1="144.307692308" x2="126.187783527" y2="167.384615385" stroke="#9aa9af" stroke-width=".18" />
+    <line x1="126.837783527" y1="143.657692308" x2="125.537783527" y2="144.957692308" stroke="#9aa9af" stroke-width=".18" />
+    <line x1="126.837783527" y1="166.734615385" x2="125.537783527" y2="168.034615385" stroke="#9aa9af" stroke-width=".18" />
+    <g transform="translate(126.187784,155.846154) rotate(90.0000)">
+      <rect x="-2.862" y="-1.314" width="5.724" height="2.016" fill="white" stroke="none" />
+      <text x="0" y="0.18" fill="#75858b" font-family="Arial, sans-serif" font-size="1.8" font-weight="700" text-anchor="middle">1,50 m</text>
+    </g>
+    <line x1="86.977807222" y1="243.157073116" x2="86.82971378" y2="242.679508113" stroke="#9aa9af" stroke-width=".13" />
+    <line x1="100.823961068" y1="238.863365299" x2="100.675867626" y2="238.385800296" stroke="#9aa9af" stroke-width=".13" />
+    <line x1="86.444670829" y1="241.437839104" x2="100.290824676" y2="237.144131287" stroke="#9aa9af" stroke-width=".18" />
+    <line x1="85.63131485" y1="241.009526075" x2="87.258026809" y2="241.866152133" stroke="#9aa9af" stroke-width=".18" />
+    <line x1="99.477468696" y1="236.715818258" x2="101.104180655" y2="237.572444316" stroke="#9aa9af" stroke-width=".18" />
+    <g transform="translate(93.367748,239.290985) rotate(-17.2287)">
+      <rect x="-2.544" y="-1.168" width="5.088" height="1.792" fill="white" stroke="none" />
+      <text x="0" y="0.16" fill="#75858b" font-family="Arial, sans-serif" font-size="1.6" font-weight="700" text-anchor="middle">0,94 m</text>
+    </g>
+    <line x1="100.823961068" y1="238.863365299" x2="100.323961068" y2="238.863365299" stroke="#9aa9af" stroke-width=".13" />
+    <line x1="100.823961068" y1="167.764508762" x2="100.323961068" y2="167.764508762" stroke="#9aa9af" stroke-width=".13" />
+    <line x1="99.023961068" y1="238.863365299" x2="99.023961068" y2="167.764508762" stroke="#9aa9af" stroke-width=".18" />
+    <line x1="98.373961068" y1="239.513365299" x2="99.673961068" y2="238.213365299" stroke="#9aa9af" stroke-width=".18" />
+    <line x1="98.373961068" y1="168.414508762" x2="99.673961068" y2="167.114508762" stroke="#9aa9af" stroke-width=".18" />
+    <g transform="translate(99.023961,203.313937) rotate(-90.0000)">
+      <rect x="-2.544" y="-1.168" width="5.088" height="1.792" fill="white" stroke="none" />
+      <text x="0" y="0.16" fill="#75858b" font-family="Arial, sans-serif" font-size="1.6" font-weight="700" text-anchor="middle">4,62 m</text>
+    </g>
+    <line x1="100.823961068" y1="167.764508762" x2="100.823961068" y2="168.264508762" stroke="#9aa9af" stroke-width=".13" />
+    <line x1="86.977807222" y1="167.764508762" x2="86.977807222" y2="168.264508762" stroke="#9aa9af" stroke-width=".13" />
+    <line x1="100.823961068" y1="169.564508762" x2="86.977807222" y2="169.564508762" stroke="#9aa9af" stroke-width=".18" />
+    <line x1="101.473961068" y1="170.214508762" x2="100.173961068" y2="168.914508762" stroke="#9aa9af" stroke-width=".18" />
+    <line x1="87.627807222" y1="170.214508762" x2="86.327807222" y2="168.914508762" stroke="#9aa9af" stroke-width=".18" />
+    <g transform="translate(93.900884,169.564509) rotate(0.0000)">
+      <rect x="-2.544" y="-1.168" width="5.088" height="1.792" fill="white" stroke="none" />
+      <text x="0" y="0.16" fill="#75858b" font-family="Arial, sans-serif" font-size="1.6" font-weight="700" text-anchor="middle">0,90 m</text>
+    </g>
+    <line x1="86.977807222" y1="167.764508762" x2="87.477807222" y2="167.764508762" stroke="#9aa9af" stroke-width=".13" />
+    <line x1="86.977807222" y1="243.157073116" x2="87.477807222" y2="243.157073116" stroke="#9aa9af" stroke-width=".13" />
+    <line x1="88.777807222" y1="167.764508762" x2="88.777807222" y2="243.157073116" stroke="#9aa9af" stroke-width=".18" />
+    <line x1="89.427807222" y1="167.114508762" x2="88.127807222" y2="168.414508762" stroke="#9aa9af" stroke-width=".18" />
+    <line x1="89.427807222" y1="242.507073116" x2="88.127807222" y2="243.807073116" stroke="#9aa9af" stroke-width=".18" />
+    <g transform="translate(88.777807,205.460791) rotate(90.0000)">
+      <rect x="-2.544" y="-1.168" width="5.088" height="1.792" fill="white" stroke="none" />
+      <text x="0" y="0.16" fill="#75858b" font-family="Arial, sans-serif" font-size="1.6" font-weight="700" text-anchor="middle">4,90 m</text>
+    </g>
+    <line x1="134.44027966" y1="113.538461538" x2="134.44027966" y2="112.738461538" stroke="#9aa9af" stroke-width=".13" />
+    <line x1="180.57163251" y1="113.538461538" x2="180.57163251" y2="112.738461538" stroke="#9aa9af" stroke-width=".13" />
+    <line x1="134.44027966" y1="111.438461538" x2="180.57163251" y2="111.438461538" stroke="#9aa9af" stroke-width=".18" />
+    <line x1="133.79027966" y1="110.788461538" x2="135.09027966" y2="112.088461538" stroke="#9aa9af" stroke-width=".18" />
+    <line x1="179.92163251" y1="110.788461538" x2="181.22163251" y2="112.088461538" stroke="#9aa9af" stroke-width=".18" />
+    <g transform="translate(157.505956,111.438462) rotate(0.0000)">
+      <rect x="-2.9415" y="-1.3505" width="5.883" height="2.072" fill="white" stroke="none" />
+      <text x="0" y="0.185" fill="#75858b" font-family="Arial, sans-serif" font-size="1.85" font-weight="700" text-anchor="middle">3,00 m</text>
+    </g>
+    <line x1="180.57163251" y1="113.538461538" x2="179.789776403" y2="113.707875314" stroke="#9aa9af" stroke-width=".13" />
+    <line x1="168.286433507" y1="56.841431839" x2="167.504577399" y2="57.010845615" stroke="#9aa9af" stroke-width=".13" />
+    <line x1="178.519260228" y1="113.9831727" x2="166.234061225" y2="57.286143001" stroke="#9aa9af" stroke-width=".18" />
+    <line x1="178.021650834" y1="114.75607948" x2="179.016869623" y2="113.21026592" stroke="#9aa9af" stroke-width=".18" />
+    <line x1="165.73645183" y1="58.05904978" x2="166.731670619" y2="56.513236221" stroke="#9aa9af" stroke-width=".18" />
+    <g transform="translate(172.376661,85.634658) rotate(77.7741)">
+      <rect x="-2.9415" y="-1.3505" width="5.883" height="2.072" fill="white" stroke="none" />
+      <text x="0" y="0.185" fill="#75858b" font-family="Arial, sans-serif" font-size="1.85" font-weight="700" text-anchor="middle">3,77 m</text>
+    </g>
+    <line x1="168.286433507" y1="56.841431839" x2="168.286433507" y2="57.641431839" stroke="#9aa9af" stroke-width=".13" />
+    <line x1="134.44027966" y1="56.841431839" x2="134.44027966" y2="57.641431839" stroke="#9aa9af" stroke-width=".13" />
+    <line x1="168.286433507" y1="58.941431839" x2="134.44027966" y2="58.941431839" stroke="#9aa9af" stroke-width=".18" />
+    <line x1="168.936433507" y1="59.591431839" x2="167.636433507" y2="58.291431839" stroke="#9aa9af" stroke-width=".18" />
+    <line x1="135.09027966" y1="59.591431839" x2="133.79027966" y2="58.291431839" stroke="#9aa9af" stroke-width=".18" />
+    <g transform="translate(151.363357,58.941432) rotate(0.0000)">
+      <rect x="-2.9415" y="-1.3505" width="5.883" height="2.072" fill="white" stroke="none" />
+      <text x="0" y="0.185" fill="#75858b" font-family="Arial, sans-serif" font-size="1.85" font-weight="700" text-anchor="middle">2,20 m</text>
+    </g>
+    <line x1="134.44027966" y1="56.841431839" x2="135.24027966" y2="56.841431839" stroke="#9aa9af" stroke-width=".13" />
+    <line x1="134.44027966" y1="113.538461538" x2="135.24027966" y2="113.538461538" stroke="#9aa9af" stroke-width=".13" />
+    <line x1="136.54027966" y1="56.841431839" x2="136.54027966" y2="113.538461538" stroke="#9aa9af" stroke-width=".18" />
+    <line x1="137.19027966" y1="56.191431839" x2="135.89027966" y2="57.491431839" stroke="#9aa9af" stroke-width=".18" />
+    <line x1="137.19027966" y1="112.888461538" x2="135.89027966" y2="114.188461538" stroke="#9aa9af" stroke-width=".18" />
+    <g transform="translate(136.540280,85.189947) rotate(90.0000)">
+      <rect x="-2.9415" y="-1.3505" width="5.883" height="2.072" fill="white" stroke="none" />
+      <text x="0" y="0.185" fill="#75858b" font-family="Arial, sans-serif" font-size="1.85" font-weight="700" text-anchor="middle">3,69 m</text>
+    </g>
+  </g>
+  <g id="futuro-y-vacio">
+    <rect x="165.515831708" y="138.999889467" width="8.791" height="6.065" fill="white" stroke="none" fill-opacity=".88" rx=".6" />
+    <text x="169.911331708" y="141.604889467" fill="#147a69" font-family="Arial, sans-serif" font-size="2.1" font-weight="700" text-anchor="middle">Local 6</text>
+    <text x="169.911331708" y="144.124889467" fill="#23343b" font-family="Arial, sans-serif" font-size="1.8" font-weight="700" text-anchor="middle">Etapa 3</text>
+    <rect x="133.580353302" y="152.813653846" width="9.904" height="6.065" fill="white" stroke="none" fill-opacity=".88" rx=".6" />
+    <text x="138.532353302" y="155.418653846" fill="#147a69" font-family="Arial, sans-serif" font-size="2.1" font-weight="700" text-anchor="middle">Corredor</text>
+    <text x="138.532353302" y="157.938653846" fill="#23343b" font-family="Arial, sans-serif" font-size="1.8" font-weight="700" text-anchor="middle">Etapa 3</text>
+    <rect x="56.301538462" y="184.608076923" width="24.32" height="8.63" fill="white" stroke="none" fill-opacity=".88" rx=".6" />
+    <text x="68.461538462" y="187.318076923" fill="#147a69" font-family="Arial, sans-serif" font-size="2.2" font-weight="700" text-anchor="middle">Vacío sobre patio PB</text>
+    <text x="68.461538462" y="190.078076923" fill="#23343b" font-family="Arial, sans-serif" font-size="2.0" font-weight="700" text-anchor="middle">26,36 m²</text>
+    <text x="68.461538462" y="192.358076923" fill="#23343b" font-family="Arial, sans-serif" font-size="1.6" font-weight="400" text-anchor="middle">Permanece abierto</text>
+  </g>
+  <g id="referencias-ejes">
+    <text x="30" y="261.538461538" fill="#2378a5" font-family="Arial, sans-serif" font-size="2.5" font-weight="700" text-anchor="middle">0</text>
+    <text x="45.384615385" y="261.538461538" fill="#2378a5" font-family="Arial, sans-serif" font-size="2.5" font-weight="700" text-anchor="middle">1</text>
+    <text x="60.769230769" y="261.538461538" fill="#2378a5" font-family="Arial, sans-serif" font-size="2.5" font-weight="700" text-anchor="middle">2</text>
+    <text x="76.153846154" y="261.538461538" fill="#2378a5" font-family="Arial, sans-serif" font-size="2.5" font-weight="700" text-anchor="middle">3</text>
+    <text x="91.538461538" y="261.538461538" fill="#2378a5" font-family="Arial, sans-serif" font-size="2.5" font-weight="700" text-anchor="middle">4</text>
+    <text x="106.923076923" y="261.538461538" fill="#2378a5" font-family="Arial, sans-serif" font-size="2.5" font-weight="700" text-anchor="middle">5</text>
+    <text x="122.307692308" y="261.538461538" fill="#2378a5" font-family="Arial, sans-serif" font-size="2.5" font-weight="700" text-anchor="middle">6</text>
+    <text x="137.692307692" y="261.538461538" fill="#2378a5" font-family="Arial, sans-serif" font-size="2.5" font-weight="700" text-anchor="middle">7</text>
+    <text x="153.076923077" y="261.538461538" fill="#2378a5" font-family="Arial, sans-serif" font-size="2.5" font-weight="700" text-anchor="middle">8</text>
+    <text x="168.461538462" y="261.538461538" fill="#2378a5" font-family="Arial, sans-serif" font-size="2.5" font-weight="700" text-anchor="middle">9</text>
+    <text x="183.846153846" y="261.538461538" fill="#2378a5" font-family="Arial, sans-serif" font-size="2.5" font-weight="700" text-anchor="middle">10</text>
+    <text x="199.230769231" y="261.538461538" fill="#2378a5" font-family="Arial, sans-serif" font-size="2.5" font-weight="700" text-anchor="middle">11</text>
+    <text x="22" y="252.8" fill="#2378a5" font-family="Arial, sans-serif" font-size="2.5" font-weight="700" text-anchor="middle">0</text>
+    <text x="22" y="237.415384615" fill="#2378a5" font-family="Arial, sans-serif" font-size="2.5" font-weight="700" text-anchor="middle">1</text>
+    <text x="22" y="222.030769231" fill="#2378a5" font-family="Arial, sans-serif" font-size="2.5" font-weight="700" text-anchor="middle">2</text>
+    <text x="22" y="206.646153846" fill="#2378a5" font-family="Arial, sans-serif" font-size="2.5" font-weight="700" text-anchor="middle">3</text>
+    <text x="22" y="191.261538462" fill="#2378a5" font-family="Arial, sans-serif" font-size="2.5" font-weight="700" text-anchor="middle">4</text>
+    <text x="22" y="175.876923077" fill="#2378a5" font-family="Arial, sans-serif" font-size="2.5" font-weight="700" text-anchor="middle">5</text>
+    <text x="22" y="160.492307692" fill="#2378a5" font-family="Arial, sans-serif" font-size="2.5" font-weight="700" text-anchor="middle">6</text>
+    <text x="22" y="145.107692308" fill="#2378a5" font-family="Arial, sans-serif" font-size="2.5" font-weight="700" text-anchor="middle">7</text>
+    <text x="22" y="129.723076923" fill="#2378a5" font-family="Arial, sans-serif" font-size="2.5" font-weight="700" text-anchor="middle">8</text>
+    <text x="22" y="114.338461538" fill="#2378a5" font-family="Arial, sans-serif" font-size="2.5" font-weight="700" text-anchor="middle">9</text>
+    <text x="22" y="98.953846154" fill="#2378a5" font-family="Arial, sans-serif" font-size="2.5" font-weight="700" text-anchor="middle">10</text>
+    <text x="22" y="83.569230769" fill="#2378a5" font-family="Arial, sans-serif" font-size="2.5" font-weight="700" text-anchor="middle">11</text>
+    <text x="22" y="68.184615385" fill="#2378a5" font-family="Arial, sans-serif" font-size="2.5" font-weight="700" text-anchor="middle">12</text>
+  </g>
+  <g id="referencias-del-lote">
+    <text x="52.747971968" y="54.533739532" fill="#147a69" font-family="Arial, sans-serif" font-size="2.2" font-weight="700" text-anchor="middle">A</text>
+    <text x="169.824895045" y="54.533739532" fill="#147a69" font-family="Arial, sans-serif" font-size="2.2" font-weight="700" text-anchor="middle">B</text>
+    <text x="202.534785579" y="205.492111029" fill="#147a69" font-family="Arial, sans-serif" font-size="2.2" font-weight="700" text-anchor="middle">C</text>
+    <text x="60" y="249.692307692" fill="#147a69" font-family="Arial, sans-serif" font-size="2.2" font-weight="700" text-anchor="middle">D</text>
+    <text x="31.538461538" y="249.692307692" fill="#147a69" font-family="Arial, sans-serif" font-size="2.2" font-weight="700" text-anchor="middle">E</text>
+    <text x="109.747971968" y="52.226047224" fill="#2378a5" font-family="Arial, sans-serif" font-size="2.25" font-weight="700" text-anchor="middle">7,61 m</text>
+    <text x="30" y="130.461538462" fill="#2378a5" font-family="Arial, sans-serif" font-size="2.25" font-weight="700" text-anchor="middle">12,76 m</text>
+    <text x="205.384615385" y="138.153846154" fill="#2378a5" font-family="Arial, sans-serif" font-size="2.25" font-weight="700" text-anchor="middle">10,04 m</text>
+    <text x="125.384615385" y="243.538461538" fill="#2378a5" font-family="Arial, sans-serif" font-size="2.25" font-weight="700" text-anchor="middle">9,70 m</text>
+    <text x="43.846153846" y="256.615384615" fill="#2378a5" font-family="Arial, sans-serif" font-size="2.25" font-weight="700" text-anchor="middle">1,85 m</text>
+    <text x="122.307692308" y="264.615384615" fill="#147a69" font-family="Arial, sans-serif" font-size="2.5" font-weight="700" text-anchor="middle">FRENTE / CALLE</text>
+  </g>
+  <g id="protecciones-provisionales">
+    <line x1="127.692307692" y1="167.384615385" x2="146.153846154" y2="167.384615385" stroke="#b47238" stroke-width=".45" stroke-dasharray="1 .5" />
+    <text x="136.923076923" y="164.307692308" fill="#b47238" font-family="Arial, sans-serif" font-size="1.1" font-weight="700" text-anchor="middle">Protección provisional E3</text>
+    <line x1="123.987783527" y1="144.307692308" x2="153.076923077" y2="144.307692308" stroke="#b47238" stroke-width=".45" stroke-dasharray="1 .5" />
+    <line x1="153.076923077" y1="144.307692308" x2="153.076923077" y2="113.538461538" stroke="#b47238" stroke-width=".45" stroke-dasharray="1 .5" />
+    <text x="139.230769231" y="142.307692308" fill="#b47238" font-family="Arial, sans-serif" font-size="1.1" font-weight="700" text-anchor="middle">Borde protegido hasta E3</text>
+  </g>
+  <text x="8" y="285" fill="#5b6b73" font-family="Arial, sans-serif" font-size="2.1" font-weight="400" text-anchor="start">Coordinación por etapas · conserva geometría y equipamiento aprobados de CJ78.</text>
+  <text x="8" y="292" fill="#5b6b73" font-family="Arial, sans-serif" font-size="2.0" font-weight="400" text-anchor="start">Levantamiento, alturas, cálculo estructural y dimensionamiento de instalaciones pendientes.</text>
+  <g>
+    <rect x="233" y="43" width="133" height="27" fill="#f3f7f5" stroke="#d4dfdc" stroke-width=".18" />
+    <text x="238" y="50" fill="#147a69" font-family="Arial, sans-serif" font-size="2.65" font-weight="700" text-anchor="start">ALCANCE · ETAPA 2</text>
+    <text x="238" y="57" fill="#23343b" font-family="Arial, sans-serif" font-size="2.05" font-weight="400" text-anchor="start">Locales 4 y 5 y terraza/paso frente a ellos.</text>
+    <text x="238" y="62" fill="#23343b" font-family="Arial, sans-serif" font-size="2.05" font-weight="400" text-anchor="start">Escalera E2, entrepiso y soportes triangulares.</text>
+    <text x="238" y="67" fill="#23343b" font-family="Arial, sans-serif" font-size="2.05" font-weight="400" text-anchor="start">LF01–LF03 de PB se instalan al ejecutar la losa.</text>
+  </g>
+  <g>
+    <rect x="233" y="79" width="133" height="32" fill="#f3f7f5" stroke="#d4dfdc" stroke-width=".18" />
+    <text x="238" y="86" fill="#147a69" font-family="Arial, sans-serif" font-size="2.65" font-weight="700" text-anchor="start">LECTURA DE ETAPAS</text>
+    <text x="238" y="93" fill="#23343b" font-family="Arial, sans-serif" font-size="2.05" font-weight="400" text-anchor="start">Color: trabajos que se ejecutan en esta etapa.</text>
+    <text x="238" y="98" fill="#23343b" font-family="Arial, sans-serif" font-size="2.05" font-weight="400" text-anchor="start">Gris: obra y elementos de etapas anteriores.</text>
+    <text x="238" y="103" fill="#23343b" font-family="Arial, sans-serif" font-size="2.05" font-weight="400" text-anchor="start">Trazo tenue discontinuo: etapa posterior.</text>
+    <text x="238" y="108" fill="#23343b" font-family="Arial, sans-serif" font-size="2.05" font-weight="400" text-anchor="start">Protecciones provisionales se retiran en Etapa 3.</text>
+  </g>
+  <g>
+    <rect x="233" y="125" width="133" height="32" fill="#f3f7f5" stroke="#d4dfdc" stroke-width=".18" />
+    <text x="238" y="132" fill="#2378a5" font-family="Arial, sans-serif" font-size="2.65" font-weight="700" text-anchor="start">SECUENCIA Y CONEXIONES</text>
+    <text x="238" y="139" fill="#23343b" font-family="Arial, sans-serif" font-size="2.05" font-weight="400" text-anchor="start">L4/L5 acceden por E2 y su terraza, sin requerir E3.</text>
+    <text x="238" y="144" fill="#23343b" font-family="Arial, sans-serif" font-size="2.05" font-weight="400" text-anchor="start">Acometidas PA suben desde PB por el núcleo E2.</text>
+    <text x="238" y="149" fill="#23343b" font-family="Arial, sans-serif" font-size="2.05" font-weight="400" text-anchor="start">LT05: soporte elevado propuesto desde E2.</text>
+    <text x="238" y="154" fill="#23343b" font-family="Arial, sans-serif" font-size="2.05" font-weight="400" text-anchor="start">S-T provisional en E2; se reubica al construir L6.</text>
+  </g>
+  <g>
+    <rect x="233" y="180" width="133" height="32" fill="#f3f7f5" stroke="#d4dfdc" stroke-width=".18" />
+    <text x="238" y="187" fill="#147a69" font-family="Arial, sans-serif" font-size="2.65" font-weight="700" text-anchor="start">LÍMITES DE ESTA DIVISIÓN</text>
+    <text x="238" y="194" fill="#23343b" font-family="Arial, sans-serif" font-size="2.05" font-weight="400" text-anchor="start">No cambia tamaños, posición de muebles ni linderos.</text>
+    <text x="238" y="199" fill="#23343b" font-family="Arial, sans-serif" font-size="2.05" font-weight="400" text-anchor="start">E1 corresponde al acceso de L3 en Etapa 1.</text>
+    <text x="238" y="204" fill="#23343b" font-family="Arial, sans-serif" font-size="2.05" font-weight="400" text-anchor="start">E2 y soportes del entrepiso corresponden a Etapa 2.</text>
+    <text x="238" y="209" fill="#23343b" font-family="Arial, sans-serif" font-size="2.05" font-weight="400" text-anchor="start">El corredor junto a Local 6 corresponde a Etapa 3.</text>
+  </g>
+</svg>
