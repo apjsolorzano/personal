@@ -1,0 +1,2299 @@
+<!doctype html>
+<html lang="es" data-theme="light" data-nav="horizontal" data-reading="sectioned">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="generator" content="Website Creation Studio base-document-v8">
+  <title>Centro de control · Remodelaciones</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --page: #eef1f4;
+      --surface: #ffffff;
+      --surface-2: #f5f7f8;
+      --surface-3: #e8edf0;
+      --text: #112431;
+      --muted: #5a6d78;
+      --line: #ccd6dc;
+      --accent: #155eef;
+      --accent-strong: #0b46bf;
+      --accent-soft: #e8efff;
+      --mint: #0aa990;
+      --warning: #9a5a00;
+      --focus: #0b6cff;
+      --shadow: 0 1.2rem 3rem rgb(19 38 50 / 0.10);
+      --shadow-soft: 0 0.7rem 1.8rem rgb(19 38 50 / 0.07);
+      --radius-sm: 0.75rem;
+      --radius-md: 1.2rem;
+      --radius-lg: 1.8rem;
+      --workspace: 112rem;
+      --reading: 70ch;
+      --safe-inline: clamp(1rem, 0.4rem + 2.6vw, 4.5rem);
+      --safe-block: clamp(1.5rem, 1.05rem + 1.35vw, 3.25rem);
+      --section-gap: clamp(2rem, 1.45rem + 1.7vw, 4rem);
+      --column-gap: clamp(1rem, 0.78rem + 0.7vw, 1.8rem);
+      --card-padding: clamp(1.1rem, 0.9rem + 0.65vw, 1.8rem);
+      --header-h: 8.6rem;
+      --step--1: clamp(0.78rem, 0.75rem + 0.12vw, 0.92rem);
+      --step-0: clamp(0.96rem, 0.91rem + 0.18vw, 1.1rem);
+      --step-1: clamp(1.18rem, 1.08rem + 0.35vw, 1.45rem);
+      --step-2: clamp(1.5rem, 1.28rem + 0.72vw, 2.05rem);
+      --step-3: clamp(2rem, 1.62rem + 1.2vw, 3rem);
+      --step-4: clamp(2.6rem, 1.95rem + 2.1vw, 4.5rem);
+      --space-1: clamp(0.45rem, 0.4rem + 0.15vw, 0.65rem);
+      --space-2: clamp(0.75rem, 0.66rem + 0.28vw, 1rem);
+      --space-3: clamp(1rem, 0.85rem + 0.5vw, 1.45rem);
+      --space-4: clamp(1.45rem, 1.2rem + 0.8vw, 2.2rem);
+      --space-5: clamp(2rem, 1.6rem + 1.3vw, 3.2rem);
+      --space-6: clamp(2.8rem, 2.1rem + 2.2vw, 4.8rem);
+      --duration-fast: 150ms;
+      --duration-view: 300ms;
+      --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    html[data-theme="dark"] {
+      color-scheme: dark;
+      --page: #07141c;
+      --surface: #0d202b;
+      --surface-2: #122a37;
+      --surface-3: #193643;
+      --text: #f2f7f9;
+      --muted: #a9bbc5;
+      --line: #304b58;
+      --accent: #72a0ff;
+      --accent-strong: #a8c2ff;
+      --accent-soft: #172f5d;
+      --mint: #25d5ba;
+      --warning: #ffc45b;
+      --focus: #9cc7ff;
+      --shadow: 0 1.2rem 3rem rgb(0 0 0 / 0.3);
+      --shadow-soft: 0 0.7rem 1.8rem rgb(0 0 0 / 0.2);
+    }
+
+    * { box-sizing: border-box; }
+    [hidden] { display: none !important; }
+
+    html {
+      min-inline-size: 20rem;
+      background: var(--page);
+      scroll-padding-block-start: var(--header-h);
+    }
+
+    body {
+      min-inline-size: 20rem;
+      min-block-size: 100dvh;
+      margin: 0;
+      overflow-x: hidden;
+      background:
+        radial-gradient(circle at 10% 90%, color-mix(in srgb, var(--mint) 8%, transparent), transparent 28rem),
+        radial-gradient(circle at 95% 0%, color-mix(in srgb, var(--accent) 9%, transparent), transparent 32rem),
+        var(--page);
+      color: var(--text);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: var(--step-0);
+      line-height: 1.55;
+      text-rendering: optimizeLegibility;
+    }
+
+    img, svg, video, canvas { display: block; max-inline-size: 100%; block-size: auto; }
+    button, input, select, textarea { font: inherit; }
+    button, a { -webkit-tap-highlight-color: transparent; }
+    button { color: inherit; }
+    a { color: var(--accent-strong); text-underline-offset: 0.18em; }
+
+    :focus-visible {
+      outline: 0.2rem solid var(--focus);
+      outline-offset: 0.2rem;
+    }
+
+    .skip-link {
+      position: fixed;
+      inset-block-start: 0.5rem;
+      inset-inline-start: 0.5rem;
+      z-index: 200;
+      inline-size: 1px;
+      block-size: 1px;
+      overflow: hidden;
+      clip-path: inset(50%);
+      white-space: nowrap;
+      padding: 0.75rem 1rem;
+      border-radius: 0.6rem;
+      background: var(--text);
+      color: var(--surface);
+    }
+
+    .skip-link:focus {
+      inline-size: auto;
+      block-size: auto;
+      overflow: visible;
+      clip-path: none;
+    }
+
+    .app-header {
+      position: sticky;
+      inset-block-start: 0;
+      z-index: 80;
+      border-block-end: 1px solid color-mix(in srgb, var(--line) 80%, transparent);
+      background: color-mix(in srgb, var(--page) 88%, transparent);
+      backdrop-filter: blur(1rem) saturate(1.2);
+    }
+
+    .header-main,
+    .section-bar {
+      inline-size: min(calc(100% - var(--safe-inline) - var(--safe-inline)), var(--workspace));
+      margin-inline: auto;
+    }
+
+    .header-main {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-3);
+      min-block-size: 4.5rem;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      min-inline-size: 0;
+      gap: 0.8rem;
+      color: var(--text);
+      text-decoration: none;
+    }
+
+    .brand-mark {
+      display: grid;
+      place-items: center;
+      flex: 0 0 auto;
+      inline-size: 2.4rem;
+      block-size: 2.4rem;
+      border-radius: 0.8rem;
+      background: linear-gradient(135deg, var(--accent), var(--mint));
+      color: #fff;
+      font-weight: 900;
+      letter-spacing: -0.08em;
+      box-shadow: 0 0.5rem 1.2rem color-mix(in srgb, var(--accent) 20%, transparent);
+    }
+
+    .brand-copy { min-inline-size: 0; }
+
+    .brand-copy h1 {
+      overflow: hidden;
+      margin: 0;
+      font-size: clamp(0.95rem, 0.87rem + 0.25vw, 1.15rem);
+      line-height: 1.2;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .brand-copy span {
+      display: block;
+      overflow: hidden;
+      color: var(--muted);
+      font-size: var(--step--1);
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .header-tools {
+      display: flex;
+      align-items: center;
+      flex: 0 0 auto;
+      gap: 0.45rem;
+    }
+
+    .tool-button,
+    .copy-link,
+    .view-action {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.45rem;
+      min-block-size: 2.75rem;
+      padding: 0.55rem 0.8rem;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: var(--surface);
+      color: var(--text);
+      cursor: pointer;
+      text-decoration: none;
+      transition:
+        transform var(--duration-fast) var(--ease-out),
+        border-color var(--duration-fast),
+        background var(--duration-fast),
+        color var(--duration-fast),
+        box-shadow var(--duration-fast);
+    }
+
+    .tool-button svg,
+    .view-action svg {
+      inline-size: 1.05rem;
+      block-size: 1.05rem;
+      flex: 0 0 auto;
+    }
+
+    .tool-button:hover,
+    .tool-button:focus-visible,
+    .copy-link:hover,
+    .copy-link:focus-visible,
+    .view-action:hover,
+    .view-action:focus-visible {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+      box-shadow: var(--shadow-soft);
+      transform: translateY(-0.08rem);
+    }
+
+    .section-bar {
+      display: flex;
+      align-items: center;
+      gap: 0.35rem;
+      min-block-size: 4rem;
+      overflow-x: auto;
+      scrollbar-width: none;
+    }
+
+    .section-bar::-webkit-scrollbar { display: none; }
+
+    .section-link {
+      display: inline-flex;
+      align-items: center;
+      flex: 0 0 auto;
+      gap: 0.45rem;
+      min-block-size: 2.75rem;
+      padding: 0.6rem 0.9rem;
+      border: 1px solid transparent;
+      border-radius: 999px;
+      color: var(--muted);
+      font-size: var(--step--1);
+      font-weight: 750;
+      text-decoration: none;
+      transition: color var(--duration-fast), background var(--duration-fast), border-color var(--duration-fast);
+    }
+
+    .section-link__index {
+      display: grid;
+      place-items: center;
+      inline-size: 1.45rem;
+      block-size: 1.45rem;
+      border-radius: 50%;
+      background: var(--surface-3);
+      color: var(--muted);
+      font-size: 0.68rem;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .section-link:hover,
+    .section-link:focus-visible {
+      color: var(--text);
+      background: var(--surface);
+      border-color: var(--line);
+    }
+
+    .section-link[aria-current="page"] {
+      color: var(--accent-strong);
+      background: var(--accent-soft);
+      border-color: color-mix(in srgb, var(--accent) 28%, var(--line));
+    }
+
+    .section-link[aria-current="page"] .section-link__index {
+      background: var(--accent);
+      color: #fff;
+    }
+
+    .workspace-shell {
+      display: grid;
+      inline-size: min(calc(100% - var(--safe-inline) - var(--safe-inline)), var(--workspace));
+      margin-inline: auto;
+    }
+
+    .vertical-nav { display: none; }
+
+    main {
+      min-inline-size: 0;
+      min-block-size: calc(100dvh - var(--header-h));
+      padding-block: var(--safe-block) var(--section-gap);
+    }
+
+    .view {
+      min-inline-size: 0;
+      scroll-margin-block-start: var(--header-h);
+      animation: view-in var(--duration-view) var(--ease-out) both;
+    }
+
+    html[data-reading="continuous"] .view {
+      animation: none;
+    }
+
+    html[data-reading="continuous"] .view + .view {
+      margin-block-start: var(--section-gap);
+      padding-block-start: var(--section-gap);
+      border-block-start: 1px solid var(--line);
+    }
+
+    .view:focus { outline: none; }
+
+    @keyframes view-in {
+      from { opacity: 0; transform: translateY(0.65rem); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .view-header {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      align-items: end;
+      gap: var(--space-3);
+      margin-block-end: var(--section-gap);
+    }
+
+    .view-heading { display: grid; min-inline-size: 0; gap: var(--space-2); }
+    .view-heading :is(h2, h3, p) { overflow-wrap: anywhere; }
+    .eyebrow {
+      margin: 0;
+      color: var(--accent-strong);
+      font-size: var(--step--1);
+      font-weight: 800;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+
+    h2, h3, h4 {
+      margin: 0;
+      line-height: 1.08;
+      letter-spacing: -0.035em;
+      text-wrap: balance;
+    }
+
+    h2 { max-inline-size: 18ch; font-size: var(--step-4); }
+    h3 { font-size: var(--step-2); }
+    h4 { font-size: var(--step-1); letter-spacing: -0.02em; }
+
+    .lede {
+      max-inline-size: var(--reading);
+      margin: 0;
+      color: var(--muted);
+      font-size: var(--step-1);
+      line-height: 1.5;
+    }
+
+    .view-meta {
+      display: flex;
+      align-items: center;
+      gap: 0.7rem;
+      color: var(--muted);
+      font-size: var(--step--1);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .view-layout,
+    .card-grid,
+    .evidence-grid {
+      display: grid;
+      gap: var(--column-gap);
+    }
+
+    .view-layout { grid-template-columns: minmax(0, 1fr); }
+    .card-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); }
+
+    .card,
+    .hero-card,
+    .decision-card,
+    .table-panel {
+      min-inline-size: 0;
+      border: 1px solid var(--line);
+      border-radius: var(--radius-md);
+      background: var(--surface);
+      box-shadow: var(--shadow-soft);
+    }
+
+    .card {
+      display: grid;
+      align-content: start;
+      gap: var(--space-2);
+      padding: var(--card-padding);
+    }
+
+    .card p { max-inline-size: 60ch; margin: 0; color: var(--muted); }
+
+    .metric {
+      font-size: clamp(2.4rem, 1.85rem + 1.7vw, 4.1rem);
+      font-weight: 780;
+      line-height: 0.95;
+      letter-spacing: -0.06em;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .hero-card {
+      position: relative;
+      display: grid;
+      grid-template-columns: minmax(0, 1.3fr) minmax(14rem, 0.7fr);
+      gap: var(--space-5);
+      min-block-size: clamp(20rem, 48vh, 34rem);
+      padding: var(--space-5);
+      overflow: hidden;
+      background:
+        linear-gradient(135deg, color-mix(in srgb, var(--surface) 96%, var(--accent)), var(--surface));
+    }
+
+    .hero-card::after {
+      position: absolute;
+      inset-inline-end: -8rem;
+      inset-block-end: -10rem;
+      inline-size: 28rem;
+      block-size: 28rem;
+      border: 5rem solid color-mix(in srgb, var(--accent) 9%, transparent);
+      border-radius: 50%;
+      content: "";
+      pointer-events: none;
+    }
+
+    .hero-card__copy {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      align-content: center;
+      gap: var(--space-3);
+    }
+
+    .hero-card__facts {
+      position: relative;
+      z-index: 1;
+      display: grid;
+      align-content: center;
+      gap: var(--space-2);
+    }
+
+    .fact {
+      padding: var(--space-3);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-sm);
+      background: color-mix(in srgb, var(--surface) 84%, transparent);
+    }
+
+    .fact strong { display: block; font-size: var(--step-1); }
+    .fact span { color: var(--muted); font-size: var(--step--1); }
+
+    .table-panel { overflow: hidden; }
+    .table-panel__head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-2);
+      padding: var(--space-3) var(--space-4);
+      border-block-end: 1px solid var(--line);
+    }
+
+    .table-wrap { overflow-x: auto; }
+    table {
+      inline-size: 100%;
+      min-inline-size: 42rem;
+      border-collapse: collapse;
+      font-variant-numeric: tabular-nums;
+    }
+
+    th, td {
+      padding: 0.9rem 1rem;
+      border-block-end: 1px solid var(--line);
+      text-align: start;
+      vertical-align: top;
+    }
+
+    th { color: var(--muted); font-size: var(--step--1); }
+    thead th { background: var(--surface-2); }
+    tbody tr:last-child > * { border-block-end: 0; }
+
+    .status {
+      display: inline-flex;
+      align-items: center;
+      inline-size: fit-content;
+      gap: 0.4rem;
+      padding: 0.35rem 0.65rem;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent-strong);
+      font-size: var(--step--1);
+      font-weight: 750;
+    }
+
+    .status::before {
+      inline-size: 0.5rem;
+      block-size: 0.5rem;
+      border-radius: 50%;
+      background: currentColor;
+      content: "";
+    }
+
+    details {
+      margin-block-start: var(--space-2);
+      padding-block-start: var(--space-2);
+      border-block-start: 1px solid var(--line);
+    }
+
+    summary {
+      min-block-size: 2.75rem;
+      color: var(--accent-strong);
+      cursor: pointer;
+      font-weight: 750;
+    }
+
+    details p { margin-block: 0.5rem 0; }
+
+    .decision-card {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      align-items: center;
+      gap: var(--space-4);
+      padding: var(--space-5);
+      border-color: color-mix(in srgb, var(--accent) 32%, var(--line));
+      background: linear-gradient(135deg, var(--surface), var(--accent-soft));
+    }
+
+    .decision-card__copy { display: grid; gap: var(--space-2); }
+    .decision-card__copy p { max-inline-size: var(--reading); margin: 0; color: var(--muted); }
+
+    .toast {
+      position: fixed;
+      inset-inline: 1rem;
+      inset-block-end: 1rem;
+      z-index: 120;
+      inline-size: fit-content;
+      max-inline-size: calc(100% - 2rem);
+      margin-inline: auto;
+      padding: 0.72rem 1rem;
+      border-radius: 999px;
+      background: var(--text);
+      color: var(--surface);
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(0.6rem);
+      transition: opacity 220ms var(--ease-out), transform 220ms var(--ease-out);
+    }
+
+    .toast[data-visible="true"] { opacity: 1; transform: translateY(0); }
+
+    .page-footer {
+      inline-size: min(calc(100% - var(--safe-inline) - var(--safe-inline)), var(--workspace));
+      margin-inline: auto;
+      padding-block: var(--space-3) 6.5rem;
+      border-block-start: 1px solid var(--line);
+      color: var(--muted);
+      font-size: var(--step--1);
+    }
+
+    .visually-hidden {
+      position: absolute !important;
+      inline-size: 1px !important;
+      block-size: 1px !important;
+      padding: 0 !important;
+      margin: -1px !important;
+      overflow: hidden !important;
+      clip: rect(0 0 0 0) !important;
+      white-space: nowrap !important;
+      border: 0 !important;
+    }
+
+    .lucide-icon {
+      inline-size: 1.15rem;
+      block-size: 1.15rem;
+      flex: 0 0 auto;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      pointer-events: none;
+    }
+
+    .icon-button {
+      position: relative;
+      display: inline-grid;
+      place-items: center;
+      flex: 0 0 auto;
+      inline-size: 2.75rem;
+      block-size: 2.75rem;
+      padding: 0;
+      border: 1px solid var(--line);
+      border-radius: 50%;
+      background: var(--surface);
+      color: var(--text);
+      cursor: pointer;
+      transition: transform var(--duration-fast) var(--ease-out), border-color var(--duration-fast), background var(--duration-fast), box-shadow var(--duration-fast);
+    }
+
+    .icon-button:hover,
+    .icon-button:focus-visible {
+      border-color: var(--accent);
+      background: var(--accent-soft);
+      box-shadow: var(--shadow-soft);
+      transform: translateY(-0.08rem);
+    }
+
+    [data-tooltip]::after {
+      position: absolute;
+      inset-inline-end: 0;
+      inset-block-end: calc(100% + 0.55rem);
+      z-index: 160;
+      max-inline-size: 15rem;
+      padding: 0.4rem 0.6rem;
+      border-radius: 0.55rem;
+      background: var(--text);
+      color: var(--surface);
+      content: attr(data-tooltip);
+      font-size: 0.72rem;
+      font-weight: 700;
+      line-height: 1.2;
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(0.25rem);
+      transition: opacity var(--duration-fast), transform var(--duration-fast);
+      white-space: nowrap;
+    }
+
+    [data-tooltip]:hover::after,
+    [data-tooltip]:focus-visible::after {
+      opacity: 1;
+      transform: none;
+    }
+
+    .menu-trigger[aria-expanded="true"]::after { display: none; }
+
+    .copy-link {
+      position: relative;
+      inline-size: 2.75rem;
+      block-size: 2.75rem;
+      padding: 0;
+      border-radius: 50%;
+    }
+
+    .control-dock {
+      --dock-control-width: clamp(5.5rem, calc((100vw - 2.5rem) / 3), 8.75rem);
+      --dock-control-height: 3.25rem;
+      --dock-menu-size: var(--dock-control-height);
+      position: fixed;
+      inset-inline-end: max(1rem, env(safe-area-inset-right));
+      inset-block-end: max(1rem, env(safe-area-inset-bottom));
+      z-index: 140;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .section-navigator {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .section-navigator[hidden] { display: none; }
+
+    .section-jump {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.4rem;
+      box-sizing: border-box;
+      inline-size: var(--dock-control-width);
+      block-size: var(--dock-control-height);
+      padding: 0.55rem 0.75rem;
+      border: 1px solid color-mix(in srgb, var(--line) 88%, transparent);
+      border-radius: 999px;
+      background: color-mix(in srgb, var(--surface) 92%, transparent);
+      color: var(--text);
+      box-shadow: var(--shadow-soft);
+      backdrop-filter: blur(1rem) saturate(1.2);
+      cursor: pointer;
+      font-size: 0.78rem;
+      font-weight: 780;
+      transition: background var(--duration-fast), color var(--duration-fast), transform var(--duration-fast) var(--ease-out);
+    }
+
+    .section-jump:hover,
+    .section-jump:focus-visible {
+      background: var(--accent-soft);
+      color: var(--accent-strong);
+      transform: translateY(-0.05rem);
+    }
+
+    .section-jump__label {
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .menu-trigger {
+      box-sizing: border-box;
+      inline-size: var(--dock-menu-size) !important;
+      block-size: var(--dock-menu-size) !important;
+      border-radius: 50% !important;
+      border-color: color-mix(in srgb, var(--line) 88%, transparent) !important;
+      background: color-mix(in srgb, var(--surface) 92%, transparent) !important;
+      box-shadow: var(--shadow-soft);
+      backdrop-filter: blur(1rem) saturate(1.2);
+    }
+
+    .menu-trigger[data-dirty="true"]::before {
+      position: absolute;
+      inset-inline-end: 0.28rem;
+      inset-block-start: 0.28rem;
+      inline-size: 0.52rem;
+      block-size: 0.52rem;
+      border: 2px solid var(--surface);
+      border-radius: 50%;
+      background: #e5484d;
+      content: "";
+    }
+
+    .control-menu {
+      position: absolute;
+      inset-inline-end: 0;
+      inset-block-end: calc(100% + 0.7rem);
+      inline-size: min(23rem, calc(100vw - 2rem));
+      max-block-size: min(38rem, calc(100dvh - 6rem));
+      overflow: auto;
+      padding: 0.75rem;
+      border: 1px solid var(--line);
+      border-radius: 1.25rem;
+      background: color-mix(in srgb, var(--surface) 96%, transparent);
+      box-shadow: var(--shadow);
+      backdrop-filter: blur(1.25rem) saturate(1.25);
+      transform-origin: 100% 100%;
+      animation: menu-in 170ms var(--ease-out);
+    }
+
+    @keyframes menu-in {
+      from { opacity: 0; transform: translateY(0.45rem) scale(0.985); }
+      to { opacity: 1; transform: none; }
+    }
+
+    .control-menu__head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: 0.45rem 0.55rem 0.7rem;
+      border-block-end: 1px solid var(--line);
+    }
+
+    .control-menu__head strong { font-size: 0.9rem; }
+    .save-state {
+      color: var(--muted);
+      font-size: 0.72rem;
+      font-weight: 750;
+    }
+
+    .save-state[data-dirty="true"] { color: #c73f43; }
+
+    .menu-section { padding-block: 0.65rem 0.15rem; }
+    .menu-section + .menu-section { border-block-start: 1px solid var(--line); }
+    .menu-section__title {
+      margin: 0 0 0.35rem;
+      padding-inline: 0.55rem;
+      color: var(--muted);
+      font-size: 0.68rem;
+      font-weight: 850;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+
+    .menu-item {
+      display: grid;
+      grid-template-columns: 2.35rem minmax(0, 1fr) auto;
+      align-items: center;
+      gap: 0.65rem;
+      inline-size: 100%;
+      min-block-size: 3.25rem;
+      padding: 0.45rem 0.55rem;
+      border: 0;
+      border-radius: 0.8rem;
+      background: transparent;
+      color: var(--text);
+      cursor: pointer;
+      text-align: start;
+    }
+
+    .menu-item:hover,
+    .menu-item:focus-visible { background: var(--surface-2); }
+
+    .menu-item__icon {
+      display: grid;
+      place-items: center;
+      inline-size: 2.35rem;
+      block-size: 2.35rem;
+      border-radius: 0.7rem;
+      background: var(--surface-2);
+      color: var(--accent-strong);
+    }
+
+    .menu-item__copy { display: grid; min-inline-size: 0; }
+    .menu-item__copy strong { font-size: 0.84rem; line-height: 1.25; }
+    .menu-item__copy small { color: var(--muted); font-size: 0.7rem; line-height: 1.3; }
+    .menu-shortcut {
+      min-inline-size: 1.8rem;
+      padding: 0.22rem 0.38rem;
+      border: 1px solid var(--line);
+      border-radius: 0.45rem;
+      background: var(--surface-2);
+      color: var(--muted);
+      font: 750 0.65rem/1.1 ui-sans-serif, system-ui, sans-serif;
+      text-align: center;
+    }
+
+    html[data-editing="true"] [data-edit-id] {
+      border-radius: 0.22rem;
+      outline: 2px solid color-mix(in srgb, var(--accent) 62%, transparent);
+      outline-offset: 0.18rem;
+      cursor: text;
+    }
+
+    html[data-editing="true"] [data-edit-id]:focus {
+      outline: 3px solid var(--focus);
+      outline-offset: 0.22rem;
+    }
+
+    .author-toolbar {
+      position: fixed;
+      z-index: 150;
+      display: grid;
+      grid-template-columns: minmax(9rem, 1fr) repeat(5, auto);
+      align-items: end;
+      gap: 0.55rem;
+      inline-size: min(48rem, calc(100vw - 2rem));
+      padding: 0.75rem;
+      border: 1px solid var(--line);
+      border-radius: 1rem;
+      background: color-mix(in srgb, var(--surface) 94%, transparent);
+      color: var(--text);
+      box-shadow: var(--shadow);
+      backdrop-filter: blur(1rem);
+    }
+
+    .author-toolbar__target {
+      grid-column: 1 / -1;
+      overflow: hidden;
+      color: var(--muted);
+      font-size: 0.72rem;
+      font-weight: 750;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .author-field { display: grid; gap: 0.22rem; min-inline-size: 0; }
+    .author-field > span { color: var(--muted); font-size: 0.66rem; font-weight: 750; }
+    .author-field select,
+    .author-field input,
+    .author-action {
+      min-block-size: 2.75rem;
+      border: 1px solid var(--line);
+      border-radius: 0.65rem;
+      background: var(--surface);
+      color: var(--text);
+    }
+    .author-field select { max-inline-size: 10rem; padding-inline: 0.55rem; }
+    .author-field input { inline-size: 5.2rem; padding-inline: 0.55rem; }
+    .author-action { min-inline-size: 2.5rem; padding-inline: 0.7rem; cursor: pointer; font-weight: 800; }
+    .author-action[aria-pressed="true"] { background: var(--accent-soft); color: var(--accent-strong); }
+
+    @media (max-width: 47.99rem) {
+      .author-toolbar {
+        inset: auto 0 0 0 !important;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        inline-size: 100%;
+        max-block-size: min(62dvh, 31rem);
+        overflow-y: auto;
+        padding: 0.85rem max(0.85rem, env(safe-area-inset-right)) max(0.85rem, env(safe-area-inset-bottom)) max(0.85rem, env(safe-area-inset-left));
+        border-radius: 1.15rem 1.15rem 0 0;
+      }
+      .author-toolbar__target { grid-column: 1 / -1; }
+      .author-field select,
+      .author-field input { inline-size: 100%; max-inline-size: none; }
+    }
+
+    .studio-dialog {
+      inline-size: min(32rem, calc(100% - 2rem));
+      max-block-size: calc(100dvh - 2rem);
+      overflow: auto;
+      padding: 0;
+      border: 1px solid var(--line);
+      border-radius: 1.25rem;
+      background: var(--surface);
+      color: var(--text);
+      box-shadow: var(--shadow);
+    }
+
+    .studio-dialog::backdrop {
+      background: rgb(3 12 18 / 0.58);
+      backdrop-filter: blur(0.35rem);
+    }
+
+    .dialog-body { padding: var(--space-4); }
+    .dialog-head { display: flex; align-items: start; justify-content: space-between; gap: 1rem; }
+    .dialog-head h2 { font-size: var(--step-2); }
+    .shortcut-list {
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 0.65rem 1rem;
+      margin: var(--space-3) 0 0;
+    }
+
+    .shortcut-list dt { font-weight: 800; }
+    .shortcut-list dd { margin: 0; color: var(--muted); }
+
+    @media (min-width: 48rem) {
+      :root { --safe-inline: clamp(2rem, 0.4rem + 2.6vw, 4.5rem); }
+      .evidence-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .view-layout--split { grid-template-columns: minmax(0, 1.2fr) minmax(18rem, 0.8fr); }
+    }
+
+    @media (min-width: 75rem) {
+      :root { --safe-inline: clamp(2.5rem, 0.4rem + 2.6vw, 4.5rem); }
+    }
+
+    @media (min-width: 112.5rem) {
+      :root { --safe-inline: clamp(3.5rem, 0.4rem + 2.6vw, 4.5rem); }
+    }
+
+    @media (min-width: 72rem) {
+      html[data-nav="vertical"] {
+        --header-h: 4.5rem;
+      }
+
+      html[data-nav="vertical"] .section-bar { display: none; }
+      html[data-nav="vertical"] .workspace-shell {
+        grid-template-columns: 15rem minmax(0, 1fr);
+        gap: var(--space-5);
+      }
+
+      html[data-nav="vertical"] .vertical-nav {
+        position: sticky;
+        inset-block-start: calc(var(--header-h) + var(--space-3));
+        align-self: start;
+        display: grid;
+        gap: 0.35rem;
+        max-block-size: calc(100dvh - var(--header-h) - var(--space-5));
+        padding-block: var(--space-5);
+        overflow-y: auto;
+      }
+
+      html[data-nav="vertical"] .vertical-nav .section-link {
+        inline-size: 100%;
+        border-radius: 0.8rem;
+      }
+
+      html[data-nav="vertical"] main {
+        border-inline-start: 1px solid var(--line);
+        padding-inline-start: var(--space-5);
+      }
+    }
+
+    @media (max-width: 47.99rem) {
+      :root { --header-h: 8.1rem; }
+      .header-main { min-block-size: 4.1rem; }
+      .brand-copy span,
+      .tool-button__label,
+      .view-meta { display: none; }
+      .tool-button { inline-size: 2.75rem; padding: 0; }
+      .section-bar { min-block-size: 4rem; }
+      .view-header { grid-template-columns: 1fr; }
+      .hero-card,
+      .decision-card { grid-template-columns: 1fr; }
+      .hero-card { min-block-size: 0; }
+      .control-dock { inset-inline-end: max(0.6rem, env(safe-area-inset-right)); inset-block-end: max(0.6rem, env(safe-area-inset-bottom)); }
+      .section-jump { max-inline-size: min(9rem, 35vw); gap: 0.25rem; padding-inline: 0.4rem; font-size: 0.68rem; }
+      .control-menu { inline-size: min(22rem, calc(100vw - 1.2rem)); }
+    }
+
+    @media (min-width: 180rem) {
+      html { font-size: 125%; }
+      :root {
+        --workspace: 150rem;
+        --step-0: 1.18rem;
+        --step--1: 1rem;
+      }
+      .card-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+      .evidence-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    }
+
+    @media (prefers-contrast: more) {
+      :root { --line: currentColor; --shadow: none; --shadow-soft: none; }
+      button, input, select, textarea { border-width: 2px; }
+    }
+
+    @media (prefers-contrast: forced) {
+      :root {
+        --page: Canvas;
+        --surface: Canvas;
+        --surface-2: Canvas;
+        --surface-3: Canvas;
+        --text: CanvasText;
+        --muted: CanvasText;
+        --line: CanvasText;
+        --accent: LinkText;
+        --accent-strong: LinkText;
+        --accent-soft: Canvas;
+        --focus: Highlight;
+        --shadow: none;
+        --shadow-soft: none;
+      }
+    }
+
+    /* Prediseño: componentes específicos del centro de control */
+    .brand-mark { background: #b07a24; }
+    .project-grid, .two-column, .research-grid { display: grid; gap: var(--column-gap); }
+    .project-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-block-start: var(--space-4); }
+    .two-column { grid-template-columns: minmax(0, 1.25fr) minmax(18rem, .75fr); margin-block-start: var(--space-3); }
+    .research-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .research-grid > :nth-child(1) { background: #e7f4f0; border-color: #a3d3c7; border-top: 4px solid #167b6b; }
+    .research-grid > :nth-child(2) { background: #eef2ff; border-color: #bdcaef; border-top: 4px solid #5268b5; }
+    .research-grid > :nth-child(3) { background: #fff5e4; border-color: #ebd0a3; border-top: 4px solid #a86b13; }
+    .research-grid > :nth-child(1) .eyebrow { color: #075d50; }
+    .research-grid > :nth-child(2) .eyebrow { color: #344b96; }
+    .research-grid > :nth-child(3) .eyebrow { color: #80500a; }
+    html[data-theme="dark"] .research-grid > :nth-child(1) { background: #173b35; border-color: #3d907e; }
+    html[data-theme="dark"] .research-grid > :nth-child(2) { background: #242e50; border-color: #7e91d2; }
+    html[data-theme="dark"] .research-grid > :nth-child(3) { background: #44351f; border-color: #c99a50; }
+    html[data-theme="dark"] .research-grid > :nth-child(1) .eyebrow { color: #9de0cf; }
+    html[data-theme="dark"] .research-grid > :nth-child(2) .eyebrow { color: #c5d0ff; }
+    html[data-theme="dark"] .research-grid > :nth-child(3) .eyebrow { color: #f4cf91; }
+    .research-button { width: 100%; height: 100%; text-align: left; font: inherit; color: inherit; cursor: pointer; }
+    .research-button:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+    .research-detail { grid-column: 1 / -1; }
+    .research-detail > .card p { max-inline-size: none; }
+    section[aria-labelledby="estudio-mercado-title"] > .table-panel:nth-of-type(2) { --market-color: #11695b; }
+    section[aria-labelledby="estudio-mercado-title"] > .table-panel:nth-of-type(3) { --market-color: #4058a3; }
+    section[aria-labelledby="estudio-mercado-title"] > .table-panel:nth-of-type(4) { --market-color: #8a5710; }
+    section[aria-labelledby="estudio-mercado-title"] > .table-panel .table-panel__head { background: var(--market-color); color: #fff; }
+    section[aria-labelledby="estudio-mercado-title"] > .table-panel .table-panel__head h4 { color: #fff; }
+    .viability-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--column-gap); margin-block: var(--space-3); }
+    .viability-table { overflow: hidden; border: 1px solid var(--line); border-top: 4px solid #167b6b; border-radius: var(--radius-md); background: var(--surface); }
+    .viability-table--housing { border-top-color: #5268b5; }
+    .viability-table > h4 { margin: 0; padding: 1rem 1.25rem; background: #e7f4f0; color: #075d50; }
+    .viability-table--housing > h4 { background: #eef2ff; color: #344b96; }
+    html[data-theme="dark"] .viability-table > h4 { background: #173b35; color: #9de0cf; }
+    html[data-theme="dark"] .viability-table--housing > h4 { background: #242e50; color: #c5d0ff; }
+    .viability-table table { min-width: 0; }
+    .economic-summary { border-top: 4px solid #a86b13; }
+    .economic-details { display: grid; gap: .7rem; margin-top: 1rem; }
+    .economic-details details { border: 1px solid var(--line); border-left: 5px solid var(--detail-accent, #5268b5); border-radius: .7rem; background: var(--surface); overflow: hidden; }
+    .economic-details summary { padding: 1rem 1.25rem; font-weight: 750; cursor: pointer; }
+    .economic-details details > p { padding: 0 1.25rem; color: var(--muted); }
+    .economic-details .table-wrap { margin: 0 1rem 1rem; }
+    .economic-details details:nth-child(1) { --detail-accent: #5268b5; }
+    .economic-details details:nth-child(2) { --detail-accent: #167b6b; }
+    .economic-details details:nth-child(3) { --detail-accent: #ad6b1f; }
+    .economic-details details:nth-child(4) { --detail-accent: #8b579c; }
+    .economic-details details:nth-child(5) { --detail-accent: #b45252; }
+    /* Cada análisis conserva la familia cromática de su tarjeta. */
+    #demanda-detalle { --analysis-strong: #11695b; --analysis-soft: #e7f4f0; --analysis-ink: #07584c; }
+    #viabilidad-detalle { --analysis-strong: #4058a3; --analysis-soft: #eef2ff; --analysis-ink: #293e80; }
+    #economia-detalle { --analysis-strong: #87520b; --analysis-soft: #fff2dc; --analysis-ink: #704306; }
+    .research-detail .table-panel__head { background: var(--analysis-strong); color: #fff; }
+    .research-detail .table-panel__head h3, .research-detail .table-panel__head h4 { color: #fff; }
+    #viabilidad-detalle .viability-table, #viabilidad-detalle .viability-table--housing { border-top-color: #5268b5; }
+    #viabilidad-detalle .viability-table > h4, #viabilidad-detalle .viability-table--housing > h4 { background: #4058a3; color: #fff; }
+    #economia-detalle .economic-details details { border-left-color: #a86b13; }
+    #economia-detalle .economic-details summary { background: var(--analysis-soft); color: var(--analysis-ink); }
+    #economia-detalle .economic-details details:nth-child(1) { --item-accent: #4058a3; --item-bg: #eef2ff; --item-ink: #293e80; }
+    #economia-detalle .economic-details details:nth-child(2) { --item-accent: #167b6b; --item-bg: #e7f4f0; --item-ink: #07584c; }
+    #economia-detalle .economic-details details:nth-child(3) { --item-accent: #a86b13; --item-bg: #fff2dc; --item-ink: #704306; }
+    #economia-detalle .economic-details details:nth-child(4) { --item-accent: #82538f; --item-bg: #f4ecf7; --item-ink: #653970; }
+    #economia-detalle .economic-details details:nth-child(5) { --item-accent: #ab5752; --item-bg: #faecea; --item-ink: #803b38; }
+    #economia-detalle .economic-details details:nth-child(6) { --item-accent: #286988; --item-bg: #e7f2f8; --item-ink: #174c66; }
+    #economia-detalle .economic-details details:nth-child(7) { --item-accent: #677126; --item-bg: #f0f4e3; --item-ink: #475117; }
+    #economia-detalle .economic-details details { border-left-color: var(--item-accent); }
+    #economia-detalle .economic-details details summary { background: var(--item-bg); color: var(--item-ink); }
+    html[data-theme="dark"] #economia-detalle .economic-details details:nth-child(1) { --item-bg: #242e50; --item-ink: #dbe2ff; }
+    html[data-theme="dark"] #economia-detalle .economic-details details:nth-child(2) { --item-bg: #173b35; --item-ink: #c5ede3; }
+    html[data-theme="dark"] #economia-detalle .economic-details details:nth-child(3) { --item-bg: #44351f; --item-ink: #fce1b5; }
+    html[data-theme="dark"] #economia-detalle .economic-details details:nth-child(4) { --item-bg: #3e2b45; --item-ink: #eed9f3; }
+    html[data-theme="dark"] #economia-detalle .economic-details details:nth-child(5) { --item-bg: #492c2b; --item-ink: #f8d8d4; }
+    html[data-theme="dark"] #economia-detalle .economic-details details:nth-child(6) { --item-bg: #203a49; --item-ink: #d3eaf6; }
+    html[data-theme="dark"] #economia-detalle .economic-details details:nth-child(7) { --item-bg: #363d24; --item-ink: #e3ebc4; }
+    html[data-theme="dark"] #demanda-detalle { --analysis-strong: #11695b; --analysis-soft: #173b35; --analysis-ink: #c5ede3; }
+    html[data-theme="dark"] #viabilidad-detalle { --analysis-strong: #4058a3; --analysis-soft: #242e50; --analysis-ink: #dbe2ff; }
+    html[data-theme="dark"] #economia-detalle { --analysis-strong: #87520b; --analysis-soft: #44351f; --analysis-ink: #fce1b5; }
+    html[data-theme="dark"] #viabilidad-detalle .viability-table > h4, html[data-theme="dark"] #viabilidad-detalle .viability-table--housing > h4 { background: #4058a3; color: #fff; }
+    #viabilidad-detalle .viability-table:not(.viability-table--housing) > h4, html[data-theme="dark"] #viabilidad-detalle .viability-table:not(.viability-table--housing) > h4 { background: #344d8b; }
+    #viabilidad-detalle .viability-table--housing > h4, html[data-theme="dark"] #viabilidad-detalle .viability-table--housing > h4 { background: #286988; }
+    .viability-table th { width: 32%; }
+    @media (max-width: 60rem) { .viability-grid { grid-template-columns: 1fr; } }
+    .alternative-reading { display: grid; gap: .75rem; margin-top: 1.25rem; }
+    .alternative-reading > div { padding: .9rem 1rem; border-left: 4px solid #167b6b; border-radius: .4rem; background: var(--surface-2); }
+    .alternative-reading > div + div { border-left-color: #5268b5; }
+    .alternative-reading strong { display: block; margin-bottom: .3rem; }
+    .alternative-reading p { margin: 0; }
+    .project-card { display: grid; gap: var(--space-3); min-block-size: 19rem; overflow: hidden; }
+    .project-card__image { min-block-size: 8.2rem; padding: var(--space-3); display: flex; align-items: end; color: #fff; background: linear-gradient(135deg, #172530 0%, #37515e 58%, #b7893e 59%, #ddbd78 100%); }
+    .project-card__image.san-jacinto { background: linear-gradient(135deg, #0e6058 0%, #167b70 54%, #d2a14e 55%, #f0d394 100%); }
+    .project-card__image strong { font-size: var(--step-2); }
+    .status--research { color: #6d4500; background: #fff1d4; border-color: #e9bb6a; }
+    .status--pending { color: #4c5860; background: var(--surface-3); border-color: var(--line); }
+    .stage-flow { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-2); margin-block: var(--space-3); }
+    .stage { border: 1px solid var(--line); border-radius: var(--radius-md); padding: var(--space-3); background: var(--surface); min-block-size: 11rem; }
+    .stage--active { border-color: #1a8077; box-shadow: inset 0 .25rem #1a8077; }
+    .stage--proposed { border-style: dashed; }
+    .stage__number { color: #1a8077; font-weight: 800; font-variant-numeric: tabular-nums; }
+    .stage h3 { margin-block: var(--space-2) .45rem; font-size: var(--step-1); }
+    .stage p { margin: 0; color: var(--muted); font-size: var(--step--1); }
+    .stage ul { margin: var(--space-2) 0 0; padding-inline-start: 1.15rem; color: var(--muted); font-size: var(--step--1); }
+    .asset-list { display: grid; gap: .6rem; margin: 0; padding: 0; list-style: none; }
+    .asset-list li { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; padding: .8rem 0; border-block-end: 1px solid var(--line); }
+    .asset-list a { color: var(--accent-strong); font-weight: 700; }
+    .asset-list small { color: var(--muted); text-align: end; }
+    .callout { border-inline-start: .35rem solid #b07a24; padding: var(--space-3); background: #fff8e9; color: #533d18; border-radius: 0 var(--radius-sm) var(--radius-sm) 0; }
+    .callout strong { display: block; margin-block-end: .3rem; }
+    .criteria-table td:last-child, .criteria-table th:last-child { text-align: end; }
+    .form-panel { padding: var(--card-padding); border: 1px solid var(--line); border-radius: var(--radius-md); background: var(--surface); }
+    .form-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-2); }
+    .form-grid .full { grid-column: 1 / -1; }
+    .form-grid label { display: grid; gap: .4rem; font-size: var(--step--1); font-weight: 700; }
+    .form-grid input, .form-grid select, .form-grid textarea { inline-size: 100%; min-block-size: 2.75rem; padding: .65rem .75rem; border: 1px solid var(--line); border-radius: .55rem; background: var(--surface); color: var(--text); font: inherit; }
+    .form-grid textarea { min-block-size: 5.8rem; resize: vertical; }
+    .primary-action { justify-self: start; margin-block-start: var(--space-2); min-block-size: 2.75rem; padding-inline: 1rem; border: 0; border-radius: .55rem; background: var(--accent); color: #fff; cursor: pointer; font: inherit; font-weight: 800; }
+    .primary-action:hover { background: var(--accent-strong); }
+    .empty-row td { color: var(--muted); font-style: italic; text-align: center; padding: 1.35rem; }
+    .meta-line { display: flex; flex-wrap: wrap; gap: .65rem 1rem; color: var(--muted); font-size: var(--step--1); }
+    .progress-note { color: var(--muted); margin-block: 0; }
+    .media-gallery { display: flex; align-items: start; gap: var(--column-gap); margin-block: var(--space-2) var(--space-3); width: 100%; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: thin; padding-bottom: .5rem; }
+    .media-gallery .media-card { flex: 0 0 calc((100% - var(--column-gap)) / 2); scroll-snap-align: start; }
+    .gallery-controls { display: flex; gap: .5rem; margin-top: var(--space-2); }
+    .gallery-controls button { min-width: 2.75rem; min-height: 2.75rem; padding: .5rem .9rem; border: 1px solid var(--line); border-radius: .6rem; background: var(--surface); color: var(--text); font: inherit; cursor: pointer; }
+    .gallery-controls button:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+    .media-card { margin: 0; overflow: hidden; border: 1px solid var(--line); border-radius: var(--radius-md); background: var(--surface); }
+    .media-card img { display: block; inline-size: 100%; height: auto; }
+    .media-card figcaption { padding: .75rem var(--space-2); color: var(--muted); font-size: var(--step--1); }
+    .property-visual { margin: var(--space-3) auto; width: 100%; max-width: 80rem; overflow: hidden; border: 1px solid var(--line); border-radius: var(--radius-lg); background: var(--surface); }
+    .property-visual img { display: block; width: 100%; height: auto; object-fit: contain; }
+    .property-visual figcaption { padding: var(--space-2) var(--space-3); color: var(--muted); }
+    .budget-reference { display: grid; grid-template-columns: 1.3fr repeat(4, minmax(8rem, 1fr)); gap: 1px; overflow: hidden; border: 1px solid #e9bb6a; border-radius: var(--radius-md); background: #e9bb6a; margin-block: var(--space-3); }
+    .budget-reference > * { padding: var(--space-2); background: #fffaf0; }
+    .budget-reference strong, .budget-reference span { display: block; }
+    .budget-reference small { color: #654814; }
+    .plan-browser { margin-block-start: var(--space-4); padding: var(--card-padding); border: 1px solid var(--line); border-radius: var(--radius-md); background: var(--surface); }
+    .plan-browser__head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: var(--space-2); }
+    .plan-tabs, .discipline-filters { display: flex; flex-wrap: wrap; gap: .55rem; margin-block: var(--space-3) var(--space-2); }
+    .idea-switch { display: flex; flex-wrap: wrap; gap: .65rem; margin-block: var(--space-3); }
+    .idea-switch button { min-height: 2.75rem; padding: .6rem 1rem; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); color: var(--text); font: inherit; font-weight: 750; cursor: pointer; }
+    .idea-switch button[aria-pressed="true"] { border-color: #167b6b; background: #e2f4f0; color: #075d50; }
+    .idea-switch button:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+    html[data-theme="dark"] .idea-switch button[aria-pressed="true"] { background: #173b35; color: #c5ede3; }
+    .conservative-visuals { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--column-gap); margin-block: var(--space-3); }
+    .conservative-visuals .media-card img { width: 100%; height: auto; }
+    @media (max-width: 48rem) { .conservative-visuals { grid-template-columns: 1fr; } }
+    .plan-tab, .discipline-filter { min-block-size: 2.7rem; padding-inline: .9rem; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); color: var(--text); cursor: pointer; font: inherit; font-weight: 750; }
+    .plan-tab[aria-selected="true"], .discipline-filter[aria-pressed="true"] { border-color: #1a8077; background: #e2f4f0; color: #075d55; }
+    .plan-tab:focus-visible, .discipline-filter:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+    .plan-gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr)); gap: var(--column-gap); margin-block-start: var(--space-2); }
+    .plan-card { margin: 0; overflow: hidden; border: 1px solid var(--line); border-radius: var(--radius-sm); background: var(--surface-2); }
+    .plan-card img { display: block; inline-size: 100%; aspect-ratio: 1.414 / 1; object-fit: contain; background: #f0f3f3; }
+    .plan-card figcaption { display: grid; gap: .2rem; padding: .75rem; }
+    .plan-card small { color: var(--muted); }
+    .plan-open { display: block; width: 100%; border: 0; padding: 0; background: transparent; cursor: zoom-in; }
+    .plan-open:focus-visible { outline: 3px solid var(--focus); outline-offset: -3px; }
+    .plan-dialog { width: min(96vw, 100rem); max-width: none; max-height: 95vh; padding: 0; border: 0; border-radius: .8rem; background: var(--surface); color: var(--text); box-shadow: var(--shadow); }
+    .plan-dialog::backdrop { background: rgb(9 20 27 / .82); }
+    .plan-dialog__header { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: .75rem 1rem; }
+    .plan-dialog__header h2 { margin: 0; font-size: 1rem; }
+    .plan-dialog__close { min-width: 2.75rem; min-height: 2.75rem; padding: .5rem .8rem; border: 1px solid var(--line); border-radius: .5rem; background: var(--surface); color: var(--text); font: inherit; cursor: pointer; }
+    .plan-dialog__content { background: #e8edef; }
+    .plan-dialog__content { overflow: auto; max-height: 75vh; }
+    .plan-dialog__content img { display: block; width: 100%; max-width: none; height: auto; background: #fff; }
+    .plan-dialog__tools { display: flex; gap: .5rem; align-items: center; padding: .5rem 1rem; flex-wrap: wrap; }
+    .plan-dialog__tools button { min-width: 2.75rem; min-height: 2.75rem; padding: .4rem .8rem; border: 1px solid var(--line); border-radius: .5rem; background: var(--surface); color: var(--text); cursor: pointer; font: inherit; }
+    .plan-dialog__content p { margin: 0; padding: .65rem 1rem; color: var(--text); font-size: .9rem; }
+    .plan-state { margin: 0 0 var(--space-2); color: var(--muted); }
+    .plan-empty { padding: var(--space-3); border: 1px dashed var(--line); border-radius: var(--radius-sm); color: var(--muted); background: var(--surface-2); }
+    @media (max-width: 48rem) { .project-grid, .two-column, .research-grid, .stage-flow, .form-grid { grid-template-columns: 1fr; } .form-grid .full { grid-column: auto; } .budget-reference { grid-template-columns: 1fr 1fr; } .budget-reference > :first-child { grid-column: 1 / -1; } .media-gallery .media-card { flex-basis: 100%; } }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+
+    @media print {
+      :root {
+        color-scheme: light;
+        --page: #fff;
+        --surface: #fff;
+        --surface-2: #fff;
+        --surface-3: #fff;
+        --text: #000;
+        --muted: #333;
+        --line: #888;
+        --shadow: none;
+        --shadow-soft: none;
+      }
+      .app-header, .vertical-nav, .copy-link, .toast, .page-footer, .control-dock, .studio-dialog, .author-toolbar { display: none !important; }
+      .workspace-shell { display: block; inline-size: 100%; }
+      main { border: 0 !important; padding: 0 !important; }
+      .view[hidden] { display: block !important; }
+      .view { break-after: page; animation: none; }
+      .hero-card { min-block-size: 0; }
+      details > * { display: block; }
+    }
+
+    .contractor-control .table-panel__head { background: #134f62; color: #fff; }
+    .contractor-control .table-panel__head h3 { color: #fff; }
+    .contractor-control thead th { background: #dcebf0; color: #173e4a; }
+    .contractor-control tbody tr:nth-child(even) { background: #f5f9fa; }
+    .contractor-control tbody tr:hover { background: #edf5f6; }
+    .contractor-control tbody th { color: #173e4a; }
+    .contractor-status { display: inline-flex; align-items: center; border-radius: 999px; padding: .32rem .65rem; font-size: .82rem; font-weight: 700; line-height: 1.3; white-space: nowrap; }
+    .contractor-status--pending { color: #805000; background: #fff0cf; }
+    .contractor-status--active { color: #1a518a; background: #e3efff; }
+    .contractor-status--selected { color: #08613f; background: #d9f4e4; }
+    .contractor-status--discarded { color: #8d3535; background: #fbe6e6; }
+    .contractor-edit { border: 1px solid #9bbac3; background: #fff; color: #11566a; border-radius: 999px; padding: .42rem .85rem; font: inherit; font-size: .87rem; font-weight: 700; cursor: pointer; }
+    .contractor-edit:hover { background: #e5f2f4; border-color: #28778a; }
+    .contractor-edit:focus-visible { outline: 3px solid #347fb0; outline-offset: 2px; }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Saltar al contenido</a>
+
+  <!-- Lucide icon subset. Lucide is licensed under ISC; Feather-derived icons under MIT.
+       Copyright (c) Lucide Contributors and Cole Bemis. https://lucide.dev/license -->
+  <svg aria-hidden="true" width="0" height="0" style="position:absolute;overflow:hidden">
+    <symbol id="wcs-icon-chevron-left" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></symbol>
+    <symbol id="wcs-icon-chevron-right" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+    <symbol id="wcs-icon-more-horizontal" viewBox="0 0 24 24"><circle cx="5" cy="12" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/></symbol>
+    <symbol id="wcs-icon-moon" viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9"/></symbol>
+    <symbol id="wcs-icon-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></symbol>
+    <symbol id="wcs-icon-rows" viewBox="0 0 24 24"><rect width="18" height="5" x="3" y="3" rx="1"/><rect width="18" height="5" x="3" y="10" rx="1"/><rect width="18" height="5" x="3" y="17" rx="1"/></symbol>
+    <symbol id="wcs-icon-panel-top" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M3 9h18"/></symbol>
+    <symbol id="wcs-icon-panel-left" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M9 3v18"/></symbol>
+    <symbol id="wcs-icon-panel-top-close" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M3 9h18M9 14l3 3 3-3"/></symbol>
+    <symbol id="wcs-icon-link" viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></symbol>
+    <symbol id="wcs-icon-pencil" viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></symbol>
+    <symbol id="wcs-icon-save" viewBox="0 0 24 24"><path d="M15.2 3a2 2 0 0 1 1.4.6l3.8 3.8a2 2 0 0 1 .6 1.4V19a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Z"/><path d="M17 21v-8H7v8M7 3v5h8"/></symbol>
+    <symbol id="wcs-icon-maximize" viewBox="0 0 24 24"><path d="M8 3H5a2 2 0 0 0-2 2v3M16 3h3a2 2 0 0 1 2 2v3M8 21H5a2 2 0 0 1-2-2v-3M16 21h3a2 2 0 0 0 2-2v-3"/></symbol>
+    <symbol id="wcs-icon-keyboard" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="M6 8h.01M10 8h.01M14 8h.01M18 8h.01M6 12h.01M10 12h.01M14 12h.01M18 12h.01M7 16h10"/></symbol>
+    <symbol id="wcs-icon-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+  </svg>
+
+  <header class="app-header">
+    <div class="header-main">
+      <a class="brand" href="#resumen" data-view-link>
+        <span class="brand-mark" aria-hidden="true">R</span>
+        <span class="brand-copy">
+          <h1>Centro de control</h1>
+          <span>Remodelaciones · prediseño operativo</span>
+        </span>
+      </a>
+    </div>
+
+    <nav class="section-bar" aria-label="Secciones principales">
+      <a class="section-link" href="#resumen" data-view-link><span class="section-link__index">01</span>Panel</a>
+      <a class="section-link" href="#california" data-view-link><span class="section-link__index">02</span>California</a>
+      <a class="section-link" href="#san-jacinto" data-view-link><span class="section-link__index">03</span>San Jacinto</a>
+      <a class="section-link" href="#mini-plaza" data-view-link><span class="section-link__index">04</span>Mini plaza</a>
+      <a class="section-link" href="#constructoras" data-view-link><span class="section-link__index">05</span>Constructoras y seguimiento</a>
+    </nav>
+  </header>
+
+  <div class="workspace-shell">
+    <nav class="vertical-nav" aria-label="Secciones principales en formato vertical">
+      <a class="section-link" href="#resumen" data-view-link><span class="section-link__index">01</span>Panel</a>
+      <a class="section-link" href="#california" data-view-link><span class="section-link__index">02</span>California</a>
+      <a class="section-link" href="#san-jacinto" data-view-link><span class="section-link__index">03</span>San Jacinto</a>
+      <a class="section-link" href="#mini-plaza" data-view-link><span class="section-link__index">04</span>Mini plaza</a>
+      <a class="section-link" href="#constructoras" data-view-link><span class="section-link__index">05</span>Constructoras y seguimiento</a>
+    </nav>
+
+    <main id="main-content">
+      <section class="view" id="resumen" data-view="resumen" data-layout-profile="overview" tabindex="-1" aria-labelledby="resumen-title">
+        <header class="view-header" data-qa-box="view-header"><div class="view-heading" data-qa-text-stack><p class="eyebrow">01 · Portafolio</p><h2 id="resumen-title">Una sola vista para decidir qué sigue en cada propiedad.</h2><p class="lede">Prediseño de operación. Muestra la estructura de trabajo; los estados, fechas y constructoras están pendientes de confirmación.</p></div><div class="view-meta"><span>Documentación de proyectos</span><button class="copy-link" type="button" data-copy-view="resumen" aria-label="Copiar enlace al panel" data-tooltip="Copiar enlace"><svg class="lucide-icon" aria-hidden="true"><use href="#wcs-icon-link"/></svg></button></div></header>
+        <article class="hero-card" data-qa-box="primary-summary"><div class="hero-card__copy"><span class="status status--research" data-qa-fit-content>Prediseño · validación pendiente</span><h3>Control por propiedad, etapa y decisión.</h3><p class="lede">California concentra la remodelación y su documentación técnica. San Jacinto incorpora un frente adicional de investigación: validar si una mini plaza comercial es la mejor alternativa.</p></div><div class="hero-card__facts" aria-label="Alcance inicial"><div class="fact"><strong>California</strong><span>Planos por disciplina y nivel; visual exterior recibido.</span></div><div class="fact"><strong>San Jacinto</strong><span>3 etapas de anteproyecto documentadas.</span></div><div class="fact"><strong>Datos operativos</strong><span>Constructoras, cotizaciones y seguimiento listos para cargar.</span></div></div></article>
+        <div class="project-grid"><article class="card project-card"><div class="project-card__image"><strong>California</strong></div><div><span class="status status--pending">Cuatro etapas cotizadas</span><h3>Remodelación Casa California</h3><p>Expediente recibido: planos de referencia por arquitectura, hidráulico, eléctrico y acabados, en niveles 1 y 2.</p><p class="meta-line"><span>1 visual</span><span>9 láminas</span></p></div><a class="text-link" href="#california" data-view-link>Ver proyecto →</a></article><article class="card project-card"><div class="project-card__image san-jacinto"><strong>San Jacinto</strong></div><div><span class="status status--research">Investigación activa</span><h3>Anteproyecto y validación comercial</h3><p>Las tres etapas espaciales están documentadas; la conveniencia de una mini plaza comercial sigue abierta.</p><p class="meta-line"><span>4 visuales</span><span>14 láminas CJ79</span></p></div><a class="text-link" href="#san-jacinto" data-view-link>Ver proyecto →</a></article></div>
+      </section>
+
+      <section class="view" id="california" data-view="california" data-layout-profile="process" tabindex="-1" aria-labelledby="california-title" hidden inert>
+        <header class="view-header"><div class="view-heading"><p class="eyebrow">02 · Proyecto</p><h2 id="california-title">California</h2><p class="lede">La cotización recibida organiza el alcance en cuatro etapas; sus importes y condiciones requieren validación antes de aprobar la contratación.</p></div><div class="view-meta"><span>Remodelación Casa California</span><button class="copy-link" type="button" data-copy-view="california" aria-label="Copiar enlace a California" data-tooltip="Copiar enlace"><svg class="lucide-icon" aria-hidden="true"><use href="#wcs-icon-link"/></svg></button></div></header>
+        <figure class="property-visual"><img src="assets/california/visual-california-actualizada.png" alt="Visual de referencia de la remodelación California: edificio de dos niveles con patio central y pasillos exteriores." loading="eager"><figcaption>Visual de referencia · California. Se conserva dentro del expediente del proyecto.</figcaption></figure>
+        <section aria-labelledby="california-budget-title"><h3 id="california-budget-title">Etapas del proyecto</h3><div class="budget-reference"><div><strong>Cotización de Castro Construction and Import SAS de C.V.</strong><small>Valores por etapa antes de IVA y descuento</small></div><div><strong>Etapa 0</strong><span>US$9,300.00</span><small>Recuperación y acabados iniciales</small></div><div><strong>Etapa 1</strong><span>US$15,400.00</span><small>Primer nivel</small></div><div><strong>Etapa 2</strong><span>US$21,800.00</span><small>Segundo nivel</small></div><div><strong>Etapa 3</strong><span>US$16,620.00</span><small>Instalaciones y terminaciones finales</small></div></div><p class="progress-note">Etapa 3 calculada a partir de las partidas detalladas; pendiente de confirmación de la constructora.</p></section>
+        <div class="plan-browser" data-plan-browser data-project="california"><div class="plan-browser__head"><div><p class="eyebrow">Planos por etapa</p><h3>Biblioteca técnica de California</h3></div><span class="status status--pending">8 láminas disponibles</span></div><div class="plan-tabs" role="tablist" aria-label="Etapas de California"><button class="plan-tab" type="button" role="tab" aria-selected="false" data-stage="etapa-0">Etapa 0</button><button class="plan-tab" type="button" role="tab" aria-selected="true" data-stage="etapa-1">Etapa 1</button><button class="plan-tab" type="button" role="tab" aria-selected="false" data-stage="etapa-2">Etapa 2</button><button class="plan-tab" type="button" role="tab" aria-selected="false" data-stage="etapa-3">Etapa 3</button></div><p class="plan-state" data-plan-state></p><div class="plan-gallery" data-plan-gallery aria-live="polite"></div></div>
+      </section>
+
+      <section class="view" id="san-jacinto" data-view="san-jacinto" data-layout-profile="process" tabindex="-1" aria-labelledby="san-jacinto-title" hidden inert>
+        <header class="view-header"><div class="view-heading"><p class="eyebrow">03 · Proyecto</p><h2 id="san-jacinto-title">San Jacinto</h2><p class="lede">Explora las dos alternativas del proyecto: idea original con planos CJ79 por etapas e idea conservadora de una sola planta con planos CJ89 y visuales de referencia.</p></div><div class="view-meta"><span>Anteproyecto arquitectónico</span><button class="copy-link" type="button" data-copy-view="san-jacinto" aria-label="Copiar enlace a San Jacinto" data-tooltip="Copiar enlace"><svg class="lucide-icon" aria-hidden="true"><use href="#wcs-icon-link"/></svg></button></div></header>
+        <div class="idea-switch" role="group" aria-label="Alternativas de San Jacinto"><button type="button" data-idea="original" aria-pressed="true" aria-controls="idea-original">Idea original</button><button type="button" data-idea="conservadora" aria-pressed="false" aria-controls="idea-conservadora">Idea conservadora</button></div><div id="idea-original" data-idea-panel="original"><div class="stage-flow"><article class="stage stage--active"><span class="stage__number">ETAPA 1</span><h3>Primera planta y servicios</h3><p>Locales 1 y 2, patio, baños, caja, cisterna y accesos.</p><ul><li>Generales y cotas</li><li>Hidráulico y eléctrico</li></ul></article><article class="stage stage--active"><span class="stage__number">ETAPA 2</span><h3>Acumulado: Locales 4–5</h3><p>Locales 4 y 5, terraza tipo café o club social y redes de segunda planta.</p><ul><li>Detalles y estructura</li><li>Instalaciones acumuladas</li></ul></article><article class="stage stage--active"><span class="stage__number">ETAPA 3</span><h3>General final y Local 6</h3><p>Local 6, anexo, cotas y redes consolidadas.</p><ul><li>Segunda planta final</li><li>Hidráulico y eléctrico</li></ul></article></div>
+        <section aria-labelledby="sj-visuales-title"><h3 id="sj-visuales-title">Visuales de referencia</h3><p class="progress-note">Fachada e interior, en sus versiones de día y de noche.</p><div class="media-gallery"><figure class="media-card"><img src="assets/san-jacinto/fachada-dia.png" alt="Fachada de San Jacinto de día." loading="lazy"><figcaption>Fachada · día</figcaption></figure><figure class="media-card"><img src="assets/san-jacinto/fachada-noche.png" alt="Fachada de San Jacinto de noche." loading="lazy"><figcaption>Fachada · noche</figcaption></figure><figure class="media-card"><img src="assets/san-jacinto/interior-dia.png" alt="Patio interior de San Jacinto de día." loading="lazy"><figcaption>Interior · día</figcaption></figure><figure class="media-card"><img src="assets/san-jacinto/interior-noche.png" alt="Patio interior de San Jacinto de noche." loading="lazy"><figcaption>Interior · noche</figcaption></figure></div></section>
+        <div class="plan-browser" data-plan-browser data-project="san-jacinto"><div class="plan-browser__head"><div><p class="eyebrow">Planos por etapa · CJ79</p><h3>Biblioteca técnica de San Jacinto</h3></div><span class="status">14 láminas disponibles</span></div><div class="plan-tabs" role="tablist" aria-label="Etapas de San Jacinto"><button class="plan-tab" type="button" role="tab" aria-selected="true" data-stage="etapa-1">Etapa 1</button><button class="plan-tab" type="button" role="tab" aria-selected="false" data-stage="etapa-2">Etapa 2</button><button class="plan-tab" type="button" role="tab" aria-selected="false" data-stage="etapa-3">Etapa 3</button></div><p class="plan-state" data-plan-state></p><div class="plan-gallery" data-plan-gallery aria-live="polite"></div></div>
+        <div class="two-column"><article class="table-panel"><div class="table-panel__head"><h3>Alertas de revisión técnica</h3><span class="status status--research">Antes de ejecutar</span></div><div class="table-wrap" tabindex="0" role="region" aria-label="Alertas de San Jacinto"><table><thead><tr><th scope="col">Tema</th><th scope="col">Lectura del documento</th></tr></thead><tbody><tr><th scope="row">Aprobación</th><td>Anteproyecto para revisión; no apto para ejecución.</td></tr><tr><th scope="row">Coordinación</th><td>Gálibo, estructura, holguras sanitarias y solape del Local 6 pendientes.</td></tr><tr><th scope="row">Validaciones</th><td>Levantamiento, cargas, protecciones, evacuación y anclajes por verificar.</td></tr></tbody></table></div></article></div>
+        </div><section id="idea-conservadora" data-idea-panel="conservadora" hidden aria-labelledby="conservadora-title"><header><p class="eyebrow">Alternativa · CJ89</p><h3 id="conservadora-title">Idea conservadora</h3><p class="progress-note">Propuesta de una sola planta. Los planos de referencia utilizan geometría provisional y requieren coordinación técnica.</p></header><section aria-labelledby="conservadora-visuales"><h3 id="conservadora-visuales" style="margin-block-start:var(--space-4)">Visuales de referencia</h3><div class="conservative-visuals"><figure class="media-card"><a href="assets/san-jacinto-cj89/fachada-dia.png" target="_blank" rel="noopener" aria-label="Abrir visual diurna de la idea conservadora"><img src="assets/san-jacinto-cj89/fachada-dia.png" alt="Fachada diurna de la idea conservadora de San Jacinto." loading="lazy"></a><figcaption>Fachada · día</figcaption></figure><figure class="media-card"><a href="assets/san-jacinto-cj89/fachada-noche.png" target="_blank" rel="noopener" aria-label="Abrir visual nocturna de la idea conservadora"><img src="assets/san-jacinto-cj89/fachada-noche.png" alt="Fachada nocturna de la idea conservadora de San Jacinto." loading="lazy"></a><figcaption>Fachada · noche</figcaption></figure></div></section><section class="plan-browser" aria-labelledby="conservadora-planos"><div class="plan-browser__head"><div><p class="eyebrow">Planta baja · CJ89</p><h3 id="conservadora-planos">Biblioteca técnica · idea conservadora</h3></div><span class="status">3 láminas disponibles</span></div><p class="progress-note">Planos recibidos para la planta baja; la división de obra por etapas está pendiente de definir.</p><div class="plan-gallery"><figure class="plan-card"><button class="plan-open" type="button" data-conservative-plan="assets/san-jacinto-cj89/A-01-arquitectura-planta-baja-CJ89.svg" aria-label="Ampliar arquitectura de planta baja"><img src="assets/san-jacinto-cj89/A-01-arquitectura-planta-baja-CJ89.svg" alt="A-01 Arquitectura de planta baja" loading="lazy"></button><figcaption><strong>A-01 · Arquitectura · planta baja</strong><small>Arquitectura</small></figcaption></figure><figure class="plan-card"><button class="plan-open" type="button" data-conservative-plan="assets/san-jacinto-cj89/H-01-hidraulico-planta-baja-CJ89.svg" aria-label="Ampliar plano hidráulico de planta baja"><img src="assets/san-jacinto-cj89/H-01-hidraulico-planta-baja-CJ89.svg" alt="H-01 Hidráulico de planta baja" loading="lazy"></button><figcaption><strong>H-01 · Hidráulico · planta baja</strong><small>Hidráulico</small></figcaption></figure><figure class="plan-card"><button class="plan-open" type="button" data-conservative-plan="assets/san-jacinto-cj89/E-01-electrico-planta-baja-CJ89.svg" aria-label="Ampliar plano eléctrico de planta baja"><img src="assets/san-jacinto-cj89/E-01-electrico-planta-baja-CJ89.svg" alt="E-01 Eléctrico de planta baja" loading="lazy"></button><figcaption><strong>E-01 · Eléctrico · planta baja</strong><small>Eléctrico</small></figcaption></figure></div></section><div class="callout" style="margin-block-start:var(--space-3)"><strong>Coordinación técnica pendiente</strong>Las láminas indican geometría provisional; los trazados, holguras, alturas y estructura deben verificarse en el proyecto técnico. Los planos de instalaciones no fijan calibres, diámetros, pendientes ni protecciones.</div></section>
+      </section>
+
+      <section class="view" id="mini-plaza" data-view="mini-plaza" data-layout-profile="decision" tabindex="-1" aria-labelledby="mini-plaza-title" hidden inert>
+        <header class="view-header"><div class="view-heading"><p class="eyebrow">04 · Investigación y validación</p><h2 id="mini-plaza-title">¿Conviene una mini plaza comercial en San Jacinto?</h2><p class="lede">Esta pestaña separa la investigación del anteproyecto. No presenta una recomendación hasta contar con evidencia comercial, normativa y financiera.</p></div><div class="view-meta"><span>Decisión pendiente</span><button class="copy-link" type="button" data-copy-view="mini-plaza" aria-label="Copiar enlace a mini plaza" data-tooltip="Copiar enlace"><svg class="lucide-icon" aria-hidden="true"><use href="#wcs-icon-link"/></svg></button></div></header>
+        <div class="research-grid" style="margin-block-start:var(--space-3)"><button class="card research-button" type="button" aria-expanded="false" aria-controls="demanda-detalle" data-demanda-toggle><span class="eyebrow">Mercado</span><h3>Demanda y competencia</h3><p>Usuarios, competencia, ubicación y flujo para comparar los dos usos.</p><span class="text-link" data-demanda-label>Ver análisis</span></button><button class="card research-button" type="button" aria-expanded="false" aria-controls="viabilidad-detalle" data-viabilidad-toggle><span class="eyebrow">Viabilidad</span><h3>Normativa y técnica</h3><p>Uso de suelo, parqueo, accesos, servicios, seguridad y capacidad física.</p><span class="text-link" data-viabilidad-label>Ver análisis</span></button><button class="card research-button" type="button" aria-expanded="false" aria-controls="economia-detalle" data-economia-toggle><span class="eyebrow">Finanzas</span><h3>Modelo económico</h3><p>Inversión, rentas, gastos, retorno y escenarios para las dos alternativas.</p><span class="text-link" data-economia-label>Ver análisis</span></button><section class="research-detail" id="demanda-detalle" hidden aria-labelledby="demanda-title"><div class="table-panel"><div class="table-panel__head"><h3 id="demanda-title">Demanda y competencia por alternativa</h3><span class="status status--research">Análisis preliminar</span></div><div class="table-wrap" tabindex="0" role="region" aria-label="Comparación de alternativas de uso"><table><thead><tr><th scope="col">Factor</th><th scope="col">Mini plaza comercial</th><th scope="col">Microapartamentos o habitaciones</th></tr></thead><tbody><tr><th scope="row">Usuarios potenciales</th><td>Negocios de barrio y profesionales de servicios.</td><td>Trabajadores, personas solas y parejas.</td></tr><tr><th scope="row">Competencia</th><td>Negocios cercanos del mismo rubro pueden competir directamente, especialmente si ya están posicionados; también existen locales en alquiler que compiten por inquilinos.</td><td>Habitaciones y apartamentos anunciados.</td></tr><tr><th scope="row">Ventaja de la ubicación</th><td>Comercios complementarios y negocios posicionados pueden atraer visitantes a la zona y favorecer la visibilidad de la plaza.</td><td>Acceso a servicios y transporte.</td></tr><tr><th scope="row">Principal incertidumbre</th><td>Flujo de clientes y demanda de locales.</td><td>Demanda y tiempo necesario para alquilar.</td></tr><tr><th scope="row">Uso del suelo</th><td>La clasificación de la plaza debe confirmarse.</td><td>Según la información aportada, el uso habitacional aparece como permitido, sujeto a condiciones del proyecto y confirmación aplicable al predio.</td></tr></tbody></table></div></div><section aria-labelledby="entorno-mini-plaza" style="margin-block:var(--space-4)"><h3 id="entorno-mini-plaza">San Jacinto y su entorno</h3><p class="progress-note">Ubicación de referencia de la propiedad y puntos importantes de su entorno.</p><figure class="property-visual"><a href="assets/san-jacinto/entorno-mini-plaza.png" target="_blank" rel="noopener" aria-label="Abrir mapa del entorno de San Jacinto en tamaño completo"><img src="assets/san-jacinto/entorno-mini-plaza.png" alt="Mapa de referencia con la ubicación del lote San Jacinto y siete puntos del entorno: centro histórico, Plaza El Trovador, Mercado San Jacinto, Plaza San Jacinto, Fosalud, Antigua Casa Presidencial e ISSS San Jacinto." loading="lazy"></a><figcaption>Mapa de referencia · selecciona la imagen para ampliarla. No representa rutas ni tiempos de traslado.</figcaption></figure></section><section aria-labelledby="estudio-mercado-title" style="margin-block:var(--space-4)"><div class="view-heading"><p class="eyebrow">Investigación · datos preliminares</p><h3 id="estudio-mercado-title">Estudio de mercado de alquileres</h3></div><div class="table-panel" style="margin-block-start:var(--space-3)"><div class="table-panel__head"><h4>Alquileres promedio mensuales en San Jacinto</h4><span class="status status--research">Estudio en curso</span></div><div class="table-wrap" tabindex="0" role="region" aria-label="Alquileres promedio mensuales"><table><thead><tr><th scope="col">Indicador</th><th scope="col">Promedio mensual</th></tr></thead><tbody><tr><th scope="row">Local comercial · todos los tamaños</th><td>$1,941.86 por local</td></tr><tr><th scope="row">Local comercial · excluyendo locales conocidos de más de 150 m²</th><td>$656.00 por local</td></tr><tr><th scope="row">Precio de local por m² · todos los tamaños conocidos</th><td>$17.70 por m²</td></tr><tr><th scope="row">Precio de local por m² · excluyendo áreas conocidas mayores de 150 m²</th><td>$16.48 por m²</td></tr><tr><th scope="row">Habitación</th><td>$164.50 por habitación</td></tr><tr><th scope="row">Apartamento o apartaestudio</th><td>$397.50 por unidad</td></tr></tbody></table></div></div><div class="table-panel" style="margin-block-start:var(--space-3)"><div class="table-panel__head"><h4>Referencia por tamaño de local · NixIA</h4></div><div class="table-wrap" tabindex="0" role="region" aria-label="Referencia por tamaño de local según NixIA"><table><thead><tr><th scope="col">Tipo de local</th><th scope="col">Tamaño central</th><th scope="col">Alquiler mensual central</th><th scope="col">Precio calculado por m²</th></tr></thead><tbody><tr><th scope="row">Pequeño</th><td>22.5 m²</td><td>$300</td><td>$13.33 por m²</td></tr><tr><th scope="row">Mediano</th><td>50 m²</td><td>$575</td><td>$11.50 por m²</td></tr></tbody></table></div></div><div class="table-panel" style="margin-block-start:var(--space-3)"><div class="table-panel__head"><h4>Superficie promedio de locales</h4></div><div class="table-wrap" tabindex="0" role="region" aria-label="Superficie promedio de locales"><table><thead><tr><th scope="col">Criterio</th><th scope="col">Área promedio</th></tr></thead><tbody><tr><th scope="row">Todos los tamaños conocidos</th><td>132.64 m²</td></tr><tr><th scope="row">Excluyendo áreas conocidas mayores de 150 m²</th><td>56.08 m²</td></tr></tbody></table></div></div></section><article class="card" style="margin-block-start:var(--space-3)"><h3>Flujo y conectividad</h3><p>El lote está cerca de Plaza San Jacinto, Super Selectos, servicios de salud y rutas de transporte. Según NixIA, se registró congestión en el <strong>89.3 % de los días observados</strong> en un corredor cercano.</p><div class="alternative-reading"><div><strong>Mini plaza</strong><p>Serán importantes la visibilidad y el acceso.</p></div><div><strong>Vivienda</strong><p>Destacan la cercanía a servicios y transporte, aunque el tráfico puede afectar los desplazamientos.</p></div></div></article></section></div>
+        <div class="table-panel" style="margin-block-start:var(--space-3)"><div class="table-panel__head"><h3>Registro de validación</h3><span class="status status--research">Evidencia parcial</span></div><div class="table-wrap" tabindex="0" role="region" aria-label="Registro de validación mini plaza"><table class="criteria-table"><thead><tr><th scope="col">Criterio</th><th scope="col">Evidencia requerida</th><th scope="col">Estado</th></tr></thead><tbody><tr><th scope="row">Demanda</th><td>Alquileres de referencia recibidos; pendientes análisis de demanda y flujo.</td><td>En investigación</td></tr><tr><th scope="row">Normativa</th><td>Confirmación aplicable al predio.</td><td>Pendiente</td></tr><tr><th scope="row">Retorno</th><td>Modelo preliminar y escenarios incorporados; pendientes validación de supuestos y costos.</td><td>En investigación</td></tr><tr><th scope="row">Alternativas</th><td>Comparación comercial y habitacional incorporada; decisión pendiente.</td><td>En investigación</td></tr></tbody></table></div></div>
+      </section>
+
+      <section class="view" id="constructoras" data-view="constructoras" data-layout-profile="form" tabindex="-1" aria-labelledby="constructoras-title" hidden inert>
+        <header class="view-header"><div class="view-heading"><p class="eyebrow">05 · Proveedores y gestión</p><h2 id="constructoras-title">Constructoras y seguimiento</h2><p class="lede">Cotizaciones, conversaciones y próximos pasos de cada contacto. Las ediciones y nuevos movimientos se guardan en este navegador.</p></div><div class="view-meta"><span id="contractor-count">0 registros</span><span id="activity-count">0 movimientos</span><button class="copy-link" type="button" data-copy-view="constructoras" aria-label="Copiar enlace a Constructoras y seguimiento" data-tooltip="Copiar enlace"><svg class="lucide-icon" aria-hidden="true"><use href="#wcs-icon-link"/></svg></button></div></header>
+        <div class="table-panel contractor-control"><div class="table-panel__head"><h3>Control de constructoras y contactos</h3></div><div class="table-wrap" tabindex="0" role="region" aria-label="Control de constructoras y contactos"><table><thead><tr><th scope="col">Empresa o contacto</th><th scope="col">Proyecto</th><th scope="col">Presupuesto</th><th scope="col">Estado</th><th scope="col">Información y seguimiento</th><th scope="col">Observaciones</th><th scope="col">Documentos</th><th scope="col">Actualizar</th></tr></thead><tbody id="contractor-rows"></tbody></table></div></div>
+        <details class="form-panel" id="contractor-details" style="margin-block:var(--space-3)"><summary><strong>Agregar o actualizar constructora</strong></summary><form id="contractor-form"><div class="form-grid"><input type="hidden" name="editId"><label>Empresa o contacto<input required name="name" placeholder="Nombre de la empresa o persona"></label><label>Especialidad<select name="specialty"><option value="">Sin especificar</option><option>Obra general</option><option>Arquitectura</option><option>Hidráulico</option><option>Eléctrico</option><option>Acabados</option><option>Otro</option></select></label><label>Proyecto<select name="project"><option value="">Sin especificar</option><option>California</option><option>San Jacinto</option><option>California y San Jacinto</option></select></label><label>Presupuesto<input name="quote" placeholder="Valor y condiciones, si se conocen"></label><label>Estado<select name="status"><option>Pendiente</option><option>En seguimiento</option><option>Contacto inicial</option><option>Cotización solicitada</option><option>Cotización recibida</option><option>En evaluación</option><option>Descartado</option><option>Descartada</option><option>Seleccionada</option></select></label><label class="full">Información y seguimiento<textarea name="notes" rows="3"></textarea></label><label class="full">Observaciones<textarea name="observations" rows="2"></textarea></label></div><button class="primary-action" type="submit">Guardar cambios</button> <button type="button" id="cancel-contractor-edit">Limpiar formulario</button></form></details>
+        <div class="two-column"><form class="form-panel" id="activity-form"><h3>Nuevo seguimiento</h3><div class="form-grid"><label>Constructora o contacto<input name="company" placeholder="Nombre de la empresa o persona"></label><label>Proyecto<select required name="project"><option value="">Seleccionar</option><option>California</option><option>San Jacinto</option><option>Mini plaza · San Jacinto</option></select></label><label>Tipo<select required name="type"><option>Llamada</option><option>Reunión</option><option>Visita</option><option>Documento</option><option>Decisión</option><option>Tarea</option></select></label><label>Estado<select required name="status"><option>Pendiente</option><option>En curso</option><option>Completado</option><option>Bloqueado</option></select></label><label>Fecha<input required name="date" type="date"></label><label class="full">Descripción<textarea required name="description" placeholder="Qué ocurrió, qué se acordó y cuál es el siguiente paso"></textarea></label></div><button class="primary-action" type="submit">Guardar seguimiento</button></form><aside class="card"><span class="eyebrow">Ritmo sugerido</span><h3>Una fuente de verdad por movimiento</h3><p>Registrar cada interacción evita que los compromisos queden repartidos entre mensajes, llamadas y archivos.</p><p class="progress-note">La exportación y sincronización multiusuario son una siguiente fase, no están incluidas en este prediseño.</p></aside></div>
+        <div class="table-panel" style="margin-block-start:var(--space-3)"><div class="table-panel__head"><h3>Bitácora de seguimiento</h3><span class="status status--pending">Datos locales</span></div><div class="table-wrap" tabindex="0" role="region" aria-label="Bitácora de seguimiento"><table><thead><tr><th scope="col">Fecha</th><th scope="col">Proyecto</th><th scope="col">Tipo</th><th scope="col">Estado</th><th scope="col">Constructora o contacto</th><th scope="col">Detalle</th></tr></thead><tbody id="activity-rows"><tr class="empty-row"><td colspan="6">Aún no hay movimientos registrados.</td></tr></tbody></table></div></div>
+      </section>
+    </main>
+  </div>
+
+  <footer class="page-footer">Centro de control de remodelaciones · <span data-current-year></span> · Prediseño local: confirmar datos y fuentes antes de tomar decisiones.</footer>
+
+  <div class="control-dock" data-control-dock aria-label="Controles del documento">
+    <div class="control-menu" id="control-menu" data-control-menu hidden>
+      <div class="control-menu__head">
+        <strong>Visualización</strong>
+        <span class="save-state" data-save-state data-dirty="false">Sin cambios</span>
+      </div>
+      <section class="menu-section" aria-labelledby="appearance-menu-title">
+        <h2 class="menu-section__title" id="appearance-menu-title">Apariencia</h2>
+        <button class="menu-item" type="button" data-toggle-theme aria-keyshortcuts="T">
+          <span class="menu-item__icon"><svg class="lucide-icon" aria-hidden="true"><use data-theme-icon href="#wcs-icon-moon"/></svg></span>
+          <span class="menu-item__copy"><strong data-theme-label>Tema oscuro</strong><small>Cambiar contraste del documento</small></span>
+          <kbd class="menu-shortcut">T</kbd>
+        </button>
+        <button class="menu-item" type="button" data-toggle-reading aria-keyshortcuts="V">
+          <span class="menu-item__icon"><svg class="lucide-icon" aria-hidden="true"><use data-reading-icon href="#wcs-icon-rows"/></svg></span>
+          <span class="menu-item__copy"><strong data-reading-label>Scroll continuo</strong><small>Alternar lectura completa o por secciones</small></span>
+          <kbd class="menu-shortcut">V</kbd>
+        </button>
+        <button class="menu-item" type="button" data-toggle-nav aria-keyshortcuts="L">
+          <span class="menu-item__icon"><svg class="lucide-icon" aria-hidden="true"><use data-nav-icon href="#wcs-icon-panel-left"/></svg></span>
+          <span class="menu-item__copy"><strong data-nav-label>Menú vertical</strong><small>Cambiar la ubicación de las secciones</small></span>
+          <kbd class="menu-shortcut">L</kbd>
+        </button>
+        <button class="menu-item" type="button" data-toggle-section-nav aria-pressed="true" aria-keyshortcuts="G">
+          <span class="menu-item__icon"><svg class="lucide-icon" aria-hidden="true"><use href="#wcs-icon-panel-top"/></svg></span>
+          <span class="menu-item__copy"><strong data-section-nav-label>Ocultar navegación rápida</strong><small>Botones con el nombre de la sección anterior y siguiente</small></span>
+          <kbd class="menu-shortcut">G</kbd>
+        </button>
+      </section>
+      <section class="menu-section" aria-labelledby="document-menu-title">
+        <h2 class="menu-section__title" id="document-menu-title">Documento</h2>
+        <button class="menu-item" type="button" data-copy-current>
+          <span class="menu-item__icon"><svg class="lucide-icon" aria-hidden="true"><use href="#wcs-icon-link"/></svg></span>
+          <span class="menu-item__copy"><strong>Copiar enlace</strong><small>Enlace directo a la sección actual</small></span>
+        </button>
+        <button class="menu-item" type="button" data-toggle-edit aria-keyshortcuts="E">
+          <span class="menu-item__icon"><svg class="lucide-icon" aria-hidden="true"><use href="#wcs-icon-pencil"/></svg></span>
+          <span class="menu-item__copy"><strong data-edit-label>Editar textos</strong><small>Modificar contenido directamente</small></span>
+          <kbd class="menu-shortcut">E</kbd>
+        </button>
+        <button class="menu-item" type="button" data-save-document aria-keyshortcuts="Control+S Meta+S">
+          <span class="menu-item__icon"><svg class="lucide-icon" aria-hidden="true"><use href="#wcs-icon-save"/></svg></span>
+          <span class="menu-item__copy"><strong>Guardar HTML</strong><small>Actualizar el archivo o descargar una copia</small></span>
+          <kbd class="menu-shortcut">⌘S</kbd>
+        </button>
+      </section>
+      <section class="menu-section" aria-labelledby="tools-menu-title">
+        <h2 class="menu-section__title" id="tools-menu-title">Herramientas</h2>
+        <button class="menu-item" type="button" data-fullscreen aria-keyshortcuts="F">
+          <span class="menu-item__icon"><svg class="lucide-icon" aria-hidden="true"><use href="#wcs-icon-maximize"/></svg></span>
+          <span class="menu-item__copy"><strong>Pantalla completa</strong><small>Usar todo el espacio disponible</small></span>
+          <kbd class="menu-shortcut">F</kbd>
+        </button>
+        <button class="menu-item" type="button" data-show-shortcuts aria-keyshortcuts="?">
+          <span class="menu-item__icon"><svg class="lucide-icon" aria-hidden="true"><use href="#wcs-icon-keyboard"/></svg></span>
+          <span class="menu-item__copy"><strong>Atajos</strong><small>Ver controles de teclado</small></span>
+          <kbd class="menu-shortcut">?</kbd>
+        </button>
+      </section>
+    </div>
+    <div class="section-navigator" data-section-navigator aria-label="Navegación rápida entre secciones">
+      <button class="section-jump" type="button" data-prev-section><svg class="lucide-icon" aria-hidden="true"><use href="#wcs-icon-chevron-left"/></svg><span class="section-jump__label" data-prev-label>Decisión</span></button>
+      <button class="section-jump" type="button" data-next-section><span class="section-jump__label" data-next-label>Evidencia</span><svg class="lucide-icon" aria-hidden="true"><use href="#wcs-icon-chevron-right"/></svg></button>
+    </div>
+    <button class="icon-button menu-trigger" type="button" data-menu-trigger aria-label="Abrir opciones" aria-expanded="false" aria-controls="control-menu" data-tooltip="Opciones" data-dirty="false"><svg class="lucide-icon" aria-hidden="true"><use href="#wcs-icon-more-horizontal"/></svg></button>
+  </div>
+
+  <dialog class="plan-dialog" id="plan-dialog" aria-labelledby="plan-dialog-title"><div class="plan-dialog__header"><h2 id="plan-dialog-title">Plano ampliado</h2><button class="plan-dialog__close" type="button" data-close-plan aria-label="Cerrar plano ampliado">Cerrar ✕</button></div><div class="plan-dialog__tools"><button type="button" data-plan-zoom-out aria-label="Reducir plano">−</button><output data-plan-zoom aria-live="polite">100 %</output><button type="button" data-plan-zoom-in aria-label="Ampliar plano">+</button><a data-plan-pdf-link target="_blank" rel="noopener">Abrir plano en otra pestaña</a></div><div class="plan-dialog__content"><img alt="" data-enlarged-plan></div></dialog>
+  <dialog class="studio-dialog" data-shortcuts-dialog>
+    <div class="dialog-body">
+      <div class="dialog-head">
+        <div><p class="eyebrow">Ayuda</p><h2>Atajos del documento</h2></div>
+        <button class="icon-button" type="button" data-close-shortcuts aria-label="Cerrar atajos"><svg class="lucide-icon" aria-hidden="true"><use href="#wcs-icon-x"/></svg></button>
+      </div>
+      <dl class="shortcut-list">
+        <dt>← / →</dt><dd>Sección anterior o siguiente</dd>
+        <dt>T</dt><dd>Cambiar tema</dd>
+        <dt>V</dt><dd>Alternar vista por secciones y scroll continuo</dd>
+        <dt>L</dt><dd>Cambiar navegación horizontal o vertical</dd>
+        <dt>G</dt><dd>Mostrar u ocultar la navegación rápida</dd>
+        <dt>E</dt><dd>Activar o cerrar edición de textos</dd>
+        <dt>⌘ / Ctrl + S</dt><dd>Guardar el HTML</dd>
+        <dt>F</dt><dd>Pantalla completa</dd>
+        <dt>M</dt><dd>Abrir o cerrar opciones</dd>
+        <dt>?</dt><dd>Mostrar esta ayuda</dd>
+      </dl>
+    </div>
+  </dialog>
+  <div class="toast" role="status" aria-live="polite" aria-atomic="true" data-toast></div>
+
+  <section class="author-toolbar" data-author-toolbar data-no-edit aria-label="Formato del texto seleccionado" hidden>
+    <div class="author-toolbar__target" data-author-target>Seleccione un texto editable</div>
+    <label class="author-field"><span>Familia</span><select data-author-family><option value="">Original</option><option value="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">Sistema</option><option value="Georgia, 'Times New Roman', serif">Serif</option></select></label>
+    <label class="author-field"><span data-author-size-label>Tamaño</span><input data-author-size type="number" inputmode="numeric" step="1" aria-label="Tamaño del texto"></label>
+    <label class="author-field"><span>Color</span><select data-author-color><option value="">Original</option><option value="var(--text)">Texto</option><option value="var(--muted)">Secundario</option><option value="var(--accent-strong)">Marca</option><option value="var(--mint)">Positivo</option><option value="var(--warning)">Advertencia</option></select></label>
+    <label class="author-field"><span>Peso</span><select data-author-weight><option value="">Original</option><option value="400">Regular</option><option value="600">Semibold</option><option value="700">Bold</option><option value="800">Extra bold</option></select></label>
+    <label class="author-field"><span>Alineación</span><select data-author-align><option value="">Original</option><option value="start">Inicio</option><option value="center">Centro</option><option value="end">Final</option></select></label>
+    <button class="author-action" type="button" data-author-italic aria-pressed="false" aria-label="Alternar cursiva"><em>I</em></button>
+    <button class="author-action" type="button" data-author-reset>Restablecer</button>
+    <button class="author-action" type="button" data-author-close aria-label="Cerrar formato">Cerrar</button>
+  </section>
+
+  <script type="application/json" id="website-project-data">
+    {"schema_version":"1.0","project_id":"centro-control-remodelaciones","phase":"discovery","runtime":"base-document-v8"}
+  </script>
+  <script>
+    (() => {
+      const section = document.getElementById('san-jacinto');
+      const buttons = section.querySelectorAll('[data-idea]');
+      const panels = section.querySelectorAll('[data-idea-panel]');
+      buttons.forEach(button => button.addEventListener('click', () => {
+        buttons.forEach(item => item.setAttribute('aria-pressed', String(item === button)));
+        panels.forEach(panel => { panel.hidden = panel.dataset.ideaPanel !== button.dataset.idea; });
+      }));
+    })();
+    (() => {
+      const button = document.querySelector('[data-viabilidad-toggle]');
+      if (!button) return;
+      const panel = document.createElement('section');
+      panel.id = 'viabilidad-detalle'; panel.className = 'research-detail'; panel.hidden = true;
+      panel.setAttribute('aria-label', 'Normativa y técnica por alternativa');
+      panel.innerHTML = `
+        <div class="table-panel"><div class="table-panel__head"><h3>¿Qué se puede construir en el terreno?</h3><span class="status status--research">Referencia de NixIA</span></div><p style="padding:0 1.25rem">Según los reportes de NixIA, el predio está clasificado principalmente como <strong>zona habitacional EST1</strong> y se pueden estudiar las siguientes opciones:</p><div class="table-wrap" tabindex="0" role="region" aria-label="Usos propuestos del terreno"><table><thead><tr><th scope="col">Uso propuesto</th><th scope="col">Condición</th><th scope="col">Qué significa</th></tr></thead><tbody>
+          <tr><th scope="row">Apartaestudios o vivienda</th><td>Permitido</td><td>Se pueden desarrollar, sujetos a los permisos y condiciones de construcción.</td></tr>
+          <tr><th scope="row">Negocio de barrio</th><td>Permitido</td><td>Se puede estudiar un local de escala vecinal, según su actividad.</td></tr>
+          <tr><th scope="row">Mini plaza comercial</th><td>Requiere evaluación</td><td>OPAMSS debe definir cómo se clasifica el conjunto de locales.</td></tr>
+          <tr><th scope="row">Oficinas y consultorios</th><td>Requieren evaluación</td><td>Su autorización depende de las condiciones del proyecto.</td></tr>
+          <tr><th scope="row">Alojamiento temporal</th><td>Requiere evaluación</td><td>Debe confirmarse si el modelo se clasifica como alojamiento o vivienda.</td></tr>
+          <tr><th scope="row">Terraza tipo bar</th><td>Requiere clasificación</td><td>Según NixIA, el entretenimiento restringido aparece como prohibido; debe consultarse si la actividad propuesta entra en esa categoría. El concepto actual es terraza tipo café o club social.</td></tr>
+        </tbody></table></div><p class="callout" style="margin:1rem"><strong>Permitido no significa aprobado automáticamente.</strong>Cada proyecto debe cumplir los requisitos y obtener los permisos correspondientes.</p></div>
+        <h3 style="margin-block:var(--space-4) var(--space-2)">Requisitos y características de cada alternativa</h3>
+        <div class="viability-grid">
+          <article class="viability-table"><h4>Mini plaza comercial</h4><div class="table-wrap" tabindex="0" role="region" aria-label="Viabilidad de mini plaza"><table><tbody>
+            <tr><th scope="row">Uso del suelo</th><td>El negocio local aparece como permitido. La plaza comercial debe verificarse de acuerdo con OPAMSS.</td></tr>
+            <tr><th scope="row">Espacios posibles</th><td>Tienda, bazar, barbería, salón de belleza, venta de celulares, cafetería u otros negocios compatibles.</td></tr>
+            <tr><th scope="row">Actividades por validar</th><td>Oficinas y consultorios aparecen como usos condicionados. Consultar la clasificación de comida y terraza tipo café o club social según su funcionamiento.</td></tr>
+            <tr><th scope="row">Parqueo</th><td>Propuesta preliminar sin parqueo, sujeta a validación de OPAMSS. Confirmar exigencias por actividad, acceso de clientes y proveedores y su impacto en la calle.</td></tr>
+            <tr><th scope="row">Permisos y documentos</th><td>Permiso de construcción, validación ante OPAMSS, planos de referencia actualizados, documentación de propiedad y estudios técnicos aplicables.</td></tr>
+            <tr><th scope="row">Diseño</th><td>Existe un anteproyecto de referencia que debe ajustarse al terreno y a los requisitos de parqueo que correspondan.</td></tr>
+            <tr><th scope="row">Renta orientativa de NixIA</th><td>Local pequeño de 15–30 m²: $200–$400 al mes.</td></tr>
+          </tbody></table></div></article>
+          <article class="viability-table viability-table--housing"><h4>Apartaestudios o vivienda</h4><div class="table-wrap" tabindex="0" role="region" aria-label="Viabilidad de apartaestudios o vivienda"><table><tbody>
+            <tr><th scope="row">Uso del suelo</th><td>El uso habitacional aparece como permitido; confirmar las condiciones aplicables, la cantidad de unidades y los niveles.</td></tr>
+            <tr><th scope="row">Espacios posibles</th><td>Apartaestudios con cocina y baño propios, o habitaciones con servicios privados o compartidos.</td></tr>
+            <tr><th scope="row">Actividades por validar</th><td>Alojamiento temporal.</td></tr>
+            <tr><th scope="row">Parqueo</th><td>Posible parqueo para residentes; se espera validar la capacidad.</td></tr>
+            <tr><th scope="row">Permisos y documentos</th><td>Permiso de construcción, validación ante OPAMSS, planos nuevos, documentación de propiedad y estudios técnicos aplicables.</td></tr>
+            <tr><th scope="row">Diseño</th><td>Se necesita un anteproyecto nuevo que integre unidades, parqueos y circulación.</td></tr>
+            <tr><th scope="row">Renta orientativa de NixIA</th><td>Habitación con ciertas comodidades: $140–$185 al mes; apartaestudio: $300–$380 al mes.</td></tr>
+          </tbody></table></div></article>
+        </div>
+        <div class="table-panel"><div class="table-panel__head"><h4>Propuestas preliminares y parqueo</h4></div><div class="table-wrap" tabindex="0" role="region" aria-label="Propuestas preliminares"><table><thead><tr><th scope="col">Proyecto</th><th scope="col">Propuesta</th><th scope="col">Parqueo</th></tr></thead><tbody>
+          <tr><th scope="row">Apartaestudios</th><td>Estudiar tres unidades bien equipadas con cocina y baño propios, distribuidas en dos plantas. Validar si la distribución y los espacios son viables.</td><td>Espacios en primera planta, sujetos a verificar cabida, accesos y maniobras.</td></tr>
+          <tr><th scope="row">Mini plaza comercial</th><td>Cinco locales y terraza tipo café o club social, tomando como referencia el anteproyecto.</td><td>Sin parqueo, sujeto a validación de OPAMSS.</td></tr>
+        </tbody></table></div></div><div class="callout" style="margin-block-start:var(--space-3)"><strong>Validaciones técnicas pendientes</strong>Verificar la capacidad de personas que soportaría el proyecto y realizar un estudio de suelo. Confirmar también la viabilidad de los espacios, accesos y maniobras de los apartaestudios.</div>
+        <p class="progress-note" style="margin-block-start:var(--space-2)">Los planos existentes son de referencia y pueden conservar la denominación anterior de la terraza; el concepto actual es terraza tipo café o club social.</p>`;
+      button.closest('.research-grid').append(panel);
+      button.addEventListener('click', () => { const expanded = button.getAttribute('aria-expanded') === 'true'; button.setAttribute('aria-expanded', String(!expanded)); panel.hidden = expanded; button.querySelector('[data-viabilidad-label]').textContent = expanded ? 'Ver análisis' : 'Ocultar análisis'; });
+    })();
+    (() => {
+      const button = document.querySelector('[data-demanda-toggle]');
+      const panel = document.getElementById('demanda-detalle');
+      if (!button || !panel) return;
+      button.addEventListener('click', () => { const expanded = button.getAttribute('aria-expanded') === 'true'; button.setAttribute('aria-expanded', String(!expanded)); panel.hidden = expanded; button.querySelector('[data-demanda-label]').textContent = expanded ? 'Ver análisis' : 'Ocultar análisis'; });
+    })();
+    (() => {
+      const gallery = document.querySelector('#san-jacinto .media-gallery');
+      if (!gallery) return;
+      gallery.id = 'san-jacinto-visuales';
+      gallery.setAttribute('tabindex', '0');
+      gallery.setAttribute('aria-label', 'Galería horizontal de visuales de San Jacinto');
+      const controls = document.createElement('div');
+      controls.className = 'gallery-controls';
+      [['←', 'Visual anterior', -1], ['→', 'Visual siguiente', 1]].forEach(([symbol, label, direction]) => {
+        const button = document.createElement('button');
+        button.type = 'button'; button.textContent = symbol; button.setAttribute('aria-label', label); button.setAttribute('aria-controls', gallery.id);
+        button.addEventListener('click', () => {
+          const card = gallery.querySelector('.media-card');
+          const gap = parseFloat(getComputedStyle(gallery).columnGap) || 0;
+          gallery.scrollBy({ left: direction * ((card?.getBoundingClientRect().width || gallery.clientWidth) + gap), behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+        });
+        controls.append(button);
+      });
+      gallery.before(controls);
+    })();
+    (() => {
+      const sheets = (prefix, lines) => lines.map((line) => {
+        const [page, discipline, title] = line.split("|");
+        const project = prefix === "california" ? "california" : "san-jacinto";
+        return [`assets/svg/${project}/pagina-${page.padStart(2, "0")}.${project === "california" ? "png" : "svg"}`, discipline, title];
+      });
+      const cj79 = (stage, lines) => lines.map(line => { const [file, discipline, title] = line.split('|'); return [`assets/san-jacinto-cj79/etapa-${stage}/${file}`, discipline, title]; });
+      const catalog = {
+        california: {
+          "etapa-0": { label: "Etapa 0 · Exteriores y acabados base", note: "No se recibieron láminas técnicas específicas para esta etapa.", sheets: [] },
+          "etapa-1": { label: "Etapa 1 · Primer nivel", note: "Planos de primer nivel organizados por disciplina.", sheets: sheets("california", ["2|general|A1/4 · Planta arquitectónica · Nivel 1", "4|hidraulico|Hidráulico · Nivel 1", "6|electrico|Eléctrico · Nivel 1", "8|acabados|Acabados · Nivel 1"]) },
+          "etapa-2": { label: "Etapa 2 · Segundo nivel", note: "Planos de segundo nivel organizados por disciplina.", sheets: sheets("california", ["3|general|A2/4 · Planta arquitectónica · Nivel 2", "5|hidraulico|Hidráulico · Nivel 2", "7|electrico|Eléctrico · Nivel 2", "9|acabados|Acabados · Nivel 2"]) },
+          "etapa-3": { label: "Etapa 3 · Retoques, exteriores y cierre", note: "No se recibieron láminas técnicas específicas para esta etapa.", sheets: [] }
+        },
+        "san-jacinto": {
+          "etapa-1": { label: "Etapa 1 · Idea original", note: "Arquitectura, hidráulica y electricidad de planta baja y segunda planta.", sheets: cj79(1, ["E1-A01-a-planta-baja-CJ79.svg|general|A01 · Arquitectura · planta baja", "E1-A02-a-segunda-planta-CJ79.svg|general|A02 · Arquitectura · segunda planta", "E1-H01-h-planta-baja-CJ79.svg|hidraulico|H01 · Hidráulica · planta baja", "E1-H02-h-segunda-planta-CJ79.svg|hidraulico|H02 · Hidráulica · segunda planta", "E1-E01-e-planta-baja-CJ79.svg|electrico|E01 · Electricidad · planta baja", "E1-E02-e-segunda-planta-CJ79.svg|electrico|E02 · Electricidad · segunda planta"]) },
+          "etapa-2": { label: "Etapa 2 · Idea original", note: "Arquitectura, soportes, hidráulica y electricidad.", sheets: cj79(2, ["E2-A01-a-segunda-planta-CJ79.svg|general|A01 · Arquitectura · segunda planta", "E2-S01-soportes-triangulares-CJ79.svg|estructura|S01 · Soportes triangulares", "E2-H01-h-segunda-planta-CJ79.svg|hidraulico|H01 · Hidráulica · segunda planta", "E2-E01-e-planta-baja-CJ79.svg|electrico|E01 · Electricidad · planta baja", "E2-E02-e-segunda-planta-CJ79.svg|electrico|E02 · Electricidad · segunda planta"]) },
+          "etapa-3": { label: "Etapa 3 · Idea original", note: "Arquitectura, hidráulica y electricidad de segunda planta.", sheets: cj79(3, ["E3-A01-a-segunda-planta-CJ79.svg|general|A01 · Arquitectura · segunda planta", "E3-H01-h-segunda-planta-CJ79.svg|hidraulico|H01 · Hidráulica · segunda planta", "E3-E01-e-segunda-planta-CJ79.svg|electrico|E01 · Electricidad · segunda planta"]) }
+        }
+      };
+      const scopes = {
+        california: {
+          'etapa-0': ['Pintura y acabado de paredes interiores principales', 'Pintura y acabado de paredes exteriores principales', 'Reparación y terminación de techo y cielo falso', 'Limpieza y renovación de pisos', 'Intervención del baño exterior'],
+          'etapa-1': ['Intervención del portón y pared exterior', 'División de apartamentos del primer nivel', 'División de habitaciones del primer nivel', 'Construcción de baños para habitaciones y apartamentos', 'Conexiones eléctricas, entrada de agua y salidas sanitarias', 'Obras complementarias y terminaciones del primer nivel'],
+          'etapa-2': ['Escalera y pasillo del segundo nivel', 'Divisiones de habitaciones y apartamentos', 'Terminación estructural de apartamentos y habitaciones', 'Reconfiguración de habitaciones V y VII para apartamento familiar y espacios superiores', 'Área común de lavado con pila y lavadoras', 'Cocina, lavadero y conexión para lavadora en cada apartamento', 'Elaboración de fosa séptica', 'Suministro de equipo de bombeo'],
+          'etapa-3': ['Instalación de energía solar', 'Ajustes finales del apartamento familiar', 'Limpieza y terminación del frente exterior', 'Instalaciones y acabados complementarios', 'Revisión y terminación de instalaciones hidráulicas y sanitarias', 'Modificación de acometida eléctrica de 110 V a 220 V · incluida', 'Pruebas, detalles y entrega final']
+        },
+        'san-jacinto': {
+          'etapa-1': ['Levantamiento técnico, diseños, previsiones para las tres etapas y gestión de trámites y permisos.', 'Cisterna, excavación, impermeabilización, bomba, controles, tuberías y habitación de acceso restringido.', 'Rebaje y acabado del muro, rejas perimetrales y soportes para cubiertas.', 'Adecuación de entrada y escalera 1, peldaños, descansos, barandas y acabados seguros.', 'Cambio de cubierta frontal, impermeabilización, drenaje y previsiones para paneles solares.', 'Techo retráctil motorizado con sensores, controles, anclajes, drenaje y alimentación eléctrica.', 'Terraza tipo café o club social: refuerzos, piso, impermeabilización, barandas, área de atención y puntos de servicio.', 'Locales 1 y 2: divisiones, puertas, acabados, agua, desagües, electricidad y medidores independientes.', 'Tres baños y lavamanos exterior, con redes completas.', 'Cambio de 110 V a 220 V, acometida, tableros, protecciones, circuitos y sistema solar; baterías sujetas a inclusión o cotización adicional.', 'Cabina de pagos, portón principal y demolición y reposición del plafón.'],
+          'etapa-2': ['Cimentación, apoyos, refuerzos, losa, cerramientos, pisos y cubierta de la ampliación; impermeabilización, drenaje y reja lateral.', 'Escalera independiente con descansos, barandas, apoyos y acabados seguros.', 'Pasillo de segunda planta con estructura, acabados, protecciones, iluminación y espacio para mesas sin obstruir la circulación.', 'Locales 4 y 5 de la segunda planta: cerramientos y accesos, agua y electricidad con medidores independientes, lavamanos, lavaplatos y conexiones para equipos y preparación de alimentos.', 'Equipos, mobiliario y acabados específicos sujetos a aclarar como incluidos o adicionales.'],
+          'etapa-3': ['Local 6 sobre los baños: refuerzos, estructura, apoyos, piso, cerramientos, cubierta, impermeabilización y drenaje.', 'División del local en dos espacios y conexión del área auxiliar con la terraza.', 'Pasillo frontal que conecta la etapa 2 con la terraza de la etapa 1, con protecciones e iluminación.', 'Acceso, acabados, agua y electricidad con medidores independientes, desagüe, tomacorrientes y conexiones para cocina y preparación de alimentos.']
+        }
+      };
+      const categories = { general: "General / arquitectura", estructura: "Estructura", hidraulico: "Hidráulico", electrico: "Eléctrico", acabados: "Acabados" };
+      const renderBrowser = (browser) => {
+        const stage = catalog[browser.dataset.project][browser.dataset.stage];
+        const filter = browser.dataset.filter || "todos";
+        const gallery = browser.querySelector("[data-plan-gallery]");
+        const state = browser.querySelector("[data-plan-state]");
+        const selected = stage.sheets.filter((sheet) => filter === "todos" || sheet[1] === filter);
+        state.textContent = `${stage.label}. ${stage.note}`;
+        let scope = browser.querySelector('[data-stage-scope]');
+        if (!scope) { scope = document.createElement('section'); scope.dataset.stageScope = ''; scope.className = 'card'; state.after(scope); }
+        scope.replaceChildren();
+        const title = document.createElement('h4'); title.textContent = 'Alcance de la etapa'; scope.append(title);
+        const note = document.createElement('p'); note.textContent = browser.dataset.project === 'california' ? 'Partidas de la cotización recibida.' : 'Alcance solicitado anteriormente para cotización; revisar su correspondencia con los planos CJ79. Inclusión, precio y condiciones pendientes de respuesta del proveedor.'; scope.append(note);
+        const list = document.createElement('ul'); scopes[browser.dataset.project][browser.dataset.stage].forEach((item) => { const li = document.createElement('li'); li.textContent = item; list.append(li); }); scope.append(list);
+        gallery.textContent = "";
+        if (!selected.length) {
+          const message = document.createElement("p");
+          message.className = "plan-empty";
+          message.textContent = filter === "todos" ? "No hay láminas recibidas para esta etapa." : `No hay planos de ${categories[filter]?.toLowerCase() || "esta disciplina"} en esta etapa.`;
+          gallery.append(message);
+          return;
+        }
+        selected.forEach(([src, discipline, title]) => {
+          const figure = document.createElement("figure"); figure.className = "plan-card";
+          const image = document.createElement("img"); image.src = src; image.alt = title; image.loading = "lazy";
+          const open = document.createElement("button"); open.type = "button"; open.className = "plan-open"; open.setAttribute("aria-label", `Ampliar ${title}`); open.append(image);
+          open.addEventListener("click", () => { const dialog = document.getElementById("plan-dialog"); const large = dialog.querySelector("[data-enlarged-plan]"); large.src = src; large.alt = title; large.style.width = "100%"; dialog.querySelector("[data-plan-zoom]").textContent = "100 %"; dialog.querySelector("[data-plan-pdf-link]").href = src; document.getElementById("plan-dialog-title").textContent = title; dialog.showModal(); });
+          const caption = document.createElement("figcaption");
+          const name = document.createElement("strong"); name.textContent = title;
+          const type = document.createElement("small"); type.textContent = categories[discipline];
+          caption.append(name, type); figure.append(open, caption); gallery.append(figure);
+        });
+      };
+      document.querySelectorAll("[data-plan-browser]").forEach((browser) => {
+        if (browser.dataset.project === "california") {
+          const reference = document.createElement("p"); const guide = document.createElement("a");
+          guide.href = "assets/svg/california/pagina-01.svg"; guide.target = "_blank"; guide.rel = "noopener"; guide.textContent = "Abrir portada del documento en SVG";
+          reference.append(guide); browser.querySelector(".plan-browser__head").after(reference);
+        }
+        browser.dataset.stage = browser.dataset.project === "california" ? "etapa-1" : (browser.querySelector("[data-stage]")?.dataset.stage || "etapa-1");
+        browser.dataset.filter = "todos";
+        browser.querySelectorAll("[data-stage]").forEach((button) => button.addEventListener("click", () => {
+          browser.dataset.stage = button.dataset.stage; browser.dataset.filter = "todos";
+          browser.querySelectorAll("[data-stage]").forEach((item) => item.setAttribute("aria-selected", String(item === button)));
+          browser.querySelectorAll("[data-discipline]").forEach((item) => item.setAttribute("aria-pressed", String(item.dataset.discipline === "todos")));
+          renderBrowser(browser);
+        }));
+        browser.querySelectorAll("[data-discipline]").forEach((button) => button.addEventListener("click", () => {
+          browser.dataset.filter = button.dataset.discipline;
+          browser.querySelectorAll("[data-discipline]").forEach((item) => item.setAttribute("aria-pressed", String(item === button)));
+          renderBrowser(browser);
+        }));
+        renderBrowser(browser);
+      });
+      const planDialog = document.getElementById("plan-dialog");
+      document.querySelectorAll('[data-conservative-plan]').forEach(button => button.addEventListener('click', () => {
+        const img = button.querySelector('img'); const large = planDialog.querySelector('[data-enlarged-plan]');
+        large.src = button.dataset.conservativePlan; large.alt = img.alt; large.style.width = '100%';
+        planDialog.querySelector('[data-plan-zoom]').textContent = '100 %';
+        planDialog.querySelector('[data-plan-pdf-link]').href = button.dataset.conservativePlan;
+        document.getElementById('plan-dialog-title').textContent = img.alt; planDialog.showModal();
+      }));
+      const setZoom = (delta) => { const large = planDialog.querySelector("[data-enlarged-plan]"); const value = Math.max(100, Math.min(400, (parseInt(large.style.width, 10) || 100) + delta)); large.style.width = `${value}%`; planDialog.querySelector("[data-plan-zoom]").textContent = `${value} %`; };
+      planDialog.querySelector("[data-plan-zoom-in]").addEventListener("click", () => setZoom(50));
+      planDialog.querySelector("[data-plan-zoom-out]").addEventListener("click", () => setZoom(-50));
+      planDialog.querySelector("[data-close-plan]").addEventListener("click", () => planDialog.close());
+      planDialog.addEventListener("click", (event) => { if (event.target === planDialog) planDialog.close(); });
+      planDialog.addEventListener("close", () => { planDialog.querySelector("[data-enlarged-plan]").removeAttribute("src"); });
+    })();
+    (() => {
+      const contractorKey = 'remodelaciones.contractors.v1';
+      const activityKey = 'remodelaciones.activities.v1';
+      const overridesKey = 'remodelaciones.contractors.seed-overrides.v1';
+      const seed = [
+        {id:'kubiko',name:'Kubiko',project:'California',quote:'No proporcionado',status:'Descartado',notes:'Sugiere retirar las estructuras existentes por considerar que carecen de una base sólida y comenzar desde cero. Espera comentarios o aprobación para elaborar planos, cotizaciones y gestionar permisos.',observations:'Jonathan comentó que se puede conversar con ellos y solicitar que no se demuela todo.',documents:[['Proyecto California','assets/constructoras/kubiko-proyecto-california.pdf']]},
+        {id:'argueta',name:'Construcciones Argueta',project:'',quote:'No proporcionado',status:'Descartado',notes:'Quedaron en realizar una segunda inspección para preparar un presupuesto más ajustado. Se les dio seguimiento y se solicitó un presupuesto preliminar, pero dejaron de responder mensajes.',observations:'No se aprecia interés en realizar el trabajo.',documents:[]},
+        {id:'arquisystem',name:'ARQUISYSTEM',project:'California y San Jacinto',quote:'California: US$237,300 con IVA. San Jacinto: US$93,000–US$110,000 antes de IVA.',status:'Descartado',notes:'Entregó dos propuestas preliminares. Son las cotizaciones más altas recibidas hasta el momento para estos proyectos de remodelación.',observations:'El presupuesto se considera demasiado elevado. La propuesta de San Jacinto excluye IVA y se basa en planos CJ57.',documents:[['Propuesta California','assets/constructoras/arquisystem-california.pdf'],['Cotización San Jacinto','assets/constructoras/arquisystem-san-jacinto.pdf']]},
+        {id:'emilia',name:'Arquitecta Emilia',project:'California',quote:'No proporcionado',status:'Pendiente',notes:'Colaboró con la arquitecta Ayleen en los planos de California. Se coordina una visita para el 15 de diciembre de 2026; falta confirmar la hora.',observations:'Alternativa tentativa para dar viabilidad al proyecto.',documents:[]},
+        {id:'arcada',name:'ARCADA',project:'',quote:'No proporcionado',status:'Pendiente',notes:'Constructora contactada recientemente; no hay más información relevante por el momento.',observations:'Ninguna.',documents:[]},
+        {id:'floari',name:'FLOARI',project:'',quote:'No proporcionado',status:'Pendiente',notes:'Se gestiona una reunión virtual para la semana del 14 de diciembre de 2026, con resultados previstos para la semana siguiente.',observations:'Son estrictos en materia de permisos y planos.',documents:[]}
+      ];
+      const read = (key, fallback) => { try { const value = JSON.parse(localStorage.getItem(key)); return value ?? fallback; } catch { return fallback; } };
+      const write = (key, value) => { try { localStorage.setItem(key, JSON.stringify(value)); return true; } catch { alert('No fue posible guardar los cambios en este navegador.'); return false; } };
+      const cell = (value, header = false) => { const item = document.createElement(header ? 'th' : 'td'); if (header) item.scope = 'row'; item.textContent = value || '—'; return item; };
+      const form = document.getElementById('contractor-form');
+      const stateKind = value => {
+        const status = (value || '').trim().toLocaleLowerCase('es');
+        if (status.startsWith('descartad')) return 'discarded';
+        if (status.startsWith('seleccionad')) return 'selected';
+        if (status === 'pendiente' || status === 'contacto inicial' || status === 'cotización solicitada') return 'pending';
+        return 'active';
+      };
+      const renderContractors = () => {
+        const overrides = read(overridesKey, {});
+        const stored = read(contractorKey, []);
+        const rows = [...seed.map(item => ({...item, ...(overrides[item.id] || {}), documents:item.documents, editId:'seed:'+item.id})), ...stored.map((item,index) => ({...item, editId:'stored:'+index}))];
+        const rank = {selected: 0, active: 1, pending: 1, discarded: 2};
+        rows.sort((a, b) => rank[stateKind(a.status)] - rank[stateKind(b.status)]);
+        const body = document.getElementById('contractor-rows'); body.replaceChildren();
+        document.getElementById('contractor-count').textContent = `${rows.length} contactos`;
+        rows.forEach(item => {
+          const row = document.createElement('tr');
+          const statusCell = document.createElement('td');
+          const badge = document.createElement('span');
+          badge.className = 'contractor-status contractor-status--' + stateKind(item.status);
+          badge.textContent = item.status || 'Sin estado';
+          statusCell.append(badge);
+          row.append(cell(item.name,true),cell(item.project),cell(item.quote),statusCell,cell(item.notes),cell(item.observations));
+          const docs = document.createElement('td');
+          if (!item.documents?.length) docs.textContent = '—';
+          else item.documents.forEach(([name,url],index) => { if(index) docs.append(document.createElement('br')); const link=document.createElement('a');link.href=url;link.target='_blank';link.rel='noopener';link.textContent=name;docs.append(link); });
+          const actions=document.createElement('td'); const edit=document.createElement('button');edit.type='button';edit.className='contractor-edit';edit.textContent='Editar';edit.setAttribute('aria-label', 'Editar ' + item.name);edit.addEventListener('click',()=>{
+            form.reset();
+            ['name','project','quote','status','specialty','notes','observations'].forEach(key => {if(form.elements[key]) form.elements[key].value=item[key] || '';});
+            form.elements.editId.value=item.editId; document.getElementById('contractor-details').open=true; form.scrollIntoView({behavior:'smooth',block:'center'});form.elements.name.focus({preventScroll:true});
+          });actions.append(edit);row.append(docs,actions);body.append(row);
+        });
+      };
+      const renderActivities = () => {
+        const rows = read(activityKey, []), body=document.getElementById('activity-rows'); body.replaceChildren();
+        document.getElementById('activity-count').textContent=`${rows.length} ${rows.length===1?'movimiento':'movimientos'}`;
+        if(!rows.length){const row=document.createElement('tr'),td=cell('Aún no hay movimientos registrados.');td.colSpan=6;row.append(td);body.append(row);return;}
+        rows.forEach(item => {const row=document.createElement('tr');row.append(cell(item.date,true),cell(item.project),cell(item.type),cell(item.status),cell(item.company),cell(item.description));body.append(row);});
+      };
+      form.addEventListener('submit',event => {
+        event.preventDefault(); const data=new FormData(form); const item=Object.fromEntries(['name','specialty','project','quote','status','notes','observations'].map(key=>[key,data.get(key)]));
+        const editId=data.get('editId') || '';
+        let saved;
+        if(editId.startsWith('seed:')) {const all=read(overridesKey,{});all[editId.slice(5)]=item;saved=write(overridesKey,all);}
+        else {const all=read(contractorKey,[]);if(editId.startsWith('stored:')) {const i=Number(editId.slice(7));if(!Number.isInteger(i)||i<0||i>=all.length)return;all[i]={...all[i],...item};}else all.unshift(item);saved=write(contractorKey,all);}
+        if(saved){form.reset();form.elements.editId.value='';document.getElementById('contractor-details').open=false;renderContractors();}
+      });
+      document.getElementById('cancel-contractor-edit').addEventListener('click',()=>{form.reset();form.elements.editId.value='';});
+      document.getElementById('activity-form').addEventListener('submit',event => {
+        event.preventDefault();const data=new FormData(event.currentTarget),rows=read(activityKey,[]);
+        rows.unshift(Object.fromEntries(['company','project','type','status','date','description'].map(key=>[key,data.get(key)])));
+        if(write(activityKey,rows)){event.currentTarget.reset();renderActivities();}
+      });
+      renderContractors();renderActivities();
+    })();
+
+  </script>
+  <script>
+    (() => {
+      const $ = (selector, scope = document) => scope.querySelector(selector);
+      const $$ = (selector, scope = document) => Array.from(scope.querySelectorAll(selector));
+      const root = document.documentElement;
+      const views = $$("[data-view]");
+      const links = $$("[data-view-link]");
+      const themeButton = $("[data-toggle-theme]");
+      const navButton = $("[data-toggle-nav]");
+      const readingButton = $("[data-toggle-reading]");
+      const menu = $("[data-control-menu]");
+      const menuTrigger = $("[data-menu-trigger]");
+      const shortcutsDialog = $("[data-shortcuts-dialog]");
+      const toast = $("[data-toast]");
+      const authorToolbar = $("[data-author-toolbar]");
+      const authorFamily = $("[data-author-family]");
+      const authorSize = $("[data-author-size]");
+      const authorColor = $("[data-author-color]");
+      const authorWeight = $("[data-author-weight]");
+      const authorAlign = $("[data-author-align]");
+      const authorItalic = $("[data-author-italic]");
+      const validIds = new Set(views.map((view) => view.id));
+      const defaultView = views[0]?.id || "resumen";
+      let toastTimer = 0;
+      let activeViewId = defaultView;
+      let readingObserver = null;
+      let editing = false;
+      let dirty = false;
+      let fileHandle = null;
+      let activeEditable = null;
+
+      const showToast = (message) => {
+        window.clearTimeout(toastTimer);
+        toast.textContent = message;
+        toast.dataset.visible = "true";
+        toastTimer = window.setTimeout(() => { toast.dataset.visible = "false"; }, 1800);
+      };
+
+      const idFromLocation = () => {
+        const id = decodeURIComponent(window.location.hash.slice(1));
+        if (id === "seguimiento") return "constructoras";
+        return validIds.has(id) ? id : defaultView;
+      };
+
+      const viewLabel = (id) => {
+        const link = $(".section-bar [href='#" + CSS.escape(id) + "']");
+        const label = Array.from(link?.childNodes || [])
+          .filter((node) => node.nodeType === Node.TEXT_NODE)
+          .map((node) => node.textContent.trim())
+          .filter(Boolean)
+          .join(" ");
+        return label || document.getElementById(id)?.querySelector("h2")?.textContent.trim() || id;
+      };
+
+      const syncSectionNavigator = (targetId) => {
+        const current = Math.max(0, views.findIndex((view) => view.id === targetId));
+        const previous = views[(current - 1 + views.length) % views.length];
+        const next = views[(current + 1) % views.length];
+        const previousLabel = viewLabel(previous.id);
+        const nextLabel = viewLabel(next.id);
+        const previousButton = $("[data-prev-section]");
+        const nextButton = $("[data-next-section]");
+        const previousText = $("[data-prev-label]");
+        const nextText = $("[data-next-label]");
+        if (previousText) previousText.textContent = previousLabel;
+        if (nextText) nextText.textContent = nextLabel;
+        previousButton?.setAttribute("aria-label", "Ir a la sección anterior: " + previousLabel);
+        nextButton?.setAttribute("aria-label", "Ir a la sección siguiente: " + nextLabel);
+      };
+
+      const setCurrentLinks = (targetId) => {
+        activeViewId = targetId;
+        links.forEach((link) => {
+          const active = link.hash === "#" + targetId;
+          if (active) link.setAttribute("aria-current", "page");
+          else link.removeAttribute("aria-current");
+        });
+        syncSectionNavigator(targetId);
+        const bar = $(".section-bar");
+        const activeBarLink = bar?.querySelector('[href="#' + CSS.escape(targetId) + '"]');
+        if (bar && activeBarLink) {
+          const left = activeBarLink.offsetLeft - (bar.clientWidth - activeBarLink.offsetWidth) / 2;
+          bar.scrollTo({ left: Math.max(0, left), behavior: "smooth" });
+        }
+      };
+
+      const navigate = (direction) => {
+        const current = Math.max(0, views.findIndex((view) => view.id === activeViewId));
+        const nextIndex = (current + direction + views.length) % views.length;
+        setActiveView(views[nextIndex].id, { history: "push", focus: true });
+      };
+
+      const setActiveView = (id, options) => {
+        const settings = Object.assign({ history: "none", focus: false }, options || {});
+        const targetId = validIds.has(id) ? id : defaultView;
+        const continuous = root.dataset.reading === "continuous";
+        views.forEach((view) => {
+          const active = view.id === targetId;
+          view.hidden = continuous ? false : !active;
+          view.inert = continuous ? false : !active;
+        });
+        setCurrentLinks(targetId);
+        if (settings.history === "push") history.pushState({ view: targetId }, "", "#" + targetId);
+        if (settings.history === "replace") history.replaceState({ view: targetId }, "", "#" + targetId);
+        if (settings.focus) {
+          const target = document.getElementById(targetId);
+          window.requestAnimationFrame(() => target?.focus({ preventScroll: true }));
+          if (continuous) target?.scrollIntoView({ block: "start", behavior: "smooth" });
+          else window.scrollTo({ top: 0, behavior: "auto" });
+        }
+      };
+
+      const observeContinuousReading = () => {
+        readingObserver?.disconnect();
+        if (root.dataset.reading !== "continuous" || !("IntersectionObserver" in window)) return;
+        readingObserver = new IntersectionObserver((entries) => {
+          const visible = entries
+            .filter((entry) => entry.isIntersecting)
+            .sort((a, b) => b.intersectionRatio - a.intersectionRatio)[0];
+          if (!visible || visible.target.id === activeViewId) return;
+          setCurrentLinks(visible.target.id);
+          history.replaceState({ view: visible.target.id }, "", "#" + visible.target.id);
+        }, { rootMargin: "-18% 0px -62% 0px", threshold: [0.05, 0.25, 0.5] });
+        views.forEach((view) => readingObserver.observe(view));
+      };
+
+      const setReading = (mode, options) => {
+        const settings = Object.assign({ focus: false }, options || {});
+        const next = mode === "continuous" ? "continuous" : "sectioned";
+        root.dataset.reading = next;
+        const label = $("[data-reading-label]");
+        if (label) label.textContent = next === "continuous" ? "Vista por secciones" : "Scroll continuo";
+        const icon = $("[data-reading-icon]");
+        if (icon) icon.setAttribute("href", next === "continuous" ? "#wcs-icon-panel-top" : "#wcs-icon-rows");
+        readingButton?.setAttribute("aria-pressed", String(next === "continuous"));
+        setActiveView(idFromLocation(), { focus: settings.focus });
+        if (next === "continuous") observeContinuousReading();
+        else readingObserver?.disconnect();
+      };
+
+      links.forEach((link) => {
+        link.addEventListener("click", (event) => {
+          const id = decodeURIComponent(link.hash.slice(1));
+          if (!validIds.has(id)) return;
+          event.preventDefault();
+          setActiveView(id, { history: "push", focus: true });
+        });
+      });
+
+      window.addEventListener("popstate", () => setActiveView(idFromLocation(), { focus: true }));
+      window.addEventListener("hashchange", () => setActiveView(idFromLocation(), { focus: true }));
+
+      const readPreference = (key, fallback) => {
+        try { return localStorage.getItem(key) || fallback; } catch { return fallback; }
+      };
+      const storePreference = (key, value) => {
+        try { localStorage.setItem(key, value); } catch { /* storage can be unavailable in restricted contexts */ }
+      };
+
+      const setSectionNavigator = (visible) => {
+        const navigator = $("[data-section-navigator]");
+        const button = $("[data-toggle-section-nav]");
+        const label = $("[data-section-nav-label]");
+        if (navigator) navigator.hidden = !visible;
+        button?.setAttribute("aria-pressed", String(visible));
+        if (label) label.textContent = visible ? "Ocultar navegación rápida" : "Mostrar navegación rápida";
+      };
+
+      setSectionNavigator(readPreference("wcs-section-nav", "visible") !== "hidden");
+      $("[data-toggle-section-nav]")?.addEventListener("click", () => {
+        const visible = $("[data-section-navigator]")?.hidden !== false;
+        storePreference("wcs-section-nav", visible ? "visible" : "hidden");
+        setSectionNavigator(visible);
+      });
+
+      setReading(readPreference("wcs-reading", "sectioned"));
+      readingButton?.addEventListener("click", () => {
+        const next = root.dataset.reading === "continuous" ? "sectioned" : "continuous";
+        storePreference("wcs-reading", next);
+        setReading(next, { focus: true });
+      });
+
+      const savedTheme = readPreference("wcs-theme", "");
+      const setTheme = (theme) => {
+        const next = theme === "dark" ? "dark" : "light";
+        root.dataset.theme = next;
+        const label = $("[data-theme-label]");
+        if (label) label.textContent = next === "dark" ? "Tema claro" : "Tema oscuro";
+        const icon = $("[data-theme-icon]");
+        if (icon) icon.setAttribute("href", next === "dark" ? "#wcs-icon-sun" : "#wcs-icon-moon");
+        themeButton?.setAttribute("aria-pressed", String(next === "dark"));
+      };
+      setTheme(savedTheme || "light");
+      themeButton?.addEventListener("click", () => {
+        const next = root.dataset.theme === "dark" ? "light" : "dark";
+        storePreference("wcs-theme", next);
+        setTheme(next);
+      });
+
+      const setNav = (placement) => {
+        const next = placement === "vertical" ? "vertical" : "horizontal";
+        root.dataset.nav = next;
+        const label = $("[data-nav-label]");
+        if (label) label.textContent = next === "vertical" ? "Menú horizontal" : "Menú vertical";
+        const icon = $("[data-nav-icon]");
+        if (icon) icon.setAttribute("href", next === "vertical" ? "#wcs-icon-panel-top-close" : "#wcs-icon-panel-left");
+        navButton?.setAttribute("aria-pressed", String(next === "vertical"));
+      };
+      setNav(readPreference("wcs-nav", "horizontal"));
+      navButton?.addEventListener("click", () => {
+        const next = root.dataset.nav === "vertical" ? "horizontal" : "vertical";
+        storePreference("wcs-nav", next);
+        setNav(next);
+      });
+
+      const copyViewLink = async (viewId) => {
+        const targetId = validIds.has(viewId) ? viewId : activeViewId;
+        const url = new URL(window.location.href);
+        url.hash = targetId;
+        try {
+          await navigator.clipboard.writeText(url.toString());
+          showToast("Enlace copiado");
+        } catch {
+          history.replaceState({ view: targetId }, "", url);
+          showToast("Sección seleccionada; copie la dirección del navegador");
+        }
+      };
+
+      const toggleMenu = (force) => {
+        const open = typeof force === "boolean" ? force : menu.hidden;
+        menu.hidden = !open;
+        menuTrigger?.setAttribute("aria-expanded", String(open));
+      };
+
+      const setDirty = (next) => {
+        dirty = Boolean(next);
+        root.dataset.dirty = String(dirty);
+        menuTrigger?.setAttribute("data-dirty", String(dirty));
+        const state = $("[data-save-state]");
+        if (state) {
+          state.dataset.dirty = String(dirty);
+          state.textContent = dirty ? "Cambios sin guardar" : "Todo guardado";
+        }
+      };
+
+      const collectEditables = () => {
+        const selector = [
+          ".brand-copy h1", ".brand-copy > span", "main h2", "main h3", "main h4", "main p",
+          "main li", "main th", "main td", "main summary", "main dt", "main dd", "main figcaption",
+          "main caption", "main span", "main strong", "main small", "main output", "main .metric", "main [data-edit-id]"
+        ].join(",");
+        const counts = new Map();
+        return $$(selector).filter((element) => {
+          if (element.closest("button, a, nav, select, option, input, textarea, [data-control-dock], dialog, [data-no-edit]")) return false;
+          const editableAncestor = element.parentElement?.closest(selector);
+          if (editableAncestor && !editableAncestor.closest("button, a, nav, select, option, input, textarea, [data-control-dock], dialog, [data-no-edit]")) return false;
+          const viewId = element.closest("[data-view]")?.id || "document";
+          const key = viewId + "-" + element.tagName.toLowerCase();
+          const count = (counts.get(key) || 0) + 1;
+          counts.set(key, count);
+          if (!element.dataset.editId) element.dataset.editId = key + "-" + String(count).padStart(2, "0");
+          return true;
+        });
+      };
+
+      const semanticRole = (element) => {
+        if (element.matches("h1")) return "h1";
+        if (element.matches("h2")) return "h2";
+        if (element.matches("h3, h4")) return "h3";
+        if (element.matches("small, .eyebrow, .status, caption")) return "label";
+        return "body";
+      };
+
+      const sizeBounds = {
+        label: [11, 16], body: [14, 22], h3: [18, 34], h2: [24, 48], h1: [34, 72]
+      };
+
+      const parseRgb = (value) => {
+        const match = value.match(/rgba?\((\d+(?:\.\d+)?)\s*[, ]\s*(\d+(?:\.\d+)?)\s*[, ]\s*(\d+(?:\.\d+)?)/);
+        return match ? match.slice(1, 4).map(Number) : null;
+      };
+
+      const luminance = (rgb) => {
+        const channels = rgb.map((value) => {
+          const normalized = value / 255;
+          return normalized <= 0.03928 ? normalized / 12.92 : Math.pow((normalized + 0.055) / 1.055, 2.4);
+        });
+        return 0.2126 * channels[0] + 0.7152 * channels[1] + 0.0722 * channels[2];
+      };
+
+      const resolvedColor = (value) => {
+        const probe = document.createElement("span");
+        probe.style.color = value || "var(--text)";
+        probe.hidden = true;
+        document.body.append(probe);
+        const color = getComputedStyle(probe).color;
+        probe.remove();
+        return parseRgb(color);
+      };
+
+      const colorPassesContrast = (value) => {
+        const foreground = resolvedColor(value);
+        const background = resolvedColor("var(--surface)");
+        if (!foreground || !background) return false;
+        const first = luminance(foreground);
+        const second = luminance(background);
+        return (Math.max(first, second) + 0.05) / (Math.min(first, second) + 0.05) >= 4.5;
+      };
+
+      const markEdited = (element) => {
+        element.dataset.userEdited = "true";
+        setDirty(true);
+      };
+
+      const placeAuthorToolbar = () => {
+        if (!activeEditable || authorToolbar?.hidden || window.matchMedia("(max-width: 47.99rem)").matches) return;
+        const rect = activeEditable.getBoundingClientRect();
+        const toolbarRect = authorToolbar.getBoundingClientRect();
+        const gap = 10;
+        const left = Math.min(window.innerWidth - toolbarRect.width - gap, Math.max(gap, rect.left));
+        const below = rect.bottom + gap;
+        const top = below + toolbarRect.height <= window.innerHeight - gap
+          ? below
+          : Math.max(gap, rect.top - toolbarRect.height - gap);
+        authorToolbar.style.left = left + "px";
+        authorToolbar.style.top = top + "px";
+      };
+
+      const syncAuthorToolbar = (element) => {
+        activeEditable = element;
+        const role = semanticRole(element);
+        const bounds = sizeBounds[role];
+        const computed = getComputedStyle(element);
+        $("[data-author-target]").textContent = role.toUpperCase() + " · " + element.dataset.editId + " · " + element.textContent.trim().slice(0, 70);
+        $("[data-author-size-label]").textContent = "Tamaño " + bounds[0] + "–" + bounds[1];
+        authorSize.min = String(bounds[0]);
+        authorSize.max = String(bounds[1]);
+        authorSize.value = String(Math.round(parseFloat(computed.fontSize)));
+        authorFamily.value = element.dataset.editStyleFamily || "";
+        authorColor.value = element.dataset.editStyleColor || "";
+        authorWeight.value = element.dataset.editStyleWeight || "";
+        authorAlign.value = element.dataset.editStyleAlign || "";
+        authorItalic.setAttribute("aria-pressed", String((element.dataset.editStyleItalic || computed.fontStyle) === "italic"));
+        authorToolbar.hidden = false;
+        window.requestAnimationFrame(placeAuthorToolbar);
+      };
+
+      const closeAuthorToolbar = () => {
+        if (authorToolbar) authorToolbar.hidden = true;
+        authorToolbar?.removeAttribute("style");
+        activeEditable = null;
+      };
+
+      const applyAuthorStyle = (property, value, dataKey) => {
+        if (!activeEditable) return;
+        activeEditable.style[property] = value;
+        if (value) activeEditable.dataset[dataKey] = value;
+        else delete activeEditable.dataset[dataKey];
+        markEdited(activeEditable);
+      };
+
+      authorFamily?.addEventListener("change", () => applyAuthorStyle("fontFamily", authorFamily.value, "editStyleFamily"));
+      authorSize?.addEventListener("change", () => {
+        if (!activeEditable) return;
+        const role = semanticRole(activeEditable);
+        const [minimum, maximum] = sizeBounds[role];
+        const size = Math.min(maximum, Math.max(minimum, Number(authorSize.value) || minimum));
+        authorSize.value = String(size);
+        applyAuthorStyle("fontSize", size + "px", "editStyleSize");
+      });
+      authorColor?.addEventListener("change", () => {
+        if (authorColor.value && !colorPassesContrast(authorColor.value)) {
+          authorColor.value = activeEditable?.dataset.editStyleColor || "";
+          showToast("Ese color no alcanza contraste AA");
+          return;
+        }
+        applyAuthorStyle("color", authorColor.value, "editStyleColor");
+      });
+      authorWeight?.addEventListener("change", () => applyAuthorStyle("fontWeight", authorWeight.value, "editStyleWeight"));
+      authorAlign?.addEventListener("change", () => applyAuthorStyle("textAlign", authorAlign.value, "editStyleAlign"));
+      authorItalic?.addEventListener("click", () => {
+        const next = authorItalic.getAttribute("aria-pressed") !== "true";
+        authorItalic.setAttribute("aria-pressed", String(next));
+        applyAuthorStyle("fontStyle", next ? "italic" : "", "editStyleItalic");
+      });
+      $("[data-author-reset]")?.addEventListener("click", () => {
+        if (!activeEditable) return;
+        ["fontFamily", "fontSize", "color", "fontWeight", "fontStyle", "textAlign"].forEach((property) => activeEditable.style[property] = "");
+        Object.keys(activeEditable.dataset).filter((key) => key.startsWith("editStyle")).forEach((key) => delete activeEditable.dataset[key]);
+        markEdited(activeEditable);
+        syncAuthorToolbar(activeEditable);
+      });
+      $("[data-author-close]")?.addEventListener("click", closeAuthorToolbar);
+      window.addEventListener("resize", placeAuthorToolbar);
+      window.addEventListener("scroll", placeAuthorToolbar, { passive: true });
+
+      const toggleEdit = (force) => {
+        editing = typeof force === "boolean" ? force : !editing;
+        root.dataset.editing = String(editing);
+        collectEditables().forEach((element) => {
+          if (editing) {
+            element.setAttribute("contenteditable", "true");
+            element.setAttribute("spellcheck", "true");
+          } else {
+            element.removeAttribute("contenteditable");
+            element.removeAttribute("spellcheck");
+          }
+        });
+        if (!editing) closeAuthorToolbar();
+        const label = $("[data-edit-label]");
+        if (label) label.textContent = editing ? "Salir de edición" : "Editar textos";
+        toggleMenu(false);
+        showToast(editing ? "Edición activa" : "Edición finalizada");
+      };
+
+      const serializeDocument = () => {
+        const clone = document.documentElement.cloneNode(true);
+        clone.dataset.editing = "false";
+        clone.dataset.dirty = "false";
+        clone.querySelectorAll("[contenteditable]").forEach((element) => {
+          element.removeAttribute("contenteditable");
+          element.removeAttribute("spellcheck");
+        });
+        const clonedMenu = clone.querySelector("[data-control-menu]");
+        if (clonedMenu) clonedMenu.hidden = true;
+        const clonedTrigger = clone.querySelector("[data-menu-trigger]");
+        clonedTrigger?.setAttribute("aria-expanded", "false");
+        clonedTrigger?.setAttribute("data-dirty", "false");
+        const clonedState = clone.querySelector("[data-save-state]");
+        if (clonedState) {
+          clonedState.dataset.dirty = "false";
+          clonedState.textContent = "Todo guardado";
+        }
+        clone.querySelectorAll("dialog[open]").forEach((dialog) => dialog.removeAttribute("open"));
+        const clonedToast = clone.querySelector("[data-toast]");
+        if (clonedToast) {
+          clonedToast.dataset.visible = "false";
+          clonedToast.textContent = "";
+        }
+        const clonedToolbar = clone.querySelector("[data-author-toolbar]");
+        if (clonedToolbar) {
+          clonedToolbar.hidden = true;
+          clonedToolbar.removeAttribute("style");
+          const target = clonedToolbar.querySelector("[data-author-target]");
+          if (target) target.textContent = "Seleccione un texto editable";
+        }
+        return "<!doctype html>\n" + clone.outerHTML;
+      };
+
+      const suggestedFileName = () => {
+        const pathName = decodeURIComponent(window.location.pathname.split("/").pop() || "documento.html");
+        return pathName.toLowerCase().endsWith(".html") ? pathName : "documento.html";
+      };
+
+      const downloadDocument = () => {
+        const blob = new Blob([serializeDocument()], { type: "text/html;charset=utf-8" });
+        const url = URL.createObjectURL(blob);
+        const link = document.createElement("a");
+        link.href = url;
+        link.download = suggestedFileName();
+        document.body.append(link);
+        link.click();
+        link.remove();
+        window.setTimeout(() => URL.revokeObjectURL(url), 1000);
+        setDirty(false);
+        showToast("HTML descargado");
+      };
+
+      const saveDocument = async (forcePicker = false) => {
+        try {
+          if (forcePicker) fileHandle = null;
+          if (!fileHandle && "showSaveFilePicker" in window) {
+            fileHandle = await window.showSaveFilePicker({
+              suggestedName: suggestedFileName(),
+              types: [{ description: "Documento HTML", accept: { "text/html": [".html"] } }]
+            });
+          }
+          if (fileHandle) {
+            const writable = await fileHandle.createWritable();
+            await writable.write(serializeDocument());
+            await writable.close();
+            setDirty(false);
+            showToast("Cambios guardados");
+          } else {
+            downloadDocument();
+          }
+        } catch (error) {
+          if (error?.name !== "AbortError") {
+            showToast("No se pudo guardar; se descargará una copia");
+            downloadDocument();
+          }
+        }
+      };
+
+      const toggleFullscreen = async () => {
+        try {
+          if (document.fullscreenElement) await document.exitFullscreen();
+          else await document.documentElement.requestFullscreen();
+        } catch { showToast("Pantalla completa no disponible"); }
+        toggleMenu(false);
+      };
+
+      $("[data-prev-section]")?.addEventListener("click", () => navigate(-1));
+      $("[data-next-section]")?.addEventListener("click", () => navigate(1));
+      menuTrigger?.addEventListener("click", () => toggleMenu());
+      $("[data-copy-current]")?.addEventListener("click", () => { copyViewLink(activeViewId); toggleMenu(false); });
+      $("[data-toggle-edit]")?.addEventListener("click", () => toggleEdit());
+      $("[data-save-document]")?.addEventListener("click", () => { saveDocument(); toggleMenu(false); });
+      $("[data-fullscreen]")?.addEventListener("click", toggleFullscreen);
+      $("[data-show-shortcuts]")?.addEventListener("click", () => { toggleMenu(false); shortcutsDialog?.showModal(); });
+      $("[data-close-shortcuts]")?.addEventListener("click", () => shortcutsDialog?.close());
+      $$('[data-copy-view]').forEach((button) => button.addEventListener("click", () => copyViewLink(button.dataset.copyView)));
+
+      document.addEventListener("click", (event) => {
+        if (!menu.hidden && !event.target.closest("[data-control-dock]")) toggleMenu(false);
+        const editable = event.target.closest('[data-edit-id][contenteditable="true"]');
+        if (editable) syncAuthorToolbar(editable);
+      });
+
+      document.addEventListener("focusin", (event) => {
+        const editable = event.target.closest?.('[data-edit-id][contenteditable="true"]');
+        if (editable) syncAuthorToolbar(editable);
+      });
+
+      document.addEventListener("input", (event) => {
+        const editable = event.target.closest('[data-edit-id][contenteditable="true"]');
+        if (editable) markEdited(editable);
+      });
+
+      document.addEventListener("paste", (event) => {
+        if (!event.target.closest('[data-edit-id][contenteditable="true"]')) return;
+        event.preventDefault();
+        document.execCommand("insertText", false, event.clipboardData?.getData("text/plain") || "");
+      });
+
+      document.addEventListener("keydown", (event) => {
+        const typing = event.target.closest('input, textarea, select, [contenteditable="true"]');
+        if ((event.metaKey || event.ctrlKey) && event.key.toLowerCase() === "s") {
+          event.preventDefault();
+          saveDocument(event.shiftKey);
+          return;
+        }
+        if (event.key === "Escape") {
+          toggleMenu(false);
+          closeAuthorToolbar();
+          if (shortcutsDialog?.open) shortcutsDialog.close();
+          return;
+        }
+        if (typing || event.metaKey || event.ctrlKey || event.altKey) return;
+        if (event.key === "ArrowRight") { event.preventDefault(); navigate(1); }
+        else if (event.key === "ArrowLeft") { event.preventDefault(); navigate(-1); }
+        else if (event.key.toLowerCase() === "t") themeButton?.click();
+        else if (event.key.toLowerCase() === "v") readingButton?.click();
+        else if (event.key.toLowerCase() === "l") navButton?.click();
+        else if (event.key.toLowerCase() === "g") $("[data-toggle-section-nav]")?.click();
+        else if (event.key.toLowerCase() === "e") toggleEdit();
+        else if (event.key.toLowerCase() === "m") toggleMenu();
+        else if (event.key.toLowerCase() === "f") toggleFullscreen();
+        else if (event.key === "?") shortcutsDialog?.showModal();
+      });
+
+      window.addEventListener("beforeunload", (event) => {
+        if (!dirty) return;
+        event.preventDefault();
+        event.returnValue = "";
+      });
+
+      $("[data-current-year]").textContent = String(new Date().getFullYear());
+      setDirty(false);
+      setActiveView(idFromLocation(), { history: window.location.hash ? "none" : "replace" });
+    })();
+  </script>
+  <script src="assets/modelo-economico.js"></script>
+  <script>
+    (() => {
+      const grid = document.querySelector('#mini-plaza .research-grid');
+      if (!grid) return;
+      grid.addEventListener('click', (event) => {
+        const selected = event.target.closest('.research-button[aria-controls]');
+        if (!selected || !grid.contains(selected)) return;
+        grid.querySelectorAll('.research-button[aria-controls]').forEach((button) => {
+          if (button === selected) return;
+          button.setAttribute('aria-expanded', 'false');
+          const panel = document.getElementById(button.getAttribute('aria-controls'));
+          if (panel) panel.hidden = true;
+          const label = button.querySelector('.text-link');
+          if (label) label.textContent = 'Ver análisis';
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
