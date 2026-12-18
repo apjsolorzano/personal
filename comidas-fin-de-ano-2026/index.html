@@ -195,6 +195,16 @@
     .menu-source-note { margin:0; padding:.9rem 1rem; border-left:4px solid var(--gold); background:#fff4da; color:#665335; font-size:.86rem; }
     @media (max-width:800px) { .plan-hero,.menu-course,.menu-course.main-course { grid-template-columns:1fr; } .menu-course.main-course .course-copy,.menu-course.main-course .course-image { order:initial; } .plan-hero img,.course-image img { min-height:280px; max-height:420px; } .salad-grid,.beverage-grid { grid-template-columns:1fr; } .salad-image img { height:245px; } }
     @media (max-width:560px) { .ingredient-list,.recipe-lanes { columns:1; grid-template-columns:1fr; } }
+  
+    /* dinner-itinerary-v1 */
+    .dinner-itinerary { padding:clamp(1.2rem,2.5vw,2rem); border:1px solid #d7b363; border-radius:1.2rem; background:#fffaf0; box-shadow:0 8px 22px rgba(48,39,23,.055); }
+    .dinner-itinerary h2 { margin:.35rem 0 .9rem; color:var(--pine); font-size:clamp(1.75rem,3vw,2.45rem); }
+    .itinerary-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1rem; }
+    .itinerary-item { position:relative; min-height:130px; padding:1rem 1rem 1rem 1.15rem; border-left:4px solid var(--berry); border-radius:.65rem; background:#fff; }
+    .itinerary-time { display:block; color:var(--berry); font-family:Georgia,"Times New Roman",serif; font-size:1.8rem; line-height:1; }
+    .itinerary-item h3 { margin:.45rem 0 .3rem; color:var(--pine); font-size:1.18rem; }
+    .itinerary-item p { margin:0; color:#536159; font-size:.88rem; }
+    @media (max-width:700px) { .itinerary-grid { grid-template-columns:1fr; } .itinerary-item { min-height:0; } }
   </style>
 </head>
 <body>
@@ -224,6 +234,16 @@
             <ul class="plan-points"><li>Entrada sin jamones: quesos, salami, fruta, crackers, aceitunas y semillas.</li><li>Plato fuerte: pollo en salsa de champiñones con pasta cremosa.</li><li>Bebida recomendada: Hatsu Tea Amarillo en botella individual.</li></ul>
           </div>
         </div>
+
+        <section class="dinner-itinerary" aria-labelledby="itinerario-titulo">
+          <span class="tag">Organización de la noche</span>
+          <h2 id="itinerario-titulo">Itinerario de la cena</h2>
+          <div class="itinerary-grid">
+            <article class="itinerary-item"><time class="itinerary-time" datetime="18:00">6:00 PM</time><h3>Preparación y recepción</h3><p>Preparar la mesa, organizar vajilla y bebidas, y recibir las comidas solicitadas.</p></article>
+            <article class="itinerary-item"><time class="itinerary-time" datetime="19:00">7:00 PM</time><h3>Recepción de visitas</h3><p>Dar la bienvenida y disponer la tabla de entradas para compartir.</p></article>
+            <article class="itinerary-item"><time class="itinerary-time" datetime="20:00">8:00 PM</time><h3>Servicio de cena</h3><p>Servir el pollo en salsa de champiñones con pasta y las ensaladas seleccionadas.</p></article>
+          </div>
+        </section>
 
         <article class="menu-course">
           <div class="course-copy">
