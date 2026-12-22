@@ -435,6 +435,47 @@
       });
       document.getElementById('close-dialog').addEventListener('click', () => dialog.close());
       dialog.addEventListener('click', e => { if (e.target === dialog) dialog.close(); });
+
+      const summary = document.getElementById('resumen');
+      const summaryAssumptions = summary.querySelector('.plan-assumptions');
+      if (summaryAssumptions) {
+        summaryAssumptions.children[0].textContent = 'Servicio: pollo en salsa de champiñones o lomo de cerdo en salsa de champiñones, pasta cremosa, tabla de entradas y tres ensaladas.';
+        summaryAssumptions.children[1].textContent = 'Ingredientes calculados para 15 personas.';
+      }
+
+      const coldPrep = [...summary.querySelectorAll('.timeline-item')].find(item => item.querySelector('h3')?.textContent === 'Ensaladas y preparaciones frías');
+      if (coldPrep) coldPrep.querySelector('p').textContent = 'Cocer papa y verduras; dejar listas las ensaladas fresca, de papa y de frutas. Refrigerar.';
+
+      const mainPrep = [...summary.querySelectorAll('.timeline-item')].find(item => item.querySelector('h3')?.textContent === 'Pollo y salsa base');
+      if (mainPrep) {
+        mainPrep.querySelector('h3').textContent = 'Plato fuerte y salsa base';
+        mainPrep.querySelector('p').textContent = 'Sazonar el pollo o el lomo de cerdo, saltear champiñones y preparar la salsa base; reservar hasta el acabado final.';
+      }
+
+      const finalCooking = [...summary.querySelectorAll('.timeline-item')].find(item => item.querySelector('h3')?.textContent === 'Acabado final de la cena');
+      if (finalCooking) finalCooking.querySelector('p').textContent = 'Terminar el plato fuerte en salsa, cocer pasta, mezclar ensaladas y llevar todo a bandejas.';
+
+      const dinnerService = [...summary.querySelectorAll('.timeline-item')].find(item => item.querySelector('h3')?.textContent === 'Servicio de cena');
+      if (dinnerService) dinnerService.querySelector('p').textContent = 'Servir el plato fuerte, pasta y ensaladas; reponer bebidas y vigilar la temperatura de los platos.';
+
+      const shopping = summary.querySelector('.shopping-section');
+      if (shopping) {
+        shopping.querySelector(':scope > p')?.remove();
+        const chickenCard = [...shopping.querySelectorAll('.shopping-card')].find(card => card.querySelector('h3')?.textContent === 'Pollo y salsa de champiñones');
+        chickenCard?.insertAdjacentHTML('afterend', '<article class="shopping-card"><h3>Lomo de cerdo en salsa de champiñones</h3><ul><li>4 kg lomo de cerdo</li><li>1.2 kg champiñones</li><li>2 L crema para cocinar</li><li>1 L caldo de pollo</li><li>250 g mantequilla</li><li>350 g cebolla blanca</li><li>100 g ajo</li><li>200 g parmesano</li><li>60 g perejil</li><li>Sal y pimienta</li></ul></article>');
+
+        const saladCard = [...shopping.querySelectorAll('.shopping-card')].find(card => card.querySelector('h3')?.textContent === 'Trío de ensaladas');
+        if (saladCard) {
+          saladCard.querySelector('h3').textContent = 'Ensaladas';
+          saladCard.querySelector('ul').innerHTML = '<li><strong>Fresca:</strong> 450 g lechuga mixta, 600 g pepino, 600 g tomate cherry, 250 g zanahoria, 200 g rábano, 120 g cebolla morada.</li><li><strong>Papa:</strong> 1.5 kg papa, 500 g zanahoria, 400 g arvejas, 200 g apio, 150 g cebolla morada, 600 g mayonesa, 60 g mostaza.</li><li><strong>Frutas cremosa:</strong> 1.3 kg mango, 500 g fresas, 750 g uvas verdes, 8 kiwis, 8 bananos, 750 g yogur griego natural, 300 g pulpa de maracuyá y 200 ml miel.</li>';
+        }
+      }
+
+      const serviceIntro = summary.querySelector('.service-section > p');
+      if (serviceIntro) serviceIntro.textContent = 'Los ingredientes fríos se conservan separados; el plato fuerte y la pasta se terminan cerca de las 8:00 PM.';
+      const hotPlate = [...summary.querySelectorAll('.prep-card')].find(card => card.querySelector('h3')?.textContent === 'Plato caliente');
+      if (hotPlate) hotPlate.querySelector('p').textContent = 'Terminar el plato fuerte en salsa y cocer la pasta entre 7:30 y 8:00 PM.';
+      summary.querySelector('.operational-note')?.remove();
     })();
   </script>
 </body>
