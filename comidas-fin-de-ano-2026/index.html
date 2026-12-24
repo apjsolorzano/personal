@@ -438,6 +438,14 @@
       dialog.addEventListener('click', e => { if (e.target === dialog) dialog.close(); });
 
       const summary = document.getElementById('resumen');
+      const dinnerPhoto = summary.querySelector('.operational-hero [data-zoom]');
+      if (dinnerPhoto) {
+        dinnerPhoto.dataset.zoom = 'assets/mesa-familiar-pasta-porcionada.png';
+        dinnerPhoto.dataset.alt = 'Mesa familiar con ensaladas, bocados, pollo y pasta servida en porciones';
+        const dinnerImage = dinnerPhoto.querySelector('img');
+        dinnerImage.src = dinnerPhoto.dataset.zoom;
+        dinnerImage.alt = dinnerPhoto.dataset.alt;
+      }
       const assumptions = summary.querySelector('.plan-assumptions');
       if (assumptions) {
         assumptions.children[0].textContent = 'Servicio: pollo en salsa de champiñones o lomo de cerdo en salsa de champiñones, pasta cremosa, tabla de entradas y tres ensaladas.';
