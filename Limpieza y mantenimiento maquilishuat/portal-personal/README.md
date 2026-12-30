@@ -10,3 +10,9 @@ Entrada por nombre, agenda diaria con colores, cobertura anual, manuales integra
 - Festivos y horas internas de los roles todavía no acordados permanecen pendientes.
 
 [Ver página](https://apjsolorzano.github.io/personal/Limpieza%20y%20mantenimiento%20maquilishuat/portal-personal/)
+
+## Vista de Administrador
+
+El plan anual con cantidades, frecuencia y responsables aparece únicamente al seleccionar Administrador. Esta vista puede consultar todos los perfiles desde un selector. Es una separación de interfaz, sin claves ni autenticación por ahora. Las actividades del personal muestran tarjetas completas de color; los manuales se recorren con flechas laterales.
+
+Los totales cuentan fechas programadas de limpieza profunda y cuidados por sectores, sin duplicar áreas compartidas por dos personas ni contar el aseo cotidiano como limpieza profunda. Los festivos sin asignación quedan excluidos.
