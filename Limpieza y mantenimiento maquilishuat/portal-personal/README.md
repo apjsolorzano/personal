@@ -1,9 +1,12 @@
-# Portal del personal · 2027
+# Mi jornada · Portal del personal 2027
 
-Calendario de actividades de Sandra y Ana. El HTML incluye estilos, iconos y datos para abrirse directamente en el navegador.
+Entrada por nombre, agenda diaria con colores, cobertura anual, manuales integrados, ayuda y bitácora personal.
 
-- Página: https://apjsolorzano.github.io/personal/Limpieza%20y%20mantenimiento%20maquilishuat/portal-personal/
-- Archivo: `index.html`.
-- Las tareas marcadas y notas se guardan solo en el navegador y dispositivo utilizados; no se sincronizan entre personas.
-- Los horarios y festivos pendientes de validación están identificados en la página.
-- Iconos Lucide: véase `LICENSE-lucide.txt`.
+- El selector es visual: no hay claves ni autenticación por ahora.
+- Las notas se guardan únicamente en el navegador y dispositivo, separadas por perfil. No se sincronizan ni se envían automáticamente.
+- El resumen semanal puede copiarse o descargarse para enviarlo por el medio acordado.
+- Los cinco PDF originales y sus 37 páginas se alojan en `manuales/`, con lectura en la misma página y carga bajo demanda.
+- Los horarios aprobados se conservan: Sandra sale el viernes a las 3:00 p. m., con almuerzo final de 2:00 a 3:00 p. m.
+- Festivos y horas internas de los roles todavía no acordados permanecen pendientes.
+
+[Ver página](https://apjsolorzano.github.io/personal/Limpieza%20y%20mantenimiento%20maquilishuat/portal-personal/)
